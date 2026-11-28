@@ -586,6 +586,11 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
 .foot-nav a { color: var(--muted); font-weight: 500; text-decoration: none; }
 .foot-nav a:hover { color: var(--navy-ink); }
 .eyebrow { display: none; }
+.about-quote.center { max-width: 760px; margin: 0 auto; border-left: 0; padding: 0; text-align: center; }
+.about-quote.center::before { content: ""; display: block; width: 44px; height: 2px; background: var(--gold); margin: 0 auto 28px; border-radius: 2px; }
+.about-quote.center p { font-size: clamp(1.7rem, 3.2vw, 2.5rem); }
+.about-quote cite a { color: var(--muted); text-decoration: none; }
+.about-quote cite a:hover { color: var(--navy-ink); }
 
 </style>
 </head>
@@ -631,7 +636,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
 <div class="h-hero">
   <div class="wrap h-grid">
     <div class="h-copy">
-      <p class="h-kicker">TS. Vũ Mai Trang <span aria-hidden="true">·</span> Giảng viên Toán, Trường Đại học Bình Dương</p>
+      <p class="h-kicker">Vũ Mai Trang</p>
       <h1>Hiểu Toán sâu hơn,<br>thấy Toán đẹp hơn.</h1>
       <p class="h-lead">Nơi tập hợp bài giảng, video và bài tập của các học phần Toán tôi giảng dạy, cùng những ghi chép nhỏ về vẻ đẹp của Toán học.</p>
       <div class="cta">
@@ -680,15 +685,9 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
   </div>
 </section>
 
-<section class="band" id="ve-toi">
-  <div class="wrap about-me">
-    <blockquote class="about-quote"><p>Trật tự vẫn luôn ở đó. Nó chỉ ưa ẩn mình.</p><cite>Trích “Bản chất của số e”</cite></blockquote>
-    <div>
-      <h2 class="h-sec">Về tôi</h2>
-      <p class="about-name">TS. Vũ Mai Trang</p>
-      <p class="lead">Tôi là giảng viên Toán tại Trường Đại học Bình Dương và làm nghiên cứu về Đại số. Tên trang lấy từ tên tôi: <i>Mai</i> là hoa mai, <i>Trang</i> là trang sách. Tôi mong mỗi trang ở đây giúp các bạn học Toán nhẹ nhàng hơn một chút.</p>
-      <p class="about-contact"><a href="mailto:vmtrang@bdu.edu.vn"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>vmtrang@bdu.edu.vn</a></p>
-    </div>
+<section class="band quote-band">
+  <div class="wrap">
+    <blockquote class="about-quote center"><p>Trật tự vẫn luôn ở đó. Nó chỉ ưa ẩn mình.</p><cite><a href="#so-e">Trích “Bản chất của số e và trật tự ẩn sâu dưới hỗn loạn”</a></cite></blockquote>
   </div>
 </section>
 </div>
@@ -1119,7 +1118,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
 
 <footer>
   <div class="wrap foot">
-    <a class="foot-brand" href="#trang-chu"><svg class="foot-mark" aria-hidden="true"><use href="#logo-mark"/></svg><span><b>Mai Hoa Trang</b><br>TS. Vũ Mai Trang · Trường Đại học Bình Dương</span></a>
+    <a class="foot-brand" href="#trang-chu"><svg class="foot-mark" aria-hidden="true"><use href="#logo-mark"/></svg><span><b>Mai Hoa Trang</b><br>Vũ Mai Trang</span></a>
     <nav class="foot-nav" aria-label="Liên kết chân trang"><a href="#toan-dai-hoc">Toán đại học</a><a href="#toan-pho-thong">Toán phổ thông</a><a href="#ve-dep-toan-hoc">Vẻ đẹp Toán học</a><a href="mailto:vmtrang@bdu.edu.vn">vmtrang@bdu.edu.vn</a></nav>
   </div>
 </footer>
