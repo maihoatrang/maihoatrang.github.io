@@ -424,6 +424,20 @@ footer b { color: var(--navy-ink); }
 .foot { align-items: center; }
 .foot-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--muted); }
 .foot-mark { width: 48px; height: 40px; color: var(--navy-ink); }
+.courses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 800px) { .courses { grid-template-columns: minmax(0, 1fr); } }
+.course { display: flex; flex-direction: column; gap: 12px; padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); text-decoration: none; color: var(--ink); transition: border-color .25s var(--ease), box-shadow .25s var(--ease), transform .25s var(--ease); }
+a.course:hover { border-color: var(--navy-ink); box-shadow: var(--shadow); transform: translateY(-2px); }
+.course-soon { border-style: dashed; border-color: var(--line-2); background: transparent; }
+.course h3 { font-size: 1.35rem; color: var(--navy-ink); }
+.course p { color: var(--muted); }
+.course-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.course-code { font-size: .85rem; color: var(--muted); font-weight: 500; }
+.soon-tag.on { background: var(--navy); color: #fff; }
+.course-facts { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .9rem; color: var(--muted); }
+.crumb { font-size: .8rem; font-weight: 500; color: var(--muted); text-decoration: none; display: block; }
+.crumb:hover { color: var(--navy-ink); }
+.course-brand { flex-direction: column; align-items: flex-start; gap: 0; }
 
 </style>
 </head>
@@ -457,7 +471,7 @@ footer b { color: var(--navy-ink); }
     <button class="nav-toggle" id="siteToggle" aria-expanded="false" aria-controls="siteLinks"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
     <ul class="site-links" id="siteLinks">
       <li><a href="#trang-chu" data-page-link="home">Trang chủ</a></li>
-      <li><a href="#toan-cao-cap" data-page-link="tcc">Toán cao cấp</a></li>
+      <li><a href="#toan-dai-hoc" data-page-link="tdh">Toán đại học</a></li>
       <li><a href="#toan-pho-thong" data-page-link="tpt">Toán phổ thông</a></li>
       <li><a href="#ve-dep-toan-hoc" data-page-link="vd">Vẻ đẹp Toán học</a></li>
     </ul>
@@ -470,11 +484,11 @@ footer b { color: var(--navy-ink); }
   <div class="wrap h-grid">
     <div class="h-copy">
       <p class="h-kicker">TS. Vũ Mai Trang · Giảng viên Toán, Trường Đại học Bình Dương</p>
-      <h1>Học Toán để hiểu,<br>và để thấy Toán đẹp.</h1>
+      <h1>Hiểu Toán sâu hơn,<br>thấy Toán đẹp hơn.</h1>
       <p class="h-lead">Nơi tập hợp bài giảng, video và bài tập của các học phần Toán tôi giảng dạy, cùng những ghi chép nhỏ về vẻ đẹp của Toán học.</p>
       <div class="cta">
-        <a class="btn btn-navy" href="#toan-cao-cap">Vào học phần Toán cao cấp <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-ghost" href="#ve-dep-toan-hoc">Đọc Vẻ đẹp Toán học</a>
+        <a class="btn btn-navy" href="#toan-dai-hoc">Toán đại học <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#toan-pho-thong">Toán phổ thông</a>
       </div>
     </div>
     <div class="h-logo"><svg role="img" aria-label="Logo Mai Hoa Trang"><use href="#logo-full"/></svg></div>
@@ -486,12 +500,12 @@ footer b { color: var(--navy-ink); }
     <p class="eyebrow">Ba góc của trang</p>
     <h2>Bạn đang tìm gì hôm nay?</h2>
     <div class="pillars">
-      <a class="pillar" href="#toan-cao-cap">
+      <a class="pillar" href="#toan-dai-hoc">
         <span class="p-num">01</span>
-        <h3>Học phần đại học</h3>
-        <p>Slide, video bài giảng, phiếu bài tập và bài tự kiểm tra cho từng buổi học.</p>
-        <ul class="p-list"><li><span class="dot on"></span>Toán cao cấp · MAT0193 <em>đang mở</em></li><li><span class="dot"></span>Các học phần khác <em>sắp có</em></li></ul>
-        <span class="p-go">Vào học <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        <h3>Toán đại học</h3>
+        <p>Các học phần Toán ở bậc đại học: slide, video bài giảng, phiếu bài tập và bài tự kiểm tra cho từng buổi.</p>
+        <ul class="p-list"><li><span class="dot on"></span>Toán cao cấp <em>đang mở</em></li><li><span class="dot"></span>Các học phần khác <em>sắp có</em></li></ul>
+        <span class="p-go">Xem các học phần <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
       </a>
       <a class="pillar" href="#toan-pho-thong">
         <span class="p-num">02</span>
@@ -535,9 +549,36 @@ footer b { color: var(--navy-ink); }
   </div>
 </section>
 </div>
+<div class="page" data-page="tdh" hidden>
+<div class="sub-hero">
+  <div class="wrap">
+    <p class="eyebrow">Góc 01</p>
+    <h1>Toán đại học</h1>
+    <p class="lead">Các học phần Toán tôi giảng dạy ở bậc đại học. Mỗi học phần có lộ trình theo buổi, video, slide bản sinh viên, phiếu bài tập và bài tự kiểm tra.</p>
+  </div>
+</div>
+<section>
+  <div class="wrap">
+    <div class="courses">
+      <a class="course" href="#toan-cao-cap">
+        <div class="course-top"><span class="soon-tag on">Đang mở</span><span class="course-code">MAT0193 · 3 tín chỉ</span></div>
+        <h3>Toán cao cấp</h3>
+        <p>Ma trận, định thức, hệ phương trình tuyến tính; phép tính vi phân và tích phân hàm một biến, nhiều biến; phương trình vi phân.</p>
+        <ul class="course-facts"><li>12 buổi · 4 chương</li><li>Trường Đại học Bình Dương</li></ul>
+        <span class="p-go">Vào học phần <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <div class="course course-soon">
+        <div class="course-top"><span class="soon-tag">Sắp có</span></div>
+        <h3>Các học phần khác</h3>
+        <p>Những học phần Toán đại học khác sẽ được bổ sung dần, cùng cách tổ chức như Toán cao cấp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
 <div class="page" data-page="tcc" id="top" hidden><nav class="nav course-nav" aria-label="Mục lục học phần">
   <div class="wrap">
-    <a class="brand course-brand" href="#top" data-go="top"><span class="brand-text">Toán cao cấp<small>MAT0193 · Trường Đại học Bình Dương</small></span></a>
+    <div class="brand course-brand"><a class="crumb" href="#toan-dai-hoc">← Toán đại học</a><a class="brand-text" href="#top" data-go="top" style="text-decoration:none">Toán cao cấp<small>MAT0193 · Trường Đại học Bình Dương</small></a></div>
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg>Mục lục</button>
     <ul class="nav-links" id="navLinks">
       <li><a href="#bai-giang" data-go="bai-giang">Buổi học</a></li>
@@ -813,8 +854,8 @@ footer b { color: var(--navy-ink); }
 </footer>
 <script>
 (function () {
-  const ROUTES = { 'trang-chu': 'home', 'toan-cao-cap': 'tcc', 'toan-pho-thong': 'tpt', 've-dep-toan-hoc': 'vd' };
-  const TITLES = { home: 'Mai Hoa Trang · Toán học, giảng dạy và vẻ đẹp', tcc: 'Toán cao cấp MAT0193 · Mai Hoa Trang', tpt: 'Toán phổ thông · Mai Hoa Trang', vd: 'Vẻ đẹp Toán học · Mai Hoa Trang' };
+  const ROUTES = { 'trang-chu': 'home', 'toan-dai-hoc': 'tdh', 'toan-cao-cap': 'tcc', 'toan-pho-thong': 'tpt', 've-dep-toan-hoc': 'vd' };
+  const TITLES = { home: 'Mai Hoa Trang · Toán học, giảng dạy và vẻ đẹp', tcc: 'Toán cao cấp MAT0193 · Mai Hoa Trang', tdh: 'Toán đại học · Mai Hoa Trang', tpt: 'Toán phổ thông · Mai Hoa Trang', vd: 'Vẻ đẹp Toán học · Mai Hoa Trang' };
   const pages = document.querySelectorAll('.page');
   let current = null;
   function pageFor(h) {
@@ -829,7 +870,7 @@ footer b { color: var(--navy-ink); }
     const r = pageFor(location.hash);
     if (r.p !== current) {
       pages.forEach(x => { x.hidden = x.dataset.page !== r.p; });
-      document.querySelectorAll('[data-page-link]').forEach(a => a.classList.toggle('active', a.dataset.pageLink === r.p));
+      document.querySelectorAll('[data-page-link]').forEach(a => a.classList.toggle('active', a.dataset.pageLink === (r.p === 'tcc' ? 'tdh' : r.p)));
       document.title = TITLES[r.p];
       if (!r.anchor && !/^#buoi-/.test(location.hash)) window.scrollTo(0, 0);
       current = r.p;
