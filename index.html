@@ -647,6 +647,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
 }
 @media (max-width: 420px) { .h-logo svg { max-width: 128px; } }
 .st-link + .st-link { margin-top: 12px; }
+.nw { white-space: nowrap; }
 
 </style>
 </head>
@@ -1008,58 +1009,58 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
     <article class="st-card">
       <h2><span class="st-n">1</span>Ma trận và các loại đặc biệt</h2>
       <ul>
-        <li><span class="dn">Ma trận</span> cấp \(m\times n\): bảng \(m\) dòng, \(n\) cột; \(a_{ij}\) là phần tử ở dòng \(i\), cột \(j\). Tập hợp: \(M_{m\times n}(\mathbb R)\); ma trận vuông cấp \(n\): \(M_n(\mathbb R)\).</li>
-        <li><span class="dn">Ma trận không</span> \(\mathbf 0\): mọi phần tử bằng 0. <span class="dn">Ma trận đơn vị</span> \(I_n\): đường chéo bằng 1, ngoài đường chéo bằng 0.</li>
+        <li><span class="dn">Ma trận</span> cấp <span class="nw">\(m\times n\):</span> bảng \(m\) dòng, \(n\) cột; \(a_{ij}\) là phần tử ở dòng <span class="nw">\(i\),</span> cột <span class="nw">\(j\).</span> Tập hợp: <span class="nw">\(M_{m\times n}(\mathbb R)\);</span> ma trận vuông cấp <span class="nw">\(n\):</span> <span class="nw">\(M_n(\mathbb R)\).</span></li>
+        <li><span class="dn">Ma trận không</span> <span class="nw">\(\mathbf 0\):</span> mọi phần tử bằng 0. <span class="dn">Ma trận đơn vị</span> <span class="nw">\(I_n\):</span> đường chéo bằng 1, ngoài đường chéo bằng 0.</li>
         <li>Ma trận vuông \(A=(a_{ij})\) là
-          <span class="dn">tam giác trên</span> nếu \(a_{ij}=0\) khi \(i>j\);
-          <span class="dn">tam giác dưới</span> nếu \(a_{ij}=0\) khi \(i<j\);
-          <span class="dn">đường chéo</span> nếu \(a_{ij}=0\) khi \(i\ne j\).</li>
-        <li><span class="dn">Ma trận đối xứng</span>: \(A^\top=A\).</li>
+          <span class="dn">tam giác trên</span> nếu \(a_{ij}=0\) khi <span class="nw">\(i>j\);</span>
+          <span class="dn">tam giác dưới</span> nếu \(a_{ij}=0\) khi <span class="nw">\(i<j\);</span>
+          <span class="dn">đường chéo</span> nếu \(a_{ij}=0\) khi <span class="nw">\(i\ne j\).</span></li>
+        <li><span class="dn">Ma trận đối xứng</span>: <span class="nw">\(A^\top=A\).</span></li>
       </ul>
     </article>
 
     <article class="st-card">
       <h2><span class="st-n">2</span>Các phép toán</h2>
       <ul>
-        <li><b>Bằng nhau:</b> cùng cấp và \(a_{ij}=b_{ij}\) với mọi \(i,j\).</li>
-        <li><b>Chuyển vị</b> \(A^\top\): dòng thành cột. \((A^\top)^\top=A\), \((A+B)^\top=A^\top+B^\top\), \((\alpha A)^\top=\alpha A^\top\).</li>
+        <li><b>Bằng nhau:</b> cùng cấp và \(a_{ij}=b_{ij}\) với mọi <span class="nw">\(i,j\).</span></li>
+        <li><b>Chuyển vị</b> <span class="nw">\(A^\top\):</span> dòng thành cột. <span class="nw">\((A^\top)^\top=A\),</span> <span class="nw">\((A+B)^\top=A^\top+B^\top\),</span> <span class="nw">\((\alpha A)^\top=\alpha A^\top\).</span></li>
         <li><b>Nhân số, cộng:</b> làm theo từng phần tử; chỉ cộng được hai ma trận <b>cùng cấp</b>.</li>
-        <li><b>Tích</b> \(A_{m\times n}B_{n\times p}=C_{m\times p}\), cần <b>số cột của \(A\) = số dòng của \(B\)</b>:
+        <li><b>Tích</b> <span class="nw">\(A_{m\times n}B_{n\times p}=C_{m\times p}\),</span> cần <b>số cột của \(A\) = số dòng của \(B\)</b>:
           <div class="st-eq">\[(AB)_{ij}=\sum_{k=1}^{n}a_{ik}b_{kj}\quad(\text{dòng } i \text{ của } A \times \text{cột } j \text{ của } B)\]</div></li>
-        <li>\(I_mA=AI_n=A\); \((AB)C=A(BC)\); \(A(B_1+B_2)=AB_1+AB_2\); \(\color{#c00000}{(AB)^\top=B^\top A^\top}\).</li>
+        <li><span class="nw">\(I_mA=AI_n=A\);</span> <span class="nw">\((AB)C=A(BC)\);</span> <span class="nw">\(A(B_1+B_2)=AB_1+AB_2\);</span> <span class="nw">\(\color{#c00000}{(AB)^\top=B^\top A^\top}\).</span></li>
       </ul>
     </article>
 
     <article class="st-card">
       <h2><span class="st-n">3</span>Định thức</h2>
       <ul>
-        <li>Chỉ ma trận <b>vuông</b> mới có định thức; \(|A|\) (hay \(\det A\)) là <b>một số</b>, có thể âm.</li>
-        <li>\(\begin{vmatrix}a&amp;b\\c&amp;d\end{vmatrix}=ad-bc\). Cấp 3: quy tắc <span class="dn">Sarrus</span>
+        <li>Chỉ ma trận <b>vuông</b> mới có định thức; \(|A|\) (hay <span class="nw">\(\det A\))</span> là <b>một số</b>, có thể âm.</li>
+        <li><span class="nw">\(\begin{vmatrix}a&amp;b\\c&amp;d\end{vmatrix}=ad-bc\).</span> Cấp 3: quy tắc <span class="dn">Sarrus</span>
           <div class="st-eq">\[|A|=a_{11}a_{22}a_{33}+a_{12}a_{23}a_{31}+a_{13}a_{21}a_{32}-a_{13}a_{22}a_{31}-a_{11}a_{23}a_{32}-a_{12}a_{21}a_{33}\]</div></li>
-        <li><span class="dn">Phần bù đại số</span> \(c_{ij}=(-1)^{i+j}|A(i\,|\,j)|\), với \(A(i\,|\,j)\) là \(A\) bỏ dòng \(i\), cột \(j\). Khai triển theo dòng \(i\): \(|A|=\sum_{j}a_{ij}c_{ij}\) (chọn dòng/cột có nhiều số 0).</li>
+        <li><span class="dn">Phần bù đại số</span> <span class="nw">\(c_{ij}=(-1)^{i+j}|A(i\,|\,j)|\),</span> với \(A(i\,|\,j)\) là \(A\) bỏ dòng <span class="nw">\(i\),</span> cột <span class="nw">\(j\).</span> Khai triển theo dòng <span class="nw">\(i\):</span> \(|A|=\sum_{j}a_{ij}c_{ij}\) (chọn dòng/cột có nhiều số 0).</li>
       </ul>
       <table class="st-tab">
         <tr><td>\(d_i\leftrightarrow d_j\)</td><td>định thức <b>đổi dấu</b></td></tr>
         <tr><td>\(\alpha d_i\)</td><td>định thức <b>nhân \(\alpha\)</b></td></tr>
         <tr><td>\(d_i+\beta d_j\)</td><td>định thức <b>không đổi</b></td></tr>
       </table>
-      <p>\(|A^\top|=|A|\) (nên biến đổi cột cũng được); có dòng 0 hoặc hai dòng tỉ lệ \(\Rightarrow|A|=0\); ma trận tam giác: \(|A|=\) tích đường chéo; \(|AB|=|A||B|\); \(\color{#c00000}{|\alpha A|=\alpha^n|A|}\).</p>
+      <p>\(|A^\top|=|A|\) (nên biến đổi cột cũng được); có dòng 0 hoặc hai dòng tỉ lệ <span class="nw">\(\Rightarrow|A|=0\);</span> ma trận tam giác: \(|A|=\) tích đường chéo; <span class="nw">\(|AB|=|A||B|\);</span> <span class="nw">\(\color{#c00000}{|\alpha A|=\alpha^n|A|}\).</span></p>
     </article>
 
     <article class="st-card">
       <h2><span class="st-n">4</span>Biến đổi sơ cấp, bậc thang và hạng</h2>
-      <p>Ba phép biến đổi sơ cấp trên dòng: \(d_i\leftrightarrow d_j\); \(\ \alpha d_i\ (\alpha\ne0)\); \(\ d_i+\beta d_j\ (i\ne j)\). \(A\sim B\) (<span class="dn">tương đương dòng</span>) nếu \(B\) có được từ \(A\) qua hữu hạn phép như vậy.</p>
+      <p>Ba phép biến đổi sơ cấp trên dòng: <span class="nw">\(d_i\leftrightarrow d_j\);</span> <span class="nw">\(\ \alpha d_i\ (\alpha\ne0)\);</span> <span class="nw">\(\ d_i+\beta d_j\ (i\ne j)\).</span> \(A\sim B\) (<span class="dn">tương đương dòng</span>) nếu \(B\) có được từ \(A\) qua hữu hạn phép như vậy.</p>
       <ul>
         <li><span class="dn">Phần tử cơ sở</span>: số khác 0 đầu tiên (từ trái) của một dòng.</li>
         <li><span class="dn">Bậc thang</span>: dòng bằng không nằm dưới; phần tử cơ sở dòng dưới nằm bên phải dòng trên. <span class="dn">Bậc thang rút gọn</span>: thêm phần tử cơ sở bằng 1 và là số khác 0 duy nhất trên cột của nó.</li>
         <li><span class="dn">Hạng</span> \(r(A)\) = số dòng khác không của <b>một dạng bậc thang</b> của \(A\) (thuật toán Gauss).</li>
-        <li>\(0\le r(A)\le\min(m,n)\); \(\ A\sim B\Rightarrow r(A)=r(B)\); \(\ r(A^\top)=r(A)\).</li>
+        <li><span class="nw">\(0\le r(A)\le\min(m,n)\);</span> <span class="nw">\(\ A\sim B\Rightarrow r(A)=r(B)\);</span> <span class="nw">\(\ r(A^\top)=r(A)\).</span></li>
       </ul>
     </article>
 
     <article class="st-card st-wide">
       <h2><span class="st-n">5</span>Hệ phương trình tuyến tính \(AX=B\)</h2>
-      <p>\(A\): ma trận hệ số, \(X\): cột ẩn, \(B\): cột hệ số tự do; <span class="dn">ma trận mở rộng</span> \(\bar A=(A\mid B)\). Đưa \(\bar A\) về bậc thang (Gauss) hoặc bậc thang rút gọn (Gauss–Jordan), rồi đọc kết quả theo định lý Kronecker–Capelli (\(n\) là số ẩn):</p>
+      <p><span class="nw">\(A\):</span> ma trận hệ số, <span class="nw">\(X\):</span> cột ẩn, <span class="nw">\(B\):</span> cột hệ số tự do; <span class="dn">ma trận mở rộng</span> <span class="nw">\(\bar A=(A\mid B)\).</span> Đưa \(\bar A\) về bậc thang (Gauss) hoặc bậc thang rút gọn (Gauss–Jordan), rồi đọc kết quả theo định lý Kronecker–Capelli <span class="nw">(\(n\)</span> là số ẩn):</p>
       <table class="st-tab st-kc">
         <thead><tr><th>Điều kiện</th><th>Dấu hiệu trên dạng bậc thang</th><th>Kết luận</th></tr></thead>
         <tbody>
@@ -1068,18 +1069,18 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
           <tr><td>\(r(\bar A)=r(A)&lt;n\)</td><td>Có cột ẩn không chứa phần tử cơ sở</td><td><b>Vô số nghiệm</b>, bậc tự do \(n-r(A)\)</td></tr>
         </tbody>
       </table>
-      <p>Ẩn ở cột không có phần tử cơ sở là <span class="dn">ẩn tự do</span> (đặt bằng tham số \(t, s,\dots\)). Hệ <span class="dn">thuần nhất</span> (\(B=\mathbf 0\)) luôn có nghiệm tầm thường \((0,\dots,0)\); khi giải chỉ cần biến đổi ma trận hệ số.</p>
-      <p><span class="dn">Hệ Cramer</span> (\(A\) vuông, \(D=|A|\ne0\)): nghiệm duy nhất \(x_j=\dfrac{D_j}{D}\), trong đó \(D_j\) là định thức của \(A\) sau khi <b>thay cột \(j\) bằng cột \(B\)</b>. Hợp với hệ cấp 2, 3 và hệ chứa tham số; với \(n\ge4\) nên dùng Gauss.</p>
+      <p>Ẩn ở cột không có phần tử cơ sở là <span class="dn">ẩn tự do</span> (đặt bằng tham số <span class="nw">\(t, s,\dots\)).</span> Hệ <span class="dn">thuần nhất</span> <span class="nw">(\(B=\mathbf 0\))</span> luôn có nghiệm tầm thường <span class="nw">\((0,\dots,0)\);</span> khi giải chỉ cần biến đổi ma trận hệ số.</p>
+      <p><span class="dn">Hệ Cramer</span> <span class="nw">(\(A\)</span> vuông, <span class="nw">\(D=|A|\ne0\)):</span> nghiệm duy nhất <span class="nw">\(x_j=\dfrac{D_j}{D}\),</span> trong đó \(D_j\) là định thức của \(A\) sau khi <b>thay cột \(j\) bằng cột \(B\)</b>. Hợp với hệ cấp 2, 3 và hệ chứa tham số; với \(n\ge4\) nên dùng Gauss.</p>
     </article>
 
     <article class="st-card">
       <h2><span class="st-n">6</span>Ma trận khả nghịch</h2>
       <ul>
-        <li>\(A\in M_n(\mathbb R)\) <span class="dn">khả nghịch</span> nếu có \(B\) với \(AB=BA=I_n\); khi đó \(B=A^{-1}\) (duy nhất). Chỉ cần kiểm tra một trong hai đẳng thức.</li>
-        <li><b>Nhận diện:</b> \(A\) khả nghịch \(\iff |A|\ne0\iff r(A)=n\iff A\sim I_n\).</li>
+        <li>\(A\in M_n(\mathbb R)\) <span class="dn">khả nghịch</span> nếu có \(B\) với <span class="nw">\(AB=BA=I_n\);</span> khi đó \(B=A^{-1}\) (duy nhất). Chỉ cần kiểm tra một trong hai đẳng thức.</li>
+        <li><b>Nhận diện:</b> \(A\) khả nghịch <span class="nw">\(\iff |A|\ne0\iff r(A)=n\iff A\sim I_n\).</span></li>
         <li><b>Cách 1:</b> \((A\mid I_n)\ \longrightarrow\ (I_n\mid A^{-1})\) bằng biến đổi dòng; gặp dòng bằng không bên trái thì \(A\) không khả nghịch.</li>
-        <li><b>Cách 2:</b> \(A^{-1}=\dfrac{1}{|A|}\operatorname{adj}A\), với \(\operatorname{adj}A=(c_{ij})^\top\) (<b>có chuyển vị</b>). Cấp 2: \(\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}^{-1}=\dfrac{1}{ad-bc}\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}\).</li>
-        <li>\((A^{-1})^{-1}=A\); \((A^\top)^{-1}=(A^{-1})^\top\); \((\alpha A)^{-1}=\tfrac1\alpha A^{-1}\); \(\color{#c00000}{(AB)^{-1}=B^{-1}A^{-1}}\).</li>
+        <li><b>Cách 2:</b> <span class="nw">\(A^{-1}=\dfrac{1}{|A|}\operatorname{adj}A\),</span> với \(\operatorname{adj}A=(c_{ij})^\top\) (<b>có chuyển vị</b>). Cấp 2: <span class="nw">\(\begin{pmatrix}a&amp;b\\c&amp;d\end{pmatrix}^{-1}=\dfrac{1}{ad-bc}\begin{pmatrix}d&amp;-b\\-c&amp;a\end{pmatrix}\).</span></li>
+        <li><span class="nw">\((A^{-1})^{-1}=A\);</span> <span class="nw">\((A^\top)^{-1}=(A^{-1})^\top\);</span> <span class="nw">\((\alpha A)^{-1}=\tfrac1\alpha A^{-1}\);</span> <span class="nw">\(\color{#c00000}{(AB)^{-1}=B^{-1}A^{-1}}\).</span></li>
       </ul>
     </article>
 
@@ -1087,21 +1088,21 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
       <h2><span class="st-n">7</span>Phương trình ma trận</h2>
       <p>Với \(A, A'\) khả nghịch:</p>
       <div class="st-eq">\[AX=B\iff X=A^{-1}B\]\[XA=C\iff X=CA^{-1}\]\[AXA'=D\iff X=A^{-1}DA'^{-1}\]</div>
-      <p>Nhân \(A^{-1}\) về <b>đúng phía</b> có \(A\). Nếu \(A\) không vuông hoặc không khả nghịch: đặt \(X\) gồm các ẩn, nhân ra và giải hệ phương trình.</p>
+      <p>Nhân \(A^{-1}\) về <b>đúng phía</b> có <span class="nw">\(A\).</span> Nếu \(A\) không vuông hoặc không khả nghịch: đặt \(X\) gồm các ẩn, nhân ra và giải hệ phương trình.</p>
     </article>
 
     <article class="st-card st-warn st-wide">
       <h2>Những lỗi hay gặp</h2>
       <ul class="st-cols">
-        <li>Viết \(AB=BA\): nói chung <b>sai</b>, tích ma trận không giao hoán.</li>
+        <li>Viết <span class="nw">\(AB=BA\):</span> nói chung <b>sai</b>, tích ma trận không giao hoán.</li>
         <li>Nhân hai ma trận khi số cột của ma trận trước khác số dòng của ma trận sau.</li>
         <li>Cộng hai ma trận khác cấp.</li>
-        <li>Viết \((AB)^\top=A^\top B^\top\) hay \((AB)^{-1}=A^{-1}B^{-1}\): phải <b>đảo thứ tự</b>.</li>
-        <li>Giải \(XA=C\) thành \(X=A^{-1}C\): đúng là \(X=CA^{-1}\).</li>
+        <li>Viết \((AB)^\top=A^\top B^\top\) hay <span class="nw">\((AB)^{-1}=A^{-1}B^{-1}\):</span> phải <b>đảo thứ tự</b>.</li>
+        <li>Giải \(XA=C\) thành <span class="nw">\(X=A^{-1}C\):</span> đúng là <span class="nw">\(X=CA^{-1}\).</span></li>
         <li>Đếm hạng trên ma trận ban đầu, chưa đưa về dạng bậc thang.</li>
-        <li>Nhân một dòng với \(\alpha\) mà quên nhân định thức theo; nhầm \(|\alpha A|=\alpha|A|\) (đúng là \(\alpha^n|A|\)).</li>
-        <li>Quên chuyển vị khi lập \(\operatorname{adj}A\).</li>
-        <li>Quên ghi điều kiện tham số khi biện luận (ví dụ \(m\ne1\), \(m=1\)).</li>
+        <li>Nhân một dòng với \(\alpha\) mà quên nhân định thức theo; nhầm \(|\alpha A|=\alpha|A|\) (đúng là <span class="nw">\(\alpha^n|A|\)).</span></li>
+        <li>Quên chuyển vị khi lập <span class="nw">\(\operatorname{adj}A\).</span></li>
+        <li>Quên ghi điều kiện tham số khi biện luận (ví dụ <span class="nw">\(m\ne1\),</span> <span class="nw">\(m=1\)).</span></li>
       </ul>
     </article>
 
@@ -1200,18 +1201,18 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
 
       <h3>Mở đầu: Hình ảnh của sự hỗn loạn</h3>
       <p>Người ta có thể tính \(e\) đến hàng nghìn tỷ chữ số nhưng sẽ không bao giờ chạm tới chữ số cuối cùng. Dãy chữ số ấy không lặp lại, không tuần hoàn, không theo một khuôn mẫu nào mắt thường nhận ra được. Toán học gọi \(e\) là một số siêu việt: nó không là nghiệm của bất kỳ phương trình đa thức nào với hệ số nguyên. Ta có thể tiến lại gần \(e\) mãi mãi nhưng chẳng bao giờ viết nó ra trọn vẹn.</p>
-      <p>Nếu chỉ nhìn ở bề mặt, một thứ như vậy là hình ảnh hoàn hảo của sự hỗn loạn. Thế nhưng hiếm có con số nào chứa đựng trật tự sâu xa như \(e\).</p>
+      <p>Nếu chỉ nhìn ở bề mặt, một thứ như vậy là hình ảnh hoàn hảo của sự hỗn loạn. Thế nhưng hiếm có con số nào chứa đựng trật tự sâu xa như <span class="nw">\(e\).</span></p>
 
       <h3>1. Sinh ra từ sự thay đổi</h3>
       <p>\(e\) không được phát minh. Nó được phát hiện khi con người đặt ra một câu hỏi rất đời thường: với lãi suất 100% một năm, nếu tiền lãi được nhập vào gốc liên tục, từng khoảnh khắc một, thì sau một năm số tiền sẽ lớn đến mức nào?</p>
       <p>Nhập lãi theo 12 tháng, rồi 365 ngày, rồi từng giây, từng phần nghìn giây… Số tiền tăng lên, nhưng không bùng nổ đến vô tận. Nó tiến dần về một giới hạn xác định: gấp đúng \(e\) lần số vốn ban đầu.</p>
       <div class="fbox"><p class="fbox-t">Giới hạn của lãi kép liên tục</p>\[ e = \lim_{n\to\infty}\left(1+\frac1n\right)^{n} \]</div>
-      <p>Ở mỗi bước hữu hạn, ta chỉ thấy những con số chắp vá, đứt quãng. Trật tự chỉ hiện ra khi số bước tiến đến vô hạn. Có lẽ đó là bài học đầu tiên từ \(e\): <i>quy luật không nằm trong từng khoảnh khắc riêng lẻ mà ẩn mình trong toàn bộ dòng chảy.</i></p>
+      <p>Ở mỗi bước hữu hạn, ta chỉ thấy những con số chắp vá, đứt quãng. Trật tự chỉ hiện ra khi số bước tiến đến vô hạn. Có lẽ đó là bài học đầu tiên từ <span class="nw">\(e\):</span> <i>quy luật không nằm trong từng khoảnh khắc riêng lẻ mà ẩn mình trong toàn bộ dòng chảy.</i></p>
 
       <h4>1.1. Mô hình lãi kép và giới hạn</h4>
-      <p>Giả sử ban đầu ta có số vốn \(P\), lãi suất 100% một năm. Nếu nhập lãi \(n\) lần trong năm, mỗi kỳ có lãi suất \(1/n\). Sau mỗi kỳ, số tiền được nhân với \(1+\frac1n\). Sau \(n\) kỳ, tổng số tiền là:</p>
+      <p>Giả sử ban đầu ta có số vốn <span class="nw">\(P\),</span> lãi suất 100% một năm. Nếu nhập lãi \(n\) lần trong năm, mỗi kỳ có lãi suất <span class="nw">\(1/n\).</span> Sau mỗi kỳ, số tiền được nhân với <span class="nw">\(1+\frac1n\).</span> Sau \(n\) kỳ, tổng số tiền là:</p>
       <p class="eq">\[ A_n = P\left(1+\frac1n\right)^{n}. \]</p>
-      <p>Để dễ theo dõi, đặt \(P=1\). Khi đó, số tiền cuối năm là \(A_n=\left(1+\frac1n\right)^{n}\). Ta thử một số giá trị:</p>
+      <p>Để dễ theo dõi, đặt <span class="nw">\(P=1\).</span> Khi đó, số tiền cuối năm là <span class="nw">\(A_n=\left(1+\frac1n\right)^{n}\).</span> Ta thử một số giá trị:</p>
       <div class="etable"><table>
         <thead><tr><th>Số lần nhập lãi \(n\)</th><th>Số tiền cuối năm \(A_n\)</th></tr></thead>
         <tbody>
@@ -1219,84 +1220,84 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
           <tr><td>12</td><td>2,6130</td></tr><tr><td>365</td><td>2,7146</td></tr><tr><td>\(n\to\infty\)</td><td>\(e\approx 2{,}71828\)</td></tr>
         </tbody></table></div>
       <p>Khi số lần nhập lãi tăng, số tiền cuối năm tiến gần đến 2,71828…, chứ không tăng vô hạn.</p>
-      <p>Đặt \(a_n=\left(1+\frac1n\right)^{n}\). Ta có thể chứng minh dãy \((a_n)\) tăng và bị chặn trên. Theo định lý hội tụ của dãy đơn điệu, dãy ấy hội tụ đến một giới hạn hữu hạn. Giới hạn đó chính là \(e\).</p>
+      <p>Đặt <span class="nw">\(a_n=\left(1+\frac1n\right)^{n}\).</span> Ta có thể chứng minh dãy \((a_n)\) tăng và bị chặn trên. Theo định lý hội tụ của dãy đơn điệu, dãy ấy hội tụ đến một giới hạn hữu hạn. Giới hạn đó chính là <span class="nw">\(e\).</span></p>
 
       <h4>1.2. Vì sao đây là quá trình tăng trưởng liên tục?</h4>
-      <p>Ta tổng quát hóa mô hình. Giả sử lãi suất danh nghĩa hằng năm là \(r\), và lãi được nhập \(n\) lần trong một năm. Khi đó, \(A_n=P\left(1+\frac rn\right)^{n}\). Khi \(n\to\infty\),</p>
+      <p>Ta tổng quát hóa mô hình. Giả sử lãi suất danh nghĩa hằng năm là <span class="nw">\(r\),</span> và lãi được nhập \(n\) lần trong một năm. Khi đó, <span class="nw">\(A_n=P\left(1+\frac rn\right)^{n}\).</span> Khi <span class="nw">\(n\to\infty\),</span></p>
       <p class="eq">\[ \lim_{n\to\infty} P\left(1+\frac rn\right)^{n} = Pe^{r}. \]</p>
-      <p>Với \(r=1\), ta thu được \(Pe\). Với lãi suất \(r=0{,}05\), số tiền cuối năm trong mô hình nhập lãi liên tục là \(A=Pe^{0{,}05}\).</p>
+      <p>Với <span class="nw">\(r=1\),</span> ta thu được <span class="nw">\(Pe\).</span> Với lãi suất <span class="nw">\(r=0{,}05\),</span> số tiền cuối năm trong mô hình nhập lãi liên tục là <span class="nw">\(A=Pe^{0{,}05}\).</span></p>
 
       <h3>2. Biến đổi mà vẫn là chính nó</h3>
       <p>Hàm số \(e^x\) có một đặc tính hiếm có: tốc độ thay đổi của nó bằng chính nó. Nó biến đổi không ngừng, nhưng trong từng nhịp biến đổi, nó vẫn giữ nguyên bản thể của mình.</p>
       <div class="fbox"><p class="fbox-t">Đạo hàm của hàm mũ</p>\[ \frac{d}{dx}e^{x} = e^{x} \]</div>
       <div class="muse"><p class="fbox-t">Chiêm nghiệm</p><p>Hơn hai nghìn năm trước, Heraclitus nói rằng vạn vật đều trôi chảy, không ai tắm hai lần trên cùng một dòng sông. Nhưng ông cũng tin rằng bên dưới dòng chảy bất tận ấy luôn có một Logos, một lý lẽ chung chi phối tất cả. Ông để lại một chiêm nghiệm kín đáo: <i>“Tự nhiên ưa ẩn mình.”</i></p></div>
-      <p>Có thể xem \(e\) là hình hài bằng con số của Logos: biến động liên tục nhưng tuân theo một quy luật không đổi. Có lẽ vì thế mà tự nhiên chọn \(e\). Dân số sinh sôi, vi khuẩn nhân đôi, chất phóng xạ phân rã, vật nóng nguội dần, âm thanh tắt dần trong không gian… Những hiện tượng tưởng như chẳng liên quan lại cùng chung một nhịp \(e\). Không phải ngẫu nhiên mà logarit cơ số \(e\) được gọi là logarit tự nhiên.</p>
+      <p>Có thể xem \(e\) là hình hài bằng con số của Logos: biến động liên tục nhưng tuân theo một quy luật không đổi. Có lẽ vì thế mà tự nhiên chọn <span class="nw">\(e\).</span> Dân số sinh sôi, vi khuẩn nhân đôi, chất phóng xạ phân rã, vật nóng nguội dần, âm thanh tắt dần trong không gian… Những hiện tượng tưởng như chẳng liên quan lại cùng chung một nhịp <span class="nw">\(e\).</span> Không phải ngẫu nhiên mà logarit cơ số \(e\) được gọi là logarit tự nhiên.</p>
 
       <h4>2.1. Chứng minh đạo hàm bằng định nghĩa</h4>
-      <p>Cho một hàm số \(y=f(x)\). Khi \(x\) tăng từ \(x\) lên \(x+h\), tốc độ thay đổi trung bình là \(\frac{f(x+h)-f(x)}{h}\). Đạo hàm là giới hạn khi \(h\to0\). Xét hàm \(f(x)=e^x\). Ta có:</p>
+      <p>Cho một hàm số <span class="nw">\(y=f(x)\).</span> Khi \(x\) tăng từ \(x\) lên <span class="nw">\(x+h\),</span> tốc độ thay đổi trung bình là <span class="nw">\(\frac{f(x+h)-f(x)}{h}\).</span> Đạo hàm là giới hạn khi <span class="nw">\(h\to0\).</span> Xét hàm <span class="nw">\(f(x)=e^x\).</span> Ta có:</p>
       <p class="eq">\[ \begin{aligned} f'(x) &= \lim_{h\to0}\frac{e^{x+h}-e^{x}}{h} = \lim_{h\to0}\frac{e^{x}e^{h}-e^{x}}{h} = e^{x}\lim_{h\to0}\frac{e^{h}-1}{h}. \end{aligned} \]</p>
-      <p>Theo tính chất của hàm mũ tự nhiên, \(\lim_{h\to0}\frac{e^{h}-1}{h}=1\). Do đó, \(f'(x)=e^x\). Tại mỗi thời điểm \(x\), tốc độ tăng tức thời của \(e^x\) bằng đúng giá trị hiện tại của nó.</p>
+      <p>Theo tính chất của hàm mũ tự nhiên, <span class="nw">\(\lim_{h\to0}\frac{e^{h}-1}{h}=1\).</span> Do đó, <span class="nw">\(f'(x)=e^x\).</span> Tại mỗi thời điểm <span class="nw">\(x\),</span> tốc độ tăng tức thời của \(e^x\) bằng đúng giá trị hiện tại của nó.</p>
 
       <h4>2.2. Nghiệm tổng quát của phương trình vi phân</h4>
-      <p>Nếu xét các hàm số thực khả vi trên một khoảng, mọi nghiệm của phương trình vi phân \(y'=y\) đều có dạng \(y=Ce^{x}\) với \(C\) là hằng số. Thật vậy, nếu \(y'=y\) và \(y\neq0\), ta có thể viết \(\frac{y'}{y}=1\). Lấy tích phân hai vế theo \(x\): \(\ln|y|=x+C_1\). Suy ra \(y=Ce^{x}\). Trong đó \(C=0\) cũng cho nghiệm \(y=0\). Tổng quát hơn, nếu ta yêu cầu \(y'=ky\), với \(k\) là hằng số, thì nghiệm là:</p>
+      <p>Nếu xét các hàm số thực khả vi trên một khoảng, mọi nghiệm của phương trình vi phân \(y'=y\) đều có dạng \(y=Ce^{x}\) với \(C\) là hằng số. Thật vậy, nếu \(y'=y\) và <span class="nw">\(y\neq0\),</span> ta có thể viết <span class="nw">\(\frac{y'}{y}=1\).</span> Lấy tích phân hai vế theo <span class="nw">\(x\):</span> <span class="nw">\(\ln|y|=x+C_1\).</span> Suy ra <span class="nw">\(y=Ce^{x}\).</span> Trong đó \(C=0\) cũng cho nghiệm <span class="nw">\(y=0\).</span> Tổng quát hơn, nếu ta yêu cầu <span class="nw">\(y'=ky\),</span> với \(k\) là hằng số, thì nghiệm là:</p>
       <div class="fbox"><p class="fbox-t">Nghiệm tổng quát</p>\[ y = Ce^{kx} \]</div>
       <p>Đây chính là lý do hàm mũ xuất hiện trong nhiều mô hình tăng trưởng và suy giảm.</p>
 
       <h3>3. Trật tự của sự ngẫu nhiên</h3>
       <p>Kỳ diệu hơn cả, \(e\) xuất hiện ngay giữa lòng sự tùy tiện.</p>
-      <p>Một trăm người gửi mũ, rồi nhận lại mũ một cách hoàn toàn ngẫu nhiên. Xác suất để không một ai nhận đúng chiếc mũ của mình là bao nhiêu? Xấp xỉ \(1/e\). Một nghìn người, một triệu người hay cả nhân loại, kết quả vẫn tiến về con số ấy. <i>Khi quy mô đủ lớn, sự ngẫu nhiên để lộ ra một trật tự.</i></p>
-      <p>Hay hãy nghĩ đến những đại lượng được tạo nên từ vô số tác động nhỏ, mỗi tác động đều bất định. Khi gom đủ nhiều những đại lượng như thế, ta thường thu được một đường cong hình chuông quen thuộc. Và ngay trong công thức của đường cong ấy lại có \(e\).</p>
+      <p>Một trăm người gửi mũ, rồi nhận lại mũ một cách hoàn toàn ngẫu nhiên. Xác suất để không một ai nhận đúng chiếc mũ của mình là bao nhiêu? Xấp xỉ <span class="nw">\(1/e\).</span> Một nghìn người, một triệu người hay cả nhân loại, kết quả vẫn tiến về con số ấy. <i>Khi quy mô đủ lớn, sự ngẫu nhiên để lộ ra một trật tự.</i></p>
+      <p>Hay hãy nghĩ đến những đại lượng được tạo nên từ vô số tác động nhỏ, mỗi tác động đều bất định. Khi gom đủ nhiều những đại lượng như thế, ta thường thu được một đường cong hình chuông quen thuộc. Và ngay trong công thức của đường cong ấy lại có <span class="nw">\(e\).</span></p>
       <div class="fbox"><p class="fbox-t">Hàm mật độ xác suất của phân phối chuẩn</p>\[ f(x) = \frac{1}{\sigma\sqrt{2\pi}}\, e^{-\frac{(x-\mu)^2}{2\sigma^2}} \]</div>
       <p>Từng cá thể là bất định, nhưng tổng thể lại tuân theo một trật tự chặt chẽ. <i>Hỗn loạn không phải là sự vắng mặt của quy luật. Hỗn loạn chỉ là cách trật tự hiện ra khi ta đứng quá gần.</i></p>
 
       <h4>3.1. Bài toán gửi và nhận lại mũ (Derangement)</h4>
-      <p>Giả sử có \(n\) người, mỗi người gửi một chiếc mũ riêng biệt. Các chiếc mũ được phân phát ngẫu nhiên. Ta cần tính xác suất để không một ai nhận đúng chiếc mũ của mình. Với 2 người, \(P_2=\frac12\). Với 3 người, \(P_3=\frac26=\frac13\). Đặt \(D_n\) là số cách phân phát mà không ai nhận đúng mũ. Dùng nguyên lý bao hàm – loại trừ:</p>
+      <p>Giả sử có \(n\) người, mỗi người gửi một chiếc mũ riêng biệt. Các chiếc mũ được phân phát ngẫu nhiên. Ta cần tính xác suất để không một ai nhận đúng chiếc mũ của mình. Với 2 người, <span class="nw">\(P_2=\frac12\).</span> Với 3 người, <span class="nw">\(P_3=\frac26=\frac13\).</span> Đặt \(D_n\) là số cách phân phát mà không ai nhận đúng mũ. Dùng nguyên lý bao hàm – loại trừ:</p>
       <p class="eq">\[ D_n = n! - \binom n1 (n-1)! + \binom n2 (n-2)! - \cdots + (-1)^n\binom nn (n-n)!. \]</p>
-      <p>Vì \(\binom nk (n-k)! = \frac{n!}{k!}\), nên \(D_n = n!\sum_{k=0}^{n}\frac{(-1)^k}{k!}\). Xác suất cần tìm là \(P_n=\frac{D_n}{n!}=\sum_{k=0}^{n}\frac{(-1)^k}{k!}\). Khi \(n\to\infty\), tổng này tiến tới chuỗi \(e^{-1}\). Vậy:</p>
+      <p>Vì <span class="nw">\(\binom nk (n-k)! = \frac{n!}{k!}\),</span> nên <span class="nw">\(D_n = n!\sum_{k=0}^{n}\frac{(-1)^k}{k!}\).</span> Xác suất cần tìm là <span class="nw">\(P_n=\frac{D_n}{n!}=\sum_{k=0}^{n}\frac{(-1)^k}{k!}\).</span> Khi <span class="nw">\(n\to\infty\),</span> tổng này tiến tới chuỗi <span class="nw">\(e^{-1}\).</span> Vậy:</p>
       <div class="fbox"><p class="fbox-t">Xác suất giới hạn</p>\[ \lim_{n\to\infty} P_n = \frac1e \approx 0{,}367879 \]</div>
       <p>Khi số người tăng rất lớn, xác suất không ai nhận đúng mũ của mình tiến gần đến 36,8%.</p>
 
       <h4>3.2. Định lý giới hạn trung tâm</h4>
-      <p>Tại sao phân phối chuẩn lại xuất hiện trong tự nhiên? Định lý giới hạn trung tâm nói rằng tổng hoặc trung bình của nhiều biến ngẫu nhiên độc lập, cùng phân phối và có phương sai hữu hạn, sau khi được chuẩn hóa thích hợp, sẽ hội tụ về phân phối chuẩn khi số lượng biến tăng lên. Giả sử \(X_1, X_2, \dots, X_n\) là các biến ngẫu nhiên độc lập, cùng phân phối, có kỳ vọng \(\mu\) và phương sai \(\sigma^2\). Khi đó:</p>
+      <p>Tại sao phân phối chuẩn lại xuất hiện trong tự nhiên? Định lý giới hạn trung tâm nói rằng tổng hoặc trung bình của nhiều biến ngẫu nhiên độc lập, cùng phân phối và có phương sai hữu hạn, sau khi được chuẩn hóa thích hợp, sẽ hội tụ về phân phối chuẩn khi số lượng biến tăng lên. Giả sử \(X_1, X_2, \dots, X_n\) là các biến ngẫu nhiên độc lập, cùng phân phối, có kỳ vọng \(\mu\) và phương sai <span class="nw">\(\sigma^2\).</span> Khi đó:</p>
       <p class="eq">\[ \frac{\sum_{i=1}^{n} X_i - n\mu}{\sigma\sqrt n} \]</p>
-      <p>hội tụ về phân phối chuẩn tắc khi \(n\to\infty\). Điều này giải thích vì sao phân phối chuẩn thường xuất hiện trong sai số đo lường và nhiều hiện tượng tổng hợp từ nhiều tác động nhỏ.</p>
+      <p>hội tụ về phân phối chuẩn tắc khi <span class="nw">\(n\to\infty\).</span> Điều này giải thích vì sao phân phối chuẩn thường xuất hiện trong sai số đo lường và nhiều hiện tượng tổng hợp từ nhiều tác động nhỏ.</p>
 
       <h3>4. Vô hạn được dựng từ những điều nhỏ bé</h3>
       <p>\(e\) còn là tổng của một chuỗi vô hạn:</p>
       <div class="fbox"><p class="fbox-t">Chuỗi Taylor của \(e\)</p>\[ e = 1 + \frac1{1!} + \frac1{2!} + \frac1{3!} + \frac1{4!} + \cdots = \sum_{n=0}^{\infty}\frac1{n!} \]</div>
-      <p>Các số hạng nhỏ dần rất nhanh, nhỏ đến mức tưởng như không đáng kể. Nhưng chỉ cần thiếu đi một số hạng mỏng manh ấy, ta sẽ không bao giờ có được \(e\).</p>
+      <p>Các số hạng nhỏ dần rất nhanh, nhỏ đến mức tưởng như không đáng kể. Nhưng chỉ cần thiếu đi một số hạng mỏng manh ấy, ta sẽ không bao giờ có được <span class="nw">\(e\).</span></p>
       <p>Một con số vô tận được dựng nên từ vô số điều bé nhỏ. Một đời người có lẽ cũng thế: được dệt nên từ những ngày bình lặng, những lựa chọn trong chớp mắt, những điều ta không nhận ra tầm vóc cho đến khi ngoảnh lại nhìn cả hành trình.</p>
 
       <h4>4.1. Vì sao tổng này hội tụ?</h4>
-      <p>Đặt \(S_N=\sum_{n=0}^{N}\frac1{n!}\). Các tổng riêng \(S_0=1,\ S_1=2,\ S_2=2{,}5,\ S_3=2{,}666666\ldots\) tiến gần đến \(2{,}718281828\ldots\). Để chứng minh chuỗi hội tụ, ta dùng tiêu chuẩn tỷ số. Đặt \(a_n=1/n!\), khi đó \(\frac{a_{n+1}}{a_n}=\frac1{n+1}\longrightarrow 0<1\). Vậy chuỗi \(\sum 1/n!\) hội tụ tuyệt đối.</p>
+      <p>Đặt <span class="nw">\(S_N=\sum_{n=0}^{N}\frac1{n!}\).</span> Các tổng riêng \(S_0=1,\ S_1=2,\ S_2=2{,}5,\ S_3=2{,}666666\ldots\) tiến gần đến <span class="nw">\(2{,}718281828\ldots\).</span> Để chứng minh chuỗi hội tụ, ta dùng tiêu chuẩn tỷ số. Đặt <span class="nw">\(a_n=1/n!\),</span> khi đó <span class="nw">\(\frac{a_{n+1}}{a_n}=\frac1{n+1}\longrightarrow 0<1\).</span> Vậy chuỗi \(\sum 1/n!\) hội tụ tuyệt đối.</p>
 
-      <h4>4.2. Vì sao tổng vô hạn lại bằng \(e\)?</h4>
-      <p>Từ khai triển Taylor của hàm mũ: \(e^{x}=\sum_{n=0}^{\infty}\frac{x^n}{n!}\). Khai triển này đúng với mọi \(x\in\mathbb R\), và cả \(x\in\mathbb C\). Cho \(x=1\), ta thu được \(e^{1}=\sum_{n=0}^{\infty}\frac{1^n}{n!}\). Do \(1^n=1\) và \(e^1=e\), suy ra \(e=\sum_{n=0}^{\infty}\frac1{n!}\). Như vậy, chuỗi giai thừa là trường hợp riêng của khai triển Taylor của hàm mũ.</p>
+      <h4>4.2. Vì sao tổng vô hạn lại bằng <span class="nw">\(e\)?</span></h4>
+      <p>Từ khai triển Taylor của hàm mũ: <span class="nw">\(e^{x}=\sum_{n=0}^{\infty}\frac{x^n}{n!}\).</span> Khai triển này đúng với mọi <span class="nw">\(x\in\mathbb R\),</span> và cả <span class="nw">\(x\in\mathbb C\).</span> Cho <span class="nw">\(x=1\),</span> ta thu được <span class="nw">\(e^{1}=\sum_{n=0}^{\infty}\frac{1^n}{n!}\).</span> Do \(1^n=1\) và <span class="nw">\(e^1=e\),</span> suy ra <span class="nw">\(e=\sum_{n=0}^{\infty}\frac1{n!}\).</span> Như vậy, chuỗi giai thừa là trường hợp riêng của khai triển Taylor của hàm mũ.</p>
 
-      <h4>4.3. Có thực sự cần vô hạn số hạng để tính \(e\)?</h4>
-      <p>Để xác định chính xác tổng bằng \(e\), ta dùng chuỗi vô hạn. Nhưng để tính gần đúng, ta chỉ cần một số hữu hạn số hạng. Nếu dừng ở \(S_N\), sai số là \(R_N=e-S_N=\sum_{n=N+1}^{\infty}\frac1{n!}\). Với \(N\ge1\), có thể chặn sai số bởi:</p>
+      <h4>4.3. Có thực sự cần vô hạn số hạng để tính <span class="nw">\(e\)?</span></h4>
+      <p>Để xác định chính xác tổng bằng <span class="nw">\(e\),</span> ta dùng chuỗi vô hạn. Nhưng để tính gần đúng, ta chỉ cần một số hữu hạn số hạng. Nếu dừng ở <span class="nw">\(S_N\),</span> sai số là <span class="nw">\(R_N=e-S_N=\sum_{n=N+1}^{\infty}\frac1{n!}\).</span> Với <span class="nw">\(N\ge1\),</span> có thể chặn sai số bởi:</p>
       <div class="fbox"><p class="fbox-t">Đánh giá sai số</p>\[ 0 < R_N \le \frac{N+2}{(N+1)!\,(N+1)} \]</div>
       <p>Giới hạn sai số này giảm rất nhanh khi \(N\) tăng. Ta không cần viết ra vô hạn số hạng để tính \(e\) với độ chính xác cao, mà cần quy luật kiểm soát phần chưa tính.</p>
 
       <h3>5. Đẳng thức đẹp nhất toán học</h3>
       <p>Từ công thức của Euler, ta có một đẳng thức đã trở thành huyền thoại:</p>
       <div class="fbox"><p class="fbox-t">Đẳng thức Euler</p>\[ e^{i\pi} + 1 = 0 \]</div>
-      <p>\(e\) của sự tăng trưởng liên tục. \(i\), đơn vị ảo mà con người từng ngờ vực. \(\pi\) của vòng tròn hoàn hảo. 1 của sự khởi đầu, và 0 của hư không. Năm hằng số đến từ những miền rất khác nhau của toán học gặp nhau trong một dòng duy nhất, trong sự cân bằng tuyệt đối.</p>
+      <p>\(e\) của sự tăng trưởng liên tục. <span class="nw">\(i\),</span> đơn vị ảo mà con người từng ngờ vực. \(\pi\) của vòng tròn hoàn hảo. 1 của sự khởi đầu, và 0 của hư không. Năm hằng số đến từ những miền rất khác nhau của toán học gặp nhau trong một dòng duy nhất, trong sự cân bằng tuyệt đối.</p>
       <div class="muse"><p class="fbox-t">Chiêm nghiệm</p><p>Heraclitus từng nói: <i>“Sự hài hòa ẩn giấu sâu sắc hơn sự hài hòa hiển lộ.”</i> Khó có cấu trúc nào minh chứng cho câu nói ấy đẹp đẽ hơn đẳng thức này.</p></div>
 
       <h4>5.1. Công thức Euler</h4>
-      <p>Công thức Euler phát biểu rằng với mọi \(x\in\mathbb R\):</p>
+      <p>Công thức Euler phát biểu rằng với mọi <span class="nw">\(x\in\mathbb R\):</span></p>
       <div class="fbox"><p class="fbox-t">Công thức Euler</p>\[ e^{ix} = \cos x + i\sin x \]</div>
-      <p>Chứng minh dựa trên khai triển Taylor. Ta có \(e^{z}=1+z+\frac{z^2}{2!}+\frac{z^3}{3!}+\cdots\). Thay \(z=ix\):</p>
+      <p>Chứng minh dựa trên khai triển Taylor. Ta có <span class="nw">\(e^{z}=1+z+\frac{z^2}{2!}+\frac{z^3}{3!}+\cdots\).</span> Thay <span class="nw">\(z=ix\):</span></p>
       <p class="eq">\[ e^{ix} = 1 + ix + \frac{(ix)^2}{2!} + \frac{(ix)^3}{3!} + \cdots. \]</p>
-      <p>Do \(i^2=-1\), các lũy thừa của \(i\) tuần hoàn: \(i, -1, -i, 1, i, \ldots\). Nhóm các số hạng thực và ảo:</p>
+      <p>Do <span class="nw">\(i^2=-1\),</span> các lũy thừa của \(i\) tuần hoàn: <span class="nw">\(i, -1, -i, 1, i, \ldots\).</span> Nhóm các số hạng thực và ảo:</p>
       <p class="eq">\[ e^{ix} = \left(1 - \frac{x^2}{2!} + \frac{x^4}{4!} - \cdots\right) + i\left(x - \frac{x^3}{3!} + \frac{x^5}{5!} - \cdots\right). \]</p>
-      <p>Nhận diện chuỗi Taylor của \(\cos x\) và \(\sin x\), ta được \(e^{ix}=\cos x+i\sin x\).</p>
+      <p>Nhận diện chuỗi Taylor của \(\cos x\) và <span class="nw">\(\sin x\),</span> ta được <span class="nw">\(e^{ix}=\cos x+i\sin x\).</span></p>
 
       <h4>5.2. Thay \(x=\pi\) và ý nghĩa hình học</h4>
-      <p>Ta biết \(\cos\pi=-1\) và \(\sin\pi=0\). Áp dụng công thức Euler: \(e^{i\pi}=-1+i\cdot0=-1\). Cộng 1 vào hai vế, ta được \(e^{i\pi}+1=0\).</p>
-      <p>Trên mặt phẳng phức, \(e^{ix}=\cos x+i\sin x\) cho thấy điểm biểu diễn \(e^{ix}\) có tọa độ \((\cos x,\sin x)\) và \(|e^{ix}|=1\). Điểm này di chuyển trên đường tròn đơn vị.</p>
-      <p>Khi \(x=0\), điểm nằm tại 1. Khi \(x=\pi/2\), điểm nằm tại \(i\). Khi \(x=\pi\), điểm nằm tại \(-1\). Khi \(x=2\pi\), điểm trở về 1. Đó là lý do số mũ phức liên hệ sâu sắc với chuyển động quay và dao động tuần hoàn.</p>
+      <p>Ta biết \(\cos\pi=-1\) và <span class="nw">\(\sin\pi=0\).</span> Áp dụng công thức Euler: <span class="nw">\(e^{i\pi}=-1+i\cdot0=-1\).</span> Cộng 1 vào hai vế, ta được <span class="nw">\(e^{i\pi}+1=0\).</span></p>
+      <p>Trên mặt phẳng phức, \(e^{ix}=\cos x+i\sin x\) cho thấy điểm biểu diễn \(e^{ix}\) có tọa độ \((\cos x,\sin x)\) và <span class="nw">\(|e^{ix}|=1\).</span> Điểm này di chuyển trên đường tròn đơn vị.</p>
+      <p>Khi <span class="nw">\(x=0\),</span> điểm nằm tại 1. Khi <span class="nw">\(x=\pi/2\),</span> điểm nằm tại <span class="nw">\(i\).</span> Khi <span class="nw">\(x=\pi\),</span> điểm nằm tại <span class="nw">\(-1\).</span> Khi <span class="nw">\(x=2\pi\),</span> điểm trở về 1. Đó là lý do số mũ phức liên hệ sâu sắc với chuyển động quay và dao động tuần hoàn.</p>
       <figure class="essay-fig">
         <svg viewBox="-150 -140 300 280" role="img" aria-label="Đường tròn đơn vị trên mặt phẳng phức, điểm e mũ i theta có tọa độ cos theta, sin theta">
           <g class="grid"><line x1="-125" y1="-125" x2="-125" y2="125"/><line x1="-100" y1="-125" x2="-100" y2="125"/><line x1="-75" y1="-125" x2="-75" y2="125"/><line x1="-50" y1="-125" x2="-50" y2="125"/><line x1="-25" y1="-125" x2="-25" y2="125"/><line x1="0" y1="-125" x2="0" y2="125"/><line x1="25" y1="-125" x2="25" y2="125"/><line x1="50" y1="-125" x2="50" y2="125"/><line x1="75" y1="-125" x2="75" y2="125"/><line x1="100" y1="-125" x2="100" y2="125"/><line x1="125" y1="-125" x2="125" y2="125"/><line x1="-125" y1="-125" x2="125" y2="-125"/><line x1="-125" y1="-100" x2="125" y2="-100"/><line x1="-125" y1="-75" x2="125" y2="-75"/><line x1="-125" y1="-50" x2="125" y2="-50"/><line x1="-125" y1="-25" x2="125" y2="-25"/><line x1="-125" y1="0" x2="125" y2="0"/><line x1="-125" y1="25" x2="125" y2="25"/><line x1="-125" y1="50" x2="125" y2="50"/><line x1="-125" y1="75" x2="125" y2="75"/><line x1="-125" y1="100" x2="125" y2="100"/><line x1="-125" y1="125" x2="125" y2="125"/></g>
@@ -1339,19 +1340,19 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
       </figure>
       <p>Logo của trang là chữ <i>mt</i> viết tay, ở đầu nét lượn có một bông mai vàng nhỏ. Hoa mai thường có năm cánh xếp đều quanh nhụy, giống năm đỉnh của một <b>ngũ giác đều</b>. Và trong ngũ giác đều có giấu một con số rất nổi tiếng.</p>
       <h3>Một câu hỏi nhỏ</h3>
-      <p>Gọi cạnh ngũ giác đều là \(a\), đường chéo là \(d\). Đường chéo dài gấp mấy lần cạnh?</p>
+      <p>Gọi cạnh ngũ giác đều là <span class="nw">\(a\),</span> đường chéo là <span class="nw">\(d\).</span> Đường chéo dài gấp mấy lần cạnh?</p>
       <h3>Lời giải bằng định lý Ptolemy</h3>
-      <p>Năm đỉnh của ngũ giác đều cùng nằm trên một đường tròn. Lấy bốn đỉnh \(A, B, C, D\): tứ giác \(ABCD\) nội tiếp, có ba cạnh \(AB = BC = CD = a\), cạnh còn lại \(AD = d\), hai đường chéo \(AC = BD = d\).</p>
+      <p>Năm đỉnh của ngũ giác đều cùng nằm trên một đường tròn. Lấy bốn đỉnh <span class="nw">\(A, B, C, D\):</span> tứ giác \(ABCD\) nội tiếp, có ba cạnh <span class="nw">\(AB = BC = CD = a\),</span> cạnh còn lại <span class="nw">\(AD = d\),</span> hai đường chéo <span class="nw">\(AC = BD = d\).</span></p>
       <p>Định lý Ptolemy nói rằng trong tứ giác nội tiếp, tích hai đường chéo bằng tổng các tích hai cặp cạnh đối:</p>
       <p class="eq">\[ AC \cdot BD = AB \cdot CD + AD \cdot BC \quad\Longrightarrow\quad d^2 = a^2 + a d. \]</p>
-      <p>Chia hai vế cho \(a^2\) và đặt \(x = d/a\), ta được \(x^2 = x + 1\). Nghiệm dương của phương trình này là</p>
+      <p>Chia hai vế cho \(a^2\) và đặt <span class="nw">\(x = d/a\),</span> ta được <span class="nw">\(x^2 = x + 1\).</span> Nghiệm dương của phương trình này là</p>
       <p class="eq">\[ x = \frac{1+\sqrt5}{2} \approx 1{,}618. \]</p>
-      <p>Đó chính là <b>tỉ lệ vàng</b>, thường ký hiệu là \(\varphi\). Vậy trong mọi ngũ giác đều, dù to hay nhỏ, đường chéo luôn dài gấp \(\varphi\) lần cạnh.</p>
+      <p>Đó chính là <b>tỉ lệ vàng</b>, thường ký hiệu là <span class="nw">\(\varphi\).</span> Vậy trong mọi ngũ giác đều, dù to hay nhỏ, đường chéo luôn dài gấp \(\varphi\) lần cạnh.</p>
       <h3>Một điều thú vị nữa</h3>
-      <p>Phương trình \(x^2 = x + 1\) cũng xuất hiện ở dãy Fibonacci \(1, 1, 2, 3, 5, 8, 13, 21, \dots\), trong đó mỗi số bằng tổng hai số đứng trước. Tỉ số hai số liên tiếp tiến dần về \(\varphi\):</p>
+      <p>Phương trình \(x^2 = x + 1\) cũng xuất hiện ở dãy Fibonacci <span class="nw">\(1, 1, 2, 3, 5, 8, 13, 21, \dots\),</span> trong đó mỗi số bằng tổng hai số đứng trước. Tỉ số hai số liên tiếp tiến dần về <span class="nw">\(\varphi\):</span></p>
       <p class="eq">\[ \tfrac{8}{5} = 1{,}6 \qquad \tfrac{13}{8} = 1{,}625 \qquad \tfrac{21}{13} \approx 1{,}615 \qquad \tfrac{34}{21} \approx 1{,}619. \]</p>
       <p>Số 5, số cánh của hoa mai, cũng là một số Fibonacci. Một bông hoa nhỏ mà chứa cả hình học, đại số lẫn một dãy số.</p>
-      <div class="essay-try"><b>Thử sức:</b> trong ngôi sao năm cánh, mỗi đường chéo bị hai đường chéo khác cắt thành ba đoạn. Hãy chứng minh tỉ số giữa đoạn dài và đoạn ngắn kề nó cũng bằng \(\varphi\).</div>
+      <div class="essay-try"><b>Thử sức:</b> trong ngôi sao năm cánh, mỗi đường chéo bị hai đường chéo khác cắt thành ba đoạn. Hãy chứng minh tỉ số giữa đoạn dài và đoạn ngắn kề nó cũng bằng <span class="nw">\(\varphi\).</span></div>
       <p class="essay-back"><a href="#ve-dep-toan-hoc">↑ Về danh sách bài viết</a></p>
     </article>
   </div>
