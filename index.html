@@ -618,6 +618,19 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
 .essay-nav b { color: var(--navy-ink); font-size: .98rem; font-weight: 600; }
 .essay-nav .next { grid-column: 2; text-align: right; }
 @media (max-width: 600px) { .essay-nav { grid-template-columns: 1fr; } .essay-nav .next { grid-column: 1; } }
+
+.hb-fig svg { width: min(480px, 98%); }
+.hb-fig .hb-room { fill: var(--panel); stroke: var(--navy-ink); stroke-width: 1.6; }
+.hb-fig .hb-num { fill: var(--muted); font: 500 13px 'Be Vietnam Pro', sans-serif; }
+.hb-fig .hb-g, .hb-fig .hb-dots { fill: var(--navy-ink); opacity: .75; }
+.hb-fig .hb-new { fill: #DAA520; }
+.hb-fig .hb-arr { fill: none; stroke: var(--navy-ink); stroke-width: 1.4; opacity: .6; }
+.hb-fig .hb-arr.new { stroke: #DAA520; opacity: 1; stroke-width: 1.8; }
+.hb-fig .hb-arh { fill: var(--navy-ink); opacity: .6; }
+#khach-san-hilbert .muse p:not(.fbox-t) { padding: 8px 20px 0; margin: 0; }
+#khach-san-hilbert .muse p:last-child { padding-bottom: 16px; }
+.essay ul { padding-left: 1.4em; margin: 12px 0; }
+.essay ul li { margin: 6px 0; }
 </style>
 </head>
 <body>
@@ -694,7 +707,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
         <svg class="p-art" viewBox="0 0 160 96" aria-hidden="true"><path class="pa-l" d="M30 80 C30 40 60 18 96 18 C120 18 136 34 136 54 C136 70 124 80 110 80 C98 80 90 72 90 62 C90 54 96 48 104 48"/><g class="pa-f"><circle cx="104" cy="41" r="5"/><circle cx="110.7" cy="45.8" r="5"/><circle cx="108.1" cy="53.7" r="5"/><circle cx="99.9" cy="53.7" r="5"/><circle cx="97.3" cy="45.8" r="5"/></g></svg>
         <h3>Vẻ đẹp Toán học</h3>
         <p>Những ghi chép về các ý tưởng đẹp: một con số, một hình vẽ, một chứng minh gọn.</p>
-        <span class="p-status"><span class="dot on"></span>3 bài viết</span>
+        <span class="p-status"><span class="dot on"></span>4 bài viết</span>
       </a>
     </div>
   </div>
@@ -704,8 +717,8 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
   <div class="wrap">
     <h2 class="h-sec">Mới cập nhật</h2>
     <div class="news">
+      <a class="news-item" href="#khach-san-hilbert"><span class="news-meta"><span class="news-tag gold">Vẻ đẹp Toán học</span><time datetime="2026-11-30">30.11.2026</time></span><b>Khách sạn không bao giờ hết phòng</b><span>Kín phòng mà vẫn đón thêm được khách, và có những cái vô hạn lớn hơn những cái vô hạn khác.</span></a>
       <a class="news-item" href="#so-pi"><span class="news-meta"><span class="news-tag gold">Vẻ đẹp Toán học</span><time datetime="2026-11-30">30.11.2026</time></span><b>Số π và vòng tròn giấu trong một nắm tăm</b><span>Không có hình tròn nào trên tờ giấy, vậy mà một nắm tăm rơi xuống vẫn đo được số π.</span></a>
-      <a class="news-item" href="#so-e"><span class="news-meta"><span class="news-tag gold">Vẻ đẹp Toán học</span><time datetime="2026-11-28">28.11.2026</time></span><b>Bản chất của số e và trật tự ẩn sâu dưới hỗn loạn</b><span>Một con số không bao giờ viết hết, nhưng có mặt ở khắp nơi: từ lãi kép, xác suất đến đẳng thức Euler.</span></a>
       <a class="news-item" href="#buoi-1"><span class="news-meta"><span class="news-tag">Toán cao cấp</span><time datetime="2026-11-28">28.11.2026</time></span><b>Buổi 1 · Ma trận</b><span>Video giới thiệu 2 phút và video bài giảng 21 phút, kèm mục lục theo mốc thời gian.</span></a>
     </div>
   </div>
@@ -977,6 +990,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
       <a class="nitem" href="#so-e"><span class="nnum">Giải tích</span><span><b>Bản chất của số \(e\) và trật tự ẩn sâu dưới hỗn loạn</b><small>Lãi kép, đạo hàm, bài toán gửi mũ, chuỗi giai thừa và đẳng thức Euler: những gương mặt của một con số.</small></span></a>
       <a class="nitem" href="#bong-mai"><span class="nnum">Hình học</span><span><b>Bông mai năm cánh và tỉ lệ vàng</b><small>Vì sao trong ngũ giác đều, đường chéo dài gấp φ lần cạnh.</small></span></a>
       <a class="nitem" href="#so-pi"><span class="nnum">Xác suất</span><span><b>Số \(\pi\) và vòng tròn giấu trong một nắm tăm</b><small>Thả một nắm tăm lên tờ giấy kẻ dòng, đếm số que chạm vạch, và ta đo được số π.</small></span></a>
+      <a class="nitem" href="#khach-san-hilbert"><span class="nnum">Tập hợp</span><span><b>Khách sạn không bao giờ hết phòng</b><small>Kín phòng mà vẫn đón thêm được khách, và một vị khách mãi mãi không có phòng: những cái vô hạn lớn nhỏ.</small></span></a>
     </div>
     <article class="essay" id="so-e" data-title="Bản chất của số e và trật tự ẩn sâu dưới hỗn loạn">
       <p class="essay-up"><a href="#ve-dep-toan-hoc">← Vẻ đẹp Toán học</a></p>
@@ -1195,6 +1209,92 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
           <li>Uốn một sợi dây thép dài bằng chu vi vòng tròn ở Bước 3 thành một hình vuông, rồi thành một hình ngôi sao. Trung bình mỗi lần thả, mỗi hình cắt các đường kẻ mấy lần?</li>
         </ol>
       </div>
+    </article>
+    <article class="essay" id="khach-san-hilbert" data-title="Khách sạn không bao giờ hết phòng">
+      <p class="essay-up"><a href="#ve-dep-toan-hoc">← Vẻ đẹp Toán học</a></p>
+      <p class="essay-meta">Ghi chép số 4 · Lý thuyết tập hợp · Vũ Mai Trang</p>
+      <h2>Khách sạn không bao giờ hết phòng</h2>
+      <p>Trẻ con cãi nhau hay có một đòn kết thúc: “Đồ chơi của tớ nhiều vô hạn!” – “Đồ chơi của tớ nhiều vô hạn cộng một!”. Người lớn bật cười vì nghĩ câu nói vô nghĩa: vô hạn thì làm sao cộng thêm được nữa?</p>
+      <p>Nhưng đó lại là một câu hỏi Toán học nghiêm túc. Và câu trả lời sẽ khiến chúng ta sửng sốt: vô hạn không phải là một con số rất rất lớn, nó có những luật lệ riêng, kỳ lạ đến mức một phần có thể lớn bằng toàn thể. Và còn kỳ lạ hơn: có những cái vô hạn lớn hơn những cái vô hạn khác.</p>
+      <p>Để thấy điều đó, ta không cần công thức nào cả, chỉ cần ghé vào một khách sạn đặc biệt.</p>
+
+      <h3>1. Khách sạn của Hilbert</h3>
+      <p>Nhà toán học Đức David Hilbert hay kể cho sinh viên nghe về một khách sạn tưởng tượng. Khách sạn có vô hạn phòng, đánh số 1, 2, 3, 4,… mãi không dừng. Tối nay, phòng nào cũng đã có khách.</p>
+      <p><b>Một vị khách đến muộn.</b> Ở khách sạn thường, lễ tân chỉ còn biết xin lỗi. Ở đây thì khác. Lễ tân nhờ mọi người dời sang phòng kế bên: khách phòng 1 sang phòng 2, khách phòng 2 sang phòng 3, cứ thế. Không ai bị mất chỗ, vì phòng nào cũng có phòng kế tiếp. Phòng 1 bỗng trống, và vị khách muộn có chỗ ngủ.</p>
+      <figure class="essay-fig hb-fig">
+        <svg viewBox="0 0 470 150" role="img" aria-label="Dãy phòng khách sạn; mỗi vị khách dời sang phòng kế bên, vị khách mới vào phòng 1"><defs><marker id="hb-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" class="hb-arh"/></marker><marker id="hb-ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DAA520"/></marker></defs><rect class="hb-room" x="40" y="64" width="46" height="54" rx="5"/><text class="hb-num" x="63.0" y="138" text-anchor="middle">1</text><circle class="hb-g" cx="63.0" cy="91.0" r="9"/><path class="hb-arr" d="M67.0 58 Q91.0 30 115.0 56" marker-end="url(#hb-ar)"/><rect class="hb-room" x="96" y="64" width="46" height="54" rx="5"/><text class="hb-num" x="119.0" y="138" text-anchor="middle">2</text><circle class="hb-g" cx="119.0" cy="91.0" r="9"/><path class="hb-arr" d="M123.0 58 Q147.0 30 171.0 56" marker-end="url(#hb-ar)"/><rect class="hb-room" x="152" y="64" width="46" height="54" rx="5"/><text class="hb-num" x="175.0" y="138" text-anchor="middle">3</text><circle class="hb-g" cx="175.0" cy="91.0" r="9"/><path class="hb-arr" d="M179.0 58 Q203.0 30 227.0 56" marker-end="url(#hb-ar)"/><rect class="hb-room" x="208" y="64" width="46" height="54" rx="5"/><text class="hb-num" x="231.0" y="138" text-anchor="middle">4</text><circle class="hb-g" cx="231.0" cy="91.0" r="9"/><path class="hb-arr" d="M235.0 58 Q259.0 30 283.0 56" marker-end="url(#hb-ar)"/><rect class="hb-room" x="264" y="64" width="46" height="54" rx="5"/><text class="hb-num" x="287.0" y="138" text-anchor="middle">5</text><circle class="hb-g" cx="287.0" cy="91.0" r="9"/><path class="hb-arr" d="M291.0 58 Q315.0 30 339.0 56" marker-end="url(#hb-ar)"/><rect class="hb-room" x="320" y="64" width="46" height="54" rx="5"/><text class="hb-num" x="343.0" y="138" text-anchor="middle">6</text><circle class="hb-g" cx="343.0" cy="91.0" r="9"/><path class="hb-arr" d="M347.0 58 Q371.0 30 395.0 56" marker-end="url(#hb-ar)"/><rect class="hb-room" x="376" y="64" width="46" height="54" rx="5"/><text class="hb-num" x="399.0" y="138" text-anchor="middle">7</text><circle class="hb-g" cx="399.0" cy="91.0" r="9"/><circle class="hb-dots" cx="438" cy="91.0" r="2.6"/><circle class="hb-dots" cx="450" cy="91.0" r="2.6"/><circle class="hb-dots" cx="462" cy="91.0" r="2.6"/><circle class="hb-new" cx="18" cy="38" r="9"/><path class="hb-arr new" d="M26 46 Q46 54 53.0 83.0" marker-end="url(#hb-ar2)"/></svg>
+        <figcaption>Mỗi vị khách dời sang phòng kế bên. Phòng 1 trống ra cho vị khách đến muộn.</figcaption>
+      </figure>
+      <p>“Vô hạn cộng một” vẫn chỉ là vô hạn ban đầu mà thôi.</p>
+      <p><b>Một xe buýt chở vô hạn khách.</b> Rồi một chiếc xe buýt dừng trước cửa. Trên xe có vô hạn hành khách, ngồi ở các ghế số 1, 2, 3,… Lần này, dời mọi người sang phòng kế bên không còn đủ: dời bao nhiêu lần cũng chỉ trống ra hữu hạn phòng. Lễ tân nghĩ ra cách khác: khách cũ ở phòng số \(n\) chuyển sang phòng số \(2n\). Khách cũ dồn hết vào các phòng chẵn 2, 4, 6, 8,… Và toàn bộ các phòng lẻ 1, 3, 5, 7,… bỗng trống. Hành khách ghế số 1 trên xe vào phòng 1, ghế số 2 vào phòng 3, ghế số 3 vào phòng 5, cứ thế. Cả xe đều có chỗ.</p>
+      <p><b>Vô hạn chiếc xe buýt, mỗi xe chở vô hạn khách.</b> Nghe như quá sức. Nhưng lễ tân vẫn bình tĩnh, nhờ một mẹo với số nguyên tố. Khách cũ dọn sang các phòng 2, 4, 8, 16,… (các lũy thừa của 2). Khách xe thứ nhất vào các phòng 3, 9, 27, 81,… Khách xe thứ hai vào các phòng 5, 25, 125,… Mỗi xe được giao một số nguyên tố riêng. Vì mỗi số chỉ phân tích thành thừa số nguyên tố theo một cách duy nhất, không có hai người nào bị xếp vào cùng một phòng. Khách sạn thậm chí còn thừa vô hạn phòng trống, như phòng 6 hay phòng 10.</p>
+      <p>Một khách sạn đã kín phòng mà không bao giờ hết chỗ. Ở thế giới hữu hạn, đó là điều vô lý. Ở thế giới vô hạn, chuyện vô lý hóa thành bình thường.</p>
+
+      <h3>2. Đếm mà không cần đếm</h3>
+      <p>Một đứa trẻ chưa biết đếm vẫn biết được trong lớp có đủ ghế cho mọi người hay không: cứ mời mỗi bạn ngồi vào một ghế. Nếu không ai đứng và không ghế nào trống, số bạn bằng số ghế. Không cần biết đó là bao nhiêu.</p>
+      <p>Đó chính là cách Toán học so sánh những tập hợp vô hạn: <b>ghép đôi</b>. Hai tập hợp được gọi là cùng cỡ nếu ta ghép được từng phần tử bên này với đúng một phần tử bên kia, không sót ai. Việc lễ tân làm ở khách sạn Hilbert thật ra là ghép đôi khách với phòng.</p>
+      <p>Năm 1638, Galileo Galilei đã vấp phải một điều lạ khi ghép đôi như thế. Mỗi số đếm đều ghép được với bình phương của nó:</p>
+      <p class="eq">\[ \begin{array}{cccccc} 1 & 2 & 3 & 4 & 5 & \cdots \\ \updownarrow & \updownarrow & \updownarrow & \updownarrow & \updownarrow & \\ 1 & 4 & 9 & 16 & 25 & \cdots \end{array} \]</p>
+      <p>Vậy các số chính phương cùng cỡ với các số đếm. Thế nhưng số chính phương chỉ là một phần nhỏ, và càng đi xa càng thưa: từ 1 đến 100 chỉ có 10 số. Galileo kết luận rằng với cái vô hạn, các chữ “lớn hơn”, “nhỏ hơn”, “bằng nhau” không còn dùng được, và ông dừng lại ở đó.</p>
+      <p>Gần 250 năm sau, hai nhà toán học Đức Georg Cantor và Richard Dedekind không dừng lại. Họ chấp nhận điều lạ ấy, và Dedekind còn biến nó thành định nghĩa: một tập hợp là vô hạn khi nó ghép đôi được với một phần của chính nó. Điều nghịch lý trở thành dấu hiệu nhận biết.</p>
+      <p>Theo cách đó, các số chẵn 2, 4, 6,… cùng cỡ với các số đếm: ghép 1 với 2, 2 với 4, 3 với 6, cứ thế. Các số nguyên cả âm lẫn dương cũng vậy: ghép 1 với 0, 2 với 1, 3 với −1, 4 với 2, 5 với −2,… Nói theo ngôn ngữ khách sạn: những tập này đều xếp vừa khách sạn Hilbert, mỗi phần tử một phòng. Những tập vô hạn xếp vừa như thế được gọi là <b>đếm được</b>, vì ta đánh số được chúng 1, 2, 3,… như khi đếm.</p>
+      <p>Vậy những cái vô hạn đều cùng cỡ cả sao? Năm 1873, Cantor cũng tự hỏi câu hỏi ấy.</p>
+
+      <h3>3. Vị khách không có phòng</h3>
+      <p>Một đêm nọ, khách sạn Hilbert đón một đoàn khách lạ. Mỗi người cầm một tấm vé ghi một con số nằm giữa 0 và 1, viết dưới dạng thập phân với vô hạn chữ số, như 0,5000… hay 0,1415926… Đoàn có đủ mọi con số như thế, không thiếu số nào. Khách sạn có xếp vừa đoàn này không?</p>
+      <p>Năm 1891, Cantor đưa ra một lập luận ngắn đến bất ngờ để trả lời: không. Cách ông làm là giả sử lễ tân đã xếp xong, rồi chỉ ra một vị khách chắc chắn không có phòng.</p>
+      <p>Giả sử bảng phân phòng trông như sau. Ta tô đậm chữ số thứ nhất của khách phòng 1, chữ số thứ hai của khách phòng 2, chữ số thứ ba của khách phòng 3, cứ thế chéo xuống:</p>
+      <div class="etable"><table>
+        <thead><tr><th>Phòng</th><th>Số trên vé</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>0,<b>1</b>415926…</td></tr>
+          <tr><td>2</td><td>0,5<b>5</b>00000…</td></tr>
+          <tr><td>3</td><td>0,71<b>8</b>2818…</td></tr>
+          <tr><td>4</td><td>0,333<b>3</b>333…</td></tr>
+          <tr><td>5</td><td>0,6180<b>3</b>39…</td></tr>
+          <tr><td>…</td><td>…</td></tr>
+        </tbody></table></div>
+      <p>Với mỗi phòng, ta viết một chữ số mới theo một quy tắc rất đơn giản: nhìn chữ số tô đậm; nếu nó khác 5 thì ta viết 5, nếu nó bằng 5 thì ta viết 4. Mục đích duy nhất là làm cho chữ số mới luôn khác chữ số tô đậm.</p>
+      <div class="etable"><table>
+        <thead><tr><th>Phòng</th><th>Chữ số tô đậm</th><th>Chữ số mới</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>1 (thứ nhất)</td><td>5</td></tr>
+          <tr><td>2</td><td>5 (thứ hai)</td><td>4</td></tr>
+          <tr><td>3</td><td>8 (thứ ba)</td><td>5</td></tr>
+          <tr><td>4</td><td>3 (thứ tư)</td><td>5</td></tr>
+          <tr><td>5</td><td>3 (thứ năm)</td><td>5</td></tr>
+          <tr><td>…</td><td>…</td><td>…</td></tr>
+        </tbody></table></div>
+      <p>Bây giờ đọc cột “Chữ số mới” từ trên xuống và ghép các chữ số lại sau dấu phẩy, ta được một con số mới:</p>
+      <p class="eq">\[ 0{,}\,5\,4\,5\,5\,5\ldots \]</p>
+      <p>Con số này nằm giữa 0 và 1, nên người cầm nó có trong đoàn. Nhưng anh ta ở phòng nào?</p>
+      <ul>
+        <li>Không phải phòng 1. Khách phòng 1 có số 0,<b>1</b>415…, còn số mới là 0,<b>5</b>4555…: khác nhau ở chữ số thứ nhất.</li>
+        <li>Không phải phòng 2. Khách phòng 2 có số 0,5<b>5</b>00…, còn số mới là 0,5<b>4</b>555…: khác nhau ở chữ số thứ hai.</li>
+        <li>Không phải phòng 3. Khách phòng 3 có số 0,71<b>8</b>2…, còn số mới là 0,54<b>5</b>55…: khác nhau ở chữ số thứ ba.</li>
+        <li>Cứ thế mãi: số mới được làm ra để khác khách phòng \(n\) đúng ở chữ số thứ \(n\), nên nó không trùng với khách của bất kỳ phòng nào.</li>
+      </ul>
+      <p>Lễ tân xếp theo cách nào cũng vậy: đường chéo luôn chỉ ra một người bị bỏ sót. Mà đã bỏ sót thì dời phòng cũng vô ích, vì bảng mới lại có đường chéo mới.</p>
+      <p>Vậy đoàn khách mang các số giữa 0 và 1 không xếp vừa khách sạn Hilbert. Họ nhiều hơn hẳn các số đếm. Cả hai đều vô hạn, nhưng khác cỡ. Một tập vô hạn không xếp vừa như vậy được gọi là <b>không đếm được</b>.</p>
+      <div class="essay-try"><b>Dừng lại một chút.</b> Đến đây, ta đã biết ba điều:
+        <ol>
+          <li>Hai tập hợp <b>cùng cỡ</b> khi ghép đôi được từng phần tử bên này với từng phần tử bên kia, không sót ai.</li>
+          <li>Mọi tập vô hạn xếp vừa khách sạn Hilbert, như số đếm, số chẵn, số nguyên, đều cùng một cỡ. Đó là cỡ vô hạn nhỏ nhất.</li>
+          <li>Các số giữa 0 và 1 không xếp vừa. Chúng thuộc một cỡ vô hạn lớn hơn.</li>
+        </ol>
+      </div>
+
+      <h3>4. Bậc thang không có bậc cuối</h3>
+      <p>Nếu đã có hai cỡ vô hạn, liệu còn cỡ lớn hơn nữa không?</p>
+      <p>Hãy nhìn một nhóm ba người: An, Bình, Chi. Từ ba người này, ta có thể lập ra bao nhiêu “đội” khác nhau? Có đội một người, đội hai người, đội cả ba, và cả “đội” không có ai. Tổng cộng là 8 đội, nhiều hơn hẳn 3 người. Với 10 người, số đội là 1024.</p>
+      <p>Cantor chứng minh rằng điều này đúng với mọi tập hợp, kể cả vô hạn: số đội lập được luôn nhiều hơn số người. Lập luận của ông cũng giống lập luận đường chéo ở trên: giả sử đã ghép đôi xong, rồi chỉ ra một đội bị bỏ sót.</p>
+      <p>Vậy từ một tập vô hạn bất kỳ, chỉ cần lập đội là ta được một tập lớn hơn. Lấy tập các đội ấy, lại lập đội từ nó, ta được một tập còn lớn hơn nữa. Cứ thế mãi. Các cỡ vô hạn xếp thành một bậc thang không có bậc cuối: <b>không có cái vô hạn nào là lớn nhất</b>.</p>
+      <p>Dù vậy, vẫn còn một câu hỏi Cantor theo đuổi suốt đời mà không trả lời được. Ta đã biết đoàn khách mang các số giữa 0 và 1 quá đông, không xếp vừa khách sạn Hilbert. Vậy liệu có một đoàn khách nào đó đông hơn sức chứa của khách sạn, nhưng vẫn ít hơn đoàn khách ấy không? Nói cách khác: trên bậc thang, ngay sau bậc của các số đếm có phải là bậc của các số giữa 0 và 1, hay còn một bậc khác nằm chen ở giữa?</p>
+      <p>Hơn nửa thế kỷ sau, Kurt Gödel và Paul Cohen chỉ ra một điều bất ngờ: với những nguyên tắc nền tảng mà Toán học đang dùng, câu hỏi này không thể trả lời được, dù là “có” hay “không”.</p>
+      <p>Thời của mình, Cantor chịu không ít chỉ trích. Có người cho rằng nói về những cái vô hạn “lớn nhỏ” là vô nghĩa. Hilbert thì đứng về phía ông, và để lại một câu nổi tiếng: không ai có thể đuổi chúng ta ra khỏi thiên đường mà Cantor đã tạo ra.</p>
+
+      <div class="muse"><p class="fbox-t">Chiêm nghiệm</p><p>Ở thế giới hữu hạn, một phần bao giờ cũng nhỏ hơn toàn thể. Chiếc bánh cắt đi một miếng thì còn ít đi. Ở thế giới vô hạn, luật ấy không còn đúng: các số chẵn chỉ là một nửa các số đếm, vậy mà cùng cỡ với tất cả các số đếm.</p><p>Các nhà hiền triết phương Đông từng nói “một là tất cả, tất cả là một”. Thi sĩ William Blake muốn thấy cả thế giới trong một hạt cát, và nắm vô tận trong lòng bàn tay. Những câu ấy nghe thật thơ. Cantor cho thấy chúng có một mặt Toán học chính xác.</p><p>Nhưng vô hạn không vì thế mà hỗn độn. Nó có trật tự, có bậc có thang, chỉ là trật tự ấy không giống trật tự ta quen. Và ngay trên bậc thang ấy, vẫn còn những câu hỏi mà chính Toán học trả lời rằng: ta không thể biết.</p></div>
+      <p class="coda"><i>Cả vũ trụ có thể nằm trong một hạt cát.</i><br><b>Và có những câu hỏi về hạt cát ấy mà ta vẫn còn mải miết đi tìm câu trả lời.</b></p>
     </article>
   </div>
 </section>
