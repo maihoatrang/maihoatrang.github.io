@@ -593,6 +593,15 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
 .about-quote cite a:hover { color: var(--navy-ink); }
 .h-logo svg { aspect-ratio: 1011 / 842; max-width: 440px; }
 
+
+.tk-fig svg { width: min(440px, 96%); }
+.tk-fig .tk-r { stroke: var(--navy-ink); stroke-width: 1.4; opacity: .45; }
+.tk-fig .tk-out { stroke: var(--navy-ink); stroke-width: 3.2; opacity: .55; }
+.tk-fig .tk-in { stroke: #DAA520; stroke-width: 3.6; }
+.essay ol { list-style: decimal; padding-left: 1.5em; margin: 12px 0; }
+.essay ol li { margin: 6px 0; padding-left: 4px; }
+.essay-try ol { margin: 10px 0 0; padding-left: 1.4em; }
+.essay-try li { margin: 6px 0; }
 </style>
 </head>
 <body>
@@ -669,7 +678,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
         <svg class="p-art" viewBox="0 0 160 96" aria-hidden="true"><path class="pa-l" d="M30 80 C30 40 60 18 96 18 C120 18 136 34 136 54 C136 70 124 80 110 80 C98 80 90 72 90 62 C90 54 96 48 104 48"/><g class="pa-f"><circle cx="104" cy="41" r="5"/><circle cx="110.7" cy="45.8" r="5"/><circle cx="108.1" cy="53.7" r="5"/><circle cx="99.9" cy="53.7" r="5"/><circle cx="97.3" cy="45.8" r="5"/></g></svg>
         <h3>Vẻ đẹp Toán học</h3>
         <p>Những ghi chép về các ý tưởng đẹp: một con số, một hình vẽ, một chứng minh gọn.</p>
-        <span class="p-status"><span class="dot on"></span>2 bài viết</span>
+        <span class="p-status"><span class="dot on"></span>3 bài viết</span>
       </a>
     </div>
   </div>
@@ -679,9 +688,9 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
   <div class="wrap">
     <h2 class="h-sec">Mới cập nhật</h2>
     <div class="news">
+      <a class="news-item" href="#so-pi"><span class="news-meta"><span class="news-tag gold">Vẻ đẹp Toán học</span><time datetime="2026-11-30">30.11.2026</time></span><b>Số π và vòng tròn giấu trong một nắm tăm</b><span>Không có hình tròn nào trên tờ giấy, vậy mà một nắm tăm rơi xuống vẫn đo được số π.</span></a>
       <a class="news-item" href="#so-e"><span class="news-meta"><span class="news-tag gold">Vẻ đẹp Toán học</span><time datetime="2026-11-28">28.11.2026</time></span><b>Bản chất của số e và trật tự ẩn sâu dưới hỗn loạn</b><span>Một con số không bao giờ viết hết, nhưng có mặt ở khắp nơi: từ lãi kép, xác suất đến đẳng thức Euler.</span></a>
       <a class="news-item" href="#buoi-1"><span class="news-meta"><span class="news-tag">Toán cao cấp</span><time datetime="2026-11-28">28.11.2026</time></span><b>Buổi 1 · Ma trận</b><span>Video giới thiệu 2 phút và video bài giảng 21 phút, kèm mục lục theo mốc thời gian.</span></a>
-      <a class="news-item" href="#bong-mai"><span class="news-meta"><span class="news-tag gold">Vẻ đẹp Toán học</span><time datetime="2026-11-28">28.11.2026</time></span><b>Bông mai năm cánh và tỉ lệ vàng</b><span>Vì sao trong ngũ giác đều, đường chéo dài gấp φ lần cạnh, chỉ bằng một định lý của Ptolemy.</span></a>
     </div>
   </div>
 </section>
@@ -951,6 +960,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
     <div class="nlist">
       <a class="nitem" href="#so-e"><span class="nnum">Giải tích</span><span><b>Bản chất của số \(e\) và trật tự ẩn sâu dưới hỗn loạn</b><small>Lãi kép, đạo hàm, bài toán gửi mũ, chuỗi giai thừa và đẳng thức Euler: những gương mặt của một con số.</small></span></a>
       <a class="nitem" href="#bong-mai"><span class="nnum">Hình học</span><span><b>Bông mai năm cánh và tỉ lệ vàng</b><small>Vì sao trong ngũ giác đều, đường chéo dài gấp φ lần cạnh.</small></span></a>
+      <a class="nitem" href="#so-pi"><span class="nnum">Xác suất</span><span><b>Số \(\pi\) và vòng tròn giấu trong một nắm tăm</b><small>Thả một nắm tăm lên tờ giấy kẻ dòng, đếm số que chạm vạch, và ta đo được số π.</small></span></a>
     </div>
     <article class="essay" id="so-e">
       <p class="essay-meta">Ghi chép số 1 · Giải tích · Vũ Mai Trang</p>
@@ -1110,6 +1120,66 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
       <p class="eq">\[ \tfrac{8}{5} = 1{,}6 \qquad \tfrac{13}{8} = 1{,}625 \qquad \tfrac{21}{13} \approx 1{,}615 \qquad \tfrac{34}{21} \approx 1{,}619. \]</p>
       <p>Số 5, số cánh của hoa mai, cũng là một số Fibonacci. Một bông hoa nhỏ mà chứa cả hình học, đại số lẫn một dãy số.</p>
       <div class="essay-try"><b>Thử sức:</b> trong ngôi sao năm cánh, mỗi đường chéo bị hai đường chéo khác cắt thành ba đoạn. Hãy chứng minh tỉ số giữa đoạn dài và đoạn ngắn kề nó cũng bằng \(\varphi\).</div>
+      <p class="essay-back"><a href="#ve-dep-toan-hoc">↑ Về danh sách bài viết</a></p>
+    </article>
+    <hr class="essay-sep">
+    <article class="essay" id="so-pi">
+      <p class="essay-meta">Ghi chép số 3 · Xác suất · Vũ Mai Trang</p>
+      <h2>Số \(\pi\) và vòng tròn giấu trong một nắm tăm</h2>
+      <p>Nếu ta hỏi bất kỳ ai về số \(\pi\), có lẽ câu trả lời sẽ luôn là: “Bằng 3,14 - dùng để tính hình tròn”. Đúng vậy! Lấy chu vi của một hình tròn bất kỳ, từ miệng chén trà đến bánh xe đạp, đem chia cho đường kính của nó, ta luôn được cùng một con số: \(3{,}14159\ldots\)</p>
+      <p>Nhưng con số \(\pi\) nổi tiếng nhất của Toán học không chỉ có thế. Điều khiến người ta say mê là \(\pi\) cứ hiện ra ở những nơi không có lấy một đường cong: trong một nắm tăm rơi trên sàn, trong chiều cao của một đám đông, trong những phép cộng phân số tưởng chẳng dính dáng gì đến hình học.</p>
+      <p>Hãy cùng thử về một lần xuất hiện như thế, để xem vòng tròn đã trốn ở đâu. Không cần nhớ một công thức nào, chỉ cần một nắm tăm và một tờ giấy là đủ.</p>
+
+      <h3>1. Một nắm tăm và những đường kẻ</h3>
+      <p>Thế kỷ 18, nhà tự nhiên học người Pháp Georges-Louis Leclerc, Bá tước Buffon, đặt ra một câu hỏi nghe như trò tiêu khiển sau bữa tối. Sàn nhà lát bằng những tấm ván dài, các khe ván song song và cách đều nhau. Thả một cây kim xuống sàn. Khả năng cây kim nằm vắt qua một khe ván là bao nhiêu?</p>
+      <p>Ta có thể tự làm lại thí nghiệm này trong mười phút:</p>
+      <ol>
+        <li>Lấy một tờ giấy lớn, kẻ các đường thẳng song song, cách nhau đúng bằng chiều dài một que tăm.</li>
+        <li>Thả từng que tăm xuống giấy, thả thật tự nhiên, không ngắm.</li>
+        <li>Đếm số que nằm chạm vào một đường kẻ.</li>
+      </ol>
+      <figure class="essay-fig tk-fig">
+        <svg viewBox="0 0 400 240" role="img" aria-label="Que tăm rơi trên tờ giấy kẻ các đường song song; que chạm vạch tô vàng"><g><line class="tk-r" x1="0" y1="24" x2="400" y2="24"/><line class="tk-r" x1="0" y1="72" x2="400" y2="72"/><line class="tk-r" x1="0" y1="120" x2="400" y2="120"/><line class="tk-r" x1="0" y1="168" x2="400" y2="168"/><line class="tk-r" x1="0" y1="216" x2="400" y2="216"/></g><g stroke-linecap="round"><line class="tk-in" x1="96.3" y1="163.5" x2="60.9" y2="196.0"/><line class="tk-in" x1="114.9" y1="95.5" x2="122.5" y2="142.9"/><line class="tk-in" x1="227.4" y1="162.7" x2="273.3" y2="176.6"/><line class="tk-out" x1="153.7" y1="165.0" x2="201.7" y2="165.3"/><line class="tk-out" x1="309.4" y1="37.3" x2="357.2" y2="41.2"/><line class="tk-in" x1="205.0" y1="173.2" x2="222.5" y2="217.9"/><line class="tk-in" x1="39.0" y1="48.6" x2="48.3" y2="95.7"/><line class="tk-in" x1="180.7" y1="58.2" x2="216.6" y2="90.0"/><line class="tk-out" x1="151.2" y1="26.0" x2="109.3" y2="49.4"/><line class="tk-out" x1="198.7" y1="131.2" x2="238.8" y2="157.7"/><line class="tk-out" x1="341.2" y1="173.0" x2="385.8" y2="190.8"/><line class="tk-in" x1="263.1" y1="63.1" x2="250.0" y2="109.3"/><line class="tk-out" x1="278.2" y1="92.9" x2="319.3" y2="117.7"/><line class="tk-in" x1="198.2" y1="106.1" x2="161.3" y2="136.8"/><line class="tk-in" x1="352.5" y1="113.4" x2="368.3" y2="158.7"/><line class="tk-in" x1="56.2" y1="156.0" x2="15.6" y2="181.6"/><line class="tk-in" x1="348.0" y1="147.8" x2="308.4" y2="174.9"/><line class="tk-out" x1="229.3" y1="24.8" x2="257.7" y2="63.5"/><line class="tk-in" x1="122.3" y1="161.8" x2="149.2" y2="201.5"/><line class="tk-in" x1="376.8" y1="56.1" x2="345.6" y2="92.6"/><line class="tk-out" x1="168.9" y1="74.4" x2="125.0" y2="93.8"/><line class="tk-in" x1="106.2" y1="58.2" x2="72.9" y2="92.8"/></g></svg>
+        <figcaption>Khoảng cách giữa hai đường kẻ bằng chiều dài một que tăm. Những que chạm vạch được tô vàng.</figcaption>
+      </figure>
+      <p>Thả 100 que, ta thường đếm được khoảng 64 que chạm vạch. Thả càng nhiều, tỉ lệ ấy càng ổn định quanh một con số:</p>
+      <div class="fbox"><p class="fbox-t">Kết quả của Buffon</p>\[ \frac{\text{số que chạm vạch}}{\text{số que đã thả}} \;\approx\; 0{,}6366\ldots \;=\; \frac{2}{\pi} \]</div>
+      <p>Nói cách khác, ta có thể dùng một nắm tăm để đo số \(\pi\): lấy hai lần số que đã thả, chia cho số que chạm vạch. Với 100 que và 64 que chạm vạch, ta được \(200 : 64 = 3{,}125\). Chưa chính xác, nhưng rõ ràng đang đi về phía 3,14.</p>
+      <p>Có một chuyện vui quanh thí nghiệm này. Năm 1901, nhà toán học Ý Mario Lazzarini công bố rằng ông đã thả kim 3408 lần và thu được \(\pi \approx 3{,}1415929\), đúng đến sáu chữ số sau dấu phẩy. Kết quả đẹp đến mức đáng ngờ. Nhiều nhà toán học về sau cho rằng ông đã chọn sẵn số lần thả để ra đúng phân số \(355/113\), một giá trị gần đúng của \(\pi\) đã được biết từ xưa. Sự ngẫu nhiên thật thì chậm rãi hơn nhiều: thả vài nghìn lần mà đúng được hai chữ số sau dấu phẩy đã là may.</p>
+
+      <h3>2. Vòng tròn trốn ở đâu?</h3>
+      <p>Que tăm thẳng. Đường kẻ thẳng. Trên tờ giấy không có một hình tròn nào. Vậy \(\pi\) từ đâu bước vào?</p>
+      <p>Năm 1860, nhà toán học Pháp Joseph-Émile Barbier đưa ra một lời giải đẹp đến mức không cần một phép tính phức tạp nào. Lời giải đi qua ba bước.</p>
+      <h4>Bước 1. Đổi câu hỏi</h4>
+      <p>Thay vì hỏi “khả năng que chạm vạch là bao nhiêu”, ta hỏi “trung bình mỗi lần thả, que cắt vạch mấy lần”. Với que tăm của ta, hai câu hỏi này là một: que chỉ có thể cắt 0 lần hoặc 1 lần, nên nếu 64 trong 100 que chạm vạch thì trung bình mỗi que cắt 0,64 lần.</p>
+      <h4>Bước 2. Dài gấp đôi thì cắt gấp đôi, kể cả khi bị bẻ cong</h4>
+      <p>Nối hai que tăm thành một que dài, số lần cắt trung bình tăng gấp đôi, vì mỗi nửa vẫn đóng góp phần của mình. Điều bất ngờ là nếu ta nối hai que thành hình chữ V, kết quả vẫn thế: mỗi que không hề biết que kia đang nằm theo hướng nào. Cứ thế, một sợi dây thép uốn thành hình gì cũng có thể xem như ghép từ rất nhiều đoạn thẳng tí hon. Số lần cắt trung bình của nó chỉ phụ thuộc vào chiều dài, không phụ thuộc vào hình dạng. Vì ý này, bài toán còn có tên vui là “sợi mì của Buffon”.</p>
+      <h4>Bước 3. Uốn sợi dây thành vòng tròn</h4>
+      <p>Chọn vòng tròn có đường kính đúng bằng khoảng cách giữa hai đường kẻ. Vòng tròn này rơi kiểu gì cũng chạm các đường kẻ đúng 2 lần. Không còn may rủi nữa: luôn luôn là 2.</p>
+      <p>Giờ chỉ còn so sánh. Vòng tròn ấy có chu vi dài gấp \(\pi\) lần đường kính, tức là dài gấp \(\pi\) lần que tăm, và nó cắt 2 lần. Que tăm ngắn hơn \(\pi\) lần, nên trung bình cắt ít hơn \(\pi\) lần:</p>
+      <div class="fbox"><p class="fbox-t">Lời giải của Barbier</p>\[ \text{số lần cắt trung bình của que tăm} \;=\; \frac{2}{\pi} \]</div>
+      <p>Vòng tròn chưa bao giờ nằm trên tờ giấy. Nó nằm trong sự tự do của que tăm: khi rơi, que có thể quay về mọi hướng, và không hướng nào được ưu tiên hơn hướng nào. “Mọi hướng” gom lại chính là một vòng tròn.</p>
+
+      <h3>3. Những chỗ trốn khác</h3>
+      <p>Nắm tăm không phải nơi duy nhất. Khi đã quen mắt, ta gặp \(\pi\) ở những chỗ còn kín đáo hơn.</p>
+      <p><b>Trong một đám đông.</b> Đo chiều cao của vài nghìn người rồi xếp thành biểu đồ, ta được một đường cong hình quả chuông: người cao vừa phải thì đông, người rất cao hoặc rất thấp thì thưa dần. Điểm thi, cân nặng trẻ sơ sinh, sai số của một chiếc cân cũng xếp thành đường cong ấy. Công thức của quả chuông có số \(\pi\) nằm ngay trong đó.</p>
+      <p><b>Trong hai con số bất kỳ.</b> Chọn ngẫu nhiên hai số nguyên. Khả năng chúng không cùng chia hết cho số nào lớn hơn 1 (như 8 và 15) là khoảng 61%. Con số chính xác là \(6/\pi^2\).</p>
+      <p><b>Trong một phép cộng không bao giờ dừng.</b> Lấy 1, cộng một phần tư, cộng một phần chín, cộng một phần mười sáu, cứ thế mãi. Các nhà toán học châu Âu loay hoay gần một thế kỷ không tìm ra tổng này, cho đến khi Leonhard Euler đưa ra đáp số vào năm 1734:</p>
+      <div class="fbox"><p class="fbox-t">Bài toán Basel</p>\[ 1 + \frac{1}{4} + \frac{1}{9} + \frac{1}{16} + \frac{1}{25} + \cdots \;=\; \frac{\pi^2}{6} \]</div>
+      <p>Chỉ có những số đếm \(1, 2, 3, 4, \ldots\) và phép cộng. Vậy mà \(\pi\) vẫn có mặt.</p>
+      <p>Trong mỗi trường hợp, bằng cách nào đấy người ta cũng lần ra một vòng tròn đứng phía sau, dù có khi phải đi một quãng rất xa mới thấy.</p>
+
+      <div class="muse"><p class="fbox-t">Chiêm nghiệm</p><p>Hình tròn là hình duy nhất không thiên vị hướng nào. Từ tâm nhìn ra, mọi phía đều như nhau. Có lẽ vì thế mà \(\pi\) không hẳn là con số của hình tròn. Nó là con số của sự bình đẳng giữa các hướng. Nơi nào không có gì được ưu tiên, nơi ấy \(\pi\) lặng lẽ có mặt.</p></div>
+      <p>Số \(e\) cho ta thấy trật tự ẩn dưới sự biến đổi. Số \(\pi\) cho ta thấy sự cân đối ẩn dưới sự ngẫu nhiên.</p>
+      <p class="coda"><i>Từng que tăm rơi xuống không biết gì về \(\pi\).</i><br><b>Nhưng cả nắm tăm thì biết.</b></p>
+
+      <div class="essay-try"><b>Thử sức:</b>
+        <ol>
+          <li>Làm thí nghiệm với 100 que tăm (hoặc thả 10 que, lặp lại 10 lần). Lấy 200 chia cho số que chạm vạch. Kết quả của bạn cách 3,14 bao xa?</li>
+          <li>Nếu bẻ đôi que tăm, mỗi nửa chỉ còn dài bằng một nửa khoảng cách giữa hai đường kẻ. Khả năng một nửa que chạm vạch là bao nhiêu? (Gợi ý: xem lại Bước 2.)</li>
+          <li>Uốn một sợi dây thép dài bằng chu vi vòng tròn ở Bước 3 thành một hình vuông, rồi thành một hình ngôi sao. Trung bình mỗi lần thả, mỗi hình cắt các đường kẻ mấy lần?</li>
+        </ol>
+      </div>
       <p class="essay-back"><a href="#ve-dep-toan-hoc">↑ Về danh sách bài viết</a></p>
     </article>
   </div>
