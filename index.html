@@ -602,6 +602,22 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
 .essay ol li { margin: 6px 0; padding-left: 4px; }
 .essay-try ol { margin: 10px 0 0; padding-left: 1.4em; }
 .essay-try li { margin: 6px 0; }
+
+/* Mỗi bài viết một trang riêng */
+.page[data-page="vd"] .essay { display: none; }
+.page[data-page="vd"].reading .essay.on { display: block; }
+.page[data-page="vd"].reading .nlist, .page[data-page="vd"].reading .sub-hero { display: none; }
+.page[data-page="vd"]:not(.reading) .nlist { margin-bottom: 0; }
+.essay-up { font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-size: .92rem; margin: 0 0 26px; }
+.essay-up a { color: var(--navy-ink); text-decoration: none; font-weight: 600; }
+.essay-up a:hover, .essay-nav a:hover b { color: var(--gold-ink); }
+.essay-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 56px; padding-top: 28px; border-top: 1px solid var(--line); font-family: 'Be Vietnam Pro', system-ui, sans-serif; }
+.essay-nav a { display: block; padding: 16px 18px; border: 1px solid var(--line); border-radius: 12px; text-decoration: none; background: var(--panel); line-height: 1.4; }
+.essay-nav a:hover { border-color: var(--line-2); }
+.essay-nav small { display: block; color: var(--muted); font-size: .82rem; margin-bottom: 4px; }
+.essay-nav b { color: var(--navy-ink); font-size: .98rem; font-weight: 600; }
+.essay-nav .next { grid-column: 2; text-align: right; }
+@media (max-width: 600px) { .essay-nav { grid-template-columns: 1fr; } .essay-nav .next { grid-column: 1; } }
 </style>
 </head>
 <body>
@@ -962,7 +978,8 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
       <a class="nitem" href="#bong-mai"><span class="nnum">Hình học</span><span><b>Bông mai năm cánh và tỉ lệ vàng</b><small>Vì sao trong ngũ giác đều, đường chéo dài gấp φ lần cạnh.</small></span></a>
       <a class="nitem" href="#so-pi"><span class="nnum">Xác suất</span><span><b>Số \(\pi\) và vòng tròn giấu trong một nắm tăm</b><small>Thả một nắm tăm lên tờ giấy kẻ dòng, đếm số que chạm vạch, và ta đo được số π.</small></span></a>
     </div>
-    <article class="essay" id="so-e">
+    <article class="essay" id="so-e" data-title="Bản chất của số e và trật tự ẩn sâu dưới hỗn loạn">
+      <p class="essay-up"><a href="#ve-dep-toan-hoc">← Vẻ đẹp Toán học</a></p>
       <p class="essay-meta">Ghi chép số 1 · Giải tích · Vũ Mai Trang</p>
       <h2>Bản chất của số \(e\) và trật tự ẩn sâu dưới hỗn loạn</h2>
 
@@ -1086,9 +1103,8 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
       <p>Nên khi cuộc đời dường như rối bời, khi những biến cố kéo đến tưởng chừng ngẫu nhiên và phi lý, có thể chỉ vì ta đang đứng quá gần, mải nhìn từng chữ số đơn lẻ.</p>
       <p class="coda"><i>Hãy lùi lại một bước. Đợi thêm một chút.</i><br><b>Trật tự vẫn luôn ở đó. Nó chỉ ưa ẩn mình.</b></p>
     </article>
-      <p class="essay-back"><a href="#ve-dep-toan-hoc">↑ Về danh sách bài viết</a></p>
-    <hr class="essay-sep">
-    <article class="essay" id="bong-mai">
+    <article class="essay" id="bong-mai" data-title="Bông mai năm cánh và tỉ lệ vàng">
+      <p class="essay-up"><a href="#ve-dep-toan-hoc">← Vẻ đẹp Toán học</a></p>
       <p class="essay-meta">Ghi chép số 2 · Hình học</p>
       <h2>Bông mai năm cánh và tỉ lệ vàng</h2>
       <figure class="essay-fig">
@@ -1120,10 +1136,9 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
       <p class="eq">\[ \tfrac{8}{5} = 1{,}6 \qquad \tfrac{13}{8} = 1{,}625 \qquad \tfrac{21}{13} \approx 1{,}615 \qquad \tfrac{34}{21} \approx 1{,}619. \]</p>
       <p>Số 5, số cánh của hoa mai, cũng là một số Fibonacci. Một bông hoa nhỏ mà chứa cả hình học, đại số lẫn một dãy số.</p>
       <div class="essay-try"><b>Thử sức:</b> trong ngôi sao năm cánh, mỗi đường chéo bị hai đường chéo khác cắt thành ba đoạn. Hãy chứng minh tỉ số giữa đoạn dài và đoạn ngắn kề nó cũng bằng \(\varphi\).</div>
-      <p class="essay-back"><a href="#ve-dep-toan-hoc">↑ Về danh sách bài viết</a></p>
     </article>
-    <hr class="essay-sep">
-    <article class="essay" id="so-pi">
+    <article class="essay" id="so-pi" data-title="Số π và vòng tròn giấu trong một nắm tăm">
+      <p class="essay-up"><a href="#ve-dep-toan-hoc">← Vẻ đẹp Toán học</a></p>
       <p class="essay-meta">Ghi chép số 3 · Xác suất · Vũ Mai Trang</p>
       <h2>Số \(\pi\) và vòng tròn giấu trong một nắm tăm</h2>
       <p>Nếu ta hỏi bất kỳ ai về số \(\pi\), có lẽ câu trả lời sẽ luôn là: “Bằng 3,14 - dùng để tính hình tròn”. Đúng vậy! Lấy chu vi của một hình tròn bất kỳ, từ miệng chén trà đến bánh xe đạp, đem chia cho đường kính của nó, ta luôn được cùng một con số: \(3{,}14159\ldots\)</p>
@@ -1180,7 +1195,6 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
           <li>Uốn một sợi dây thép dài bằng chu vi vòng tròn ở Bước 3 thành một hình vuông, rồi thành một hình ngôi sao. Trung bình mỗi lần thả, mỗi hình cắt các đường kẻ mấy lần?</li>
         </ol>
       </div>
-      <p class="essay-back"><a href="#ve-dep-toan-hoc">↑ Về danh sách bài viết</a></p>
     </article>
   </div>
 </section>
@@ -1207,17 +1221,31 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
     if (el) { const pg = el.closest('.page'); return { p: pg ? pg.dataset.page : 'home', anchor: id }; }
     return { p: 'home' };
   }
+  const vdPage = document.querySelector('.page[data-page="vd"]');
+  const essays = Array.from(document.querySelectorAll('.page[data-page="vd"] .essay'));
+  essays.forEach((a, i) => {
+    const nav = document.createElement('nav'); nav.className = 'essay-nav'; nav.setAttribute('aria-label', 'Bài trước, bài sau');
+    const prev = essays[i - 1], next = essays[i + 1];
+    if (prev) nav.insertAdjacentHTML('beforeend', '<a class="prev" href="#' + prev.id + '"><small>← Bài trước</small><b>' + prev.dataset.title + '</b></a>');
+    if (next) nav.insertAdjacentHTML('beforeend', '<a class="next" href="#' + next.id + '"><small>Bài sau →</small><b>' + next.dataset.title + '</b></a>');
+    a.appendChild(nav);
+  });
   function show() {
     const r = pageFor(location.hash);
-    if (r.p !== current) {
+    const essay = r.p === 'vd' && r.anchor ? essays.find(a => a.id === r.anchor) : null;
+    const key = r.p + '|' + (essay ? essay.id : '');
+    if (key !== current) {
       pages.forEach(x => { x.hidden = x.dataset.page !== r.p; });
       document.querySelectorAll('[data-page-link]').forEach(a => a.classList.toggle('active', a.dataset.pageLink === (r.p === 'tcc' ? 'tdh' : r.p)));
-      document.title = TITLES[r.p];
-      if (!r.anchor && !/^#buoi-/.test(location.hash)) window.scrollTo(0, 0);
-      current = r.p;
+      vdPage.classList.toggle('reading', !!essay);
+      essays.forEach(a => a.classList.toggle('on', a === essay));
+      document.title = essay ? essay.dataset.title + ' · Mai Hoa Trang' : TITLES[r.p];
+      if (essay) { window.scrollTo({ top: 0, behavior: 'instant' }); requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: 'instant' })); }
+      else if (!r.anchor && !/^#buoi-/.test(location.hash)) window.scrollTo(0, 0);
+      current = key;
       if (r.p === 'vd' && window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise();
     }
-    if (r.anchor) { const t = document.getElementById(r.anchor); if (t) requestAnimationFrame(() => t.scrollIntoView({ block: 'start' })); }
+    if (r.anchor && !essay) { const t = document.getElementById(r.anchor); if (t) requestAnimationFrame(() => t.scrollIntoView({ block: 'start' })); }
     const l = document.getElementById('siteLinks'); l.classList.remove('open');
     document.getElementById('siteToggle').setAttribute('aria-expanded', 'false');
   }
