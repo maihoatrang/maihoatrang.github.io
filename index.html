@@ -748,7 +748,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
 <div class="sub-hero">
   <div class="wrap">
         <h1>Toán đại học</h1>
-    <p class="lead">Các học phần Toán tôi giảng dạy ở bậc đại học. Mỗi học phần có lộ trình theo buổi, video, slide bản sinh viên, phiếu bài tập và bài tự kiểm tra.</p>
+    <p class="lead">Các học phần Toán tôi giảng dạy ở bậc đại học. Mỗi học phần có lộ trình theo buổi, video, slide bản sinh viên, phiếu bài tập, bài tập tự luyện và bài tự kiểm tra.</p>
   </div>
 </div>
 <section>
@@ -822,7 +822,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
 <section id="bai-giang">
   <div class="wrap">
     <h2>Học theo từng buổi</h2>
-    <p class="lead">Mở một buổi để xem video, mốc thời gian, nội dung, mục tiêu và tài liệu. Đánh dấu “Đã học” để theo dõi tiến độ của em trên máy này.</p>
+    <p class="lead">Mở một buổi để xem video, nội dung, mục tiêu và tài liệu. Đánh dấu “Đã học” để theo dõi tiến độ của em trên máy này.</p>
     <div class="chips" id="chips" role="group" aria-label="Lọc theo chương"></div>
     <div class="cards" id="cards"></div>
   </div>
@@ -834,7 +834,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
     <div class="steps">
       <div class="step"><span class="step-ic"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg></span><h3>Trước giờ học</h3><p>Xem trước video giới thiệu khoảng 2 phút và nghĩ về ba câu hỏi ở cuối video.</p></div>
       <div class="step"><span class="step-ic"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg></span><h3>Trên lớp</h3><p>Mang slide bản sinh viên, tự điền các chỗ trống khi nghe giảng. Đầu giờ có kiểm tra nhanh nội dung buổi trước.</p></div>
-      <div class="step"><span class="step-ic"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><h3>Sau giờ học</h3><p>Chỗ nào chưa hiểu, mở video bài giảng đúng mốc thời gian để xem lại. Làm phiếu bài tập, rồi tự kiểm tra trên trang này.</p></div>
+      <div class="step"><span class="step-ic"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><h3>Sau giờ học</h3><p>Chỗ nào chưa hiểu, xem lại video bài giảng. Làm phiếu bài tập, muốn luyện thêm thì làm bài tập tự luyện, rồi tự kiểm tra trên trang này.</p></div>
     </div>
   </div>
 </section>
@@ -942,7 +942,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
       </div>
       <div class="faq">
         <details open><summary>Kiểm tra nhanh đầu giờ là gì?</summary><p>Từ buổi 2, đầu giờ có khoảng 10 phút kiểm tra về nội dung buổi trước, không dùng tài liệu. Điểm này tính vào 10% chuyên cần. Cách giữ điểm tốt nhất là làm bài tập ở nhà.</p></details>
-        <details><summary>Em nên xem video lúc nào?</summary><p>Video giới thiệu xem trước giờ học. Video bài giảng xem sau giờ học, đúng mốc thời gian phần em chưa hiểu; gặp bài tập thì dừng video tự làm trước rồi mới xem lời giải.</p></details>
+        <details><summary>Em nên xem video lúc nào?</summary><p>Video giới thiệu xem trước giờ học. Video bài giảng xem sau giờ học, xem lại phần em chưa hiểu; gặp bài tập thì dừng video tự làm trước rồi mới xem lời giải.</p></details>
         <details><summary>Thi cuối kỳ có hình thức ra sao?</summary><p>Thi 90 phút, không sử dụng tài liệu, gồm trắc nghiệm (30%) và tự luận (70%), nội dung trải cả bốn chương. Thời gian thi theo lịch của trường.</p></details>
         <details><summary>Em có được dùng ChatGPT hay Gemini không?</summary><p>Được, để tra cứu và ôn tập. Các công cụ này không thay cho việc tự làm bài; bài tập cá nhân phải làm độc lập.</p></details>
         <details><summary>Mỗi tuần em nên tự học những gì?</summary><p>Đọc phần giáo trình được giao, hoàn thành phiếu bài tập của buổi, và tóm tắt khái niệm, công thức chính trong một trang. Mỗi buổi có 7,5 giờ tự học.</p></details>
@@ -1467,13 +1467,23 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
 
 /* Link tài liệu của từng buổi (Google Drive, YouTube...). Để trống '' thì trang ghi “Sắp có”. */
 const LINKS = {
-  1: { sv: '', bt: '' }, 2: { sv: '', bt: '' }, 3: { sv: '', bt: '' }, 4: { sv: '', bt: '' },
-  5: { sv: '', bt: '' }, 6: { sv: '', bt: '' }, 7: { sv: '', bt: '' }, 8: { sv: '', bt: '' },
-  9: { sv: '', bt: '' }, 10: { sv: '', bt: '' }, 11: { sv: '', bt: '' }, 12: { sv: '', bt: '' }
+  1: { sv: 'tai-lieu/slide-sv/Buoi01_SlideSV.pdf', bt: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_Buoi01.pdf', tl: 'tai-lieu/tu-luyen/TuLuyen_Buoi01.pdf' },
+  2: { sv: 'tai-lieu/slide-sv/Buoi02_SlideSV.pdf', bt: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_Buoi02.pdf', tl: 'tai-lieu/tu-luyen/TuLuyen_Buoi02.pdf' },
+  3: { sv: 'tai-lieu/slide-sv/Buoi03_SlideSV.pdf', bt: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_Buoi03.pdf', tl: 'tai-lieu/tu-luyen/TuLuyen_Buoi03.pdf' },
+  4: { sv: 'tai-lieu/slide-sv/Buoi04_SlideSV.pdf', bt: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_Buoi04.pdf', tl: 'tai-lieu/tu-luyen/TuLuyen_Buoi04.pdf' },
+  5: { sv: 'tai-lieu/slide-sv/Buoi05_SlideSV.pdf', bt: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_Buoi05.pdf', tl: 'tai-lieu/tu-luyen/TuLuyen_Buoi05.pdf' },
+  6: { sv: 'tai-lieu/slide-sv/Buoi06_SlideSV.pdf', bt: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_Buoi06.pdf', tl: 'tai-lieu/tu-luyen/TuLuyen_Buoi06.pdf' },
+  7: { sv: 'tai-lieu/slide-sv/Buoi07_SlideSV.pdf', bt: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_Buoi07.pdf', tl: 'tai-lieu/tu-luyen/TuLuyen_Buoi07.pdf' },
+  8: { sv: 'tai-lieu/slide-sv/Buoi08_SlideSV.pdf', bt: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_Buoi08.pdf', tl: 'tai-lieu/tu-luyen/TuLuyen_Buoi08.pdf' },
+  9: { sv: 'tai-lieu/slide-sv/Buoi09_SlideSV.pdf', bt: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_Buoi09.pdf', tl: 'tai-lieu/tu-luyen/TuLuyen_Buoi09.pdf' },
+  10: { sv: 'tai-lieu/slide-sv/Buoi10_SlideSV.pdf', bt: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_Buoi10.pdf', tl: 'tai-lieu/tu-luyen/TuLuyen_Buoi10.pdf' },
+  11: { sv: 'tai-lieu/slide-sv/Buoi11_SlideSV.pdf', bt: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_Buoi11.pdf', tl: 'tai-lieu/tu-luyen/TuLuyen_Buoi11.pdf' },
+  12: { sv: 'tai-lieu/slide-sv/Buoi12_SlideSV.pdf', bt: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_Buoi12.pdf', tl: 'tai-lieu/tu-luyen/TuLuyen_Buoi12.pdf' }
 };
 const ALL_FILES = [
-  { label: 'Trọn bộ slide 12 buổi (bản sinh viên)', url: '' },
-  { label: 'Trọn bộ phiếu bài tập và đáp số', url: '' },
+  { label: 'Trọn bộ slide 12 buổi (bản sinh viên)', url: 'tai-lieu/slide-sv/SlideSV_TronBo_12buoi.pdf' },
+  { label: 'Trọn bộ phiếu bài tập và đáp số', url: 'tai-lieu/phieu-bai-tap/PhieuBaiTap_TronBo_12buoi.pdf' },
+  { label: 'Trọn bộ bài tập tự luyện (3 mức) và đáp số', url: 'tai-lieu/tu-luyen/TuLuyen_TronBo_12buoi.pdf' },
   { label: 'Đề ôn mẫu cuối kỳ', url: '' }
 ];
 
@@ -1763,11 +1773,32 @@ function renderRoute() {
   });
 }
 
+/* Tệp tài liệu: trang tự kiểm tra tệp có trên máy chủ chưa.
+   Có tệp -> hiện nút Mở (kèm mã phiên bản để luôn mở bản mới nhất); chưa có -> “Sắp có”.
+   Vì vậy chỉ cần tải tệp lên đúng thư mục, đúng tên là trang tự cập nhật. */
+const fileCheck = {};
+function checkFile(url) {
+  if (!fileCheck[url]) {
+    fileCheck[url] = (location.protocol === 'file:' || !window.fetch)
+      ? Promise.resolve(url)
+      : fetch(url, { method: 'HEAD', cache: 'no-cache' }).then(r => {
+          if (!r.ok) return null;
+          const v = r.headers.get('Last-Modified') || r.headers.get('ETag') || '';
+          return v ? url + '?v=' + encodeURIComponent(v.replace(/\W/g, '')) : url;
+        }).catch(() => url);
+  }
+  return fileCheck[url];
+}
 function fileRow(label, url) {
   const li = el('li');
   li.appendChild(el('span', 'file-name', ICON('file') + label));
-  if (url) { const a = el('a', '', 'Mở ' + ICON('arrow')); a.href = url; a.target = '_blank'; a.rel = 'noopener'; li.appendChild(a); }
-  else li.appendChild(el('span', 'soon', 'Sắp có'));
+  const soon = el('span', 'soon', url ? 'Đang kiểm tra…' : 'Sắp có');
+  li.appendChild(soon);
+  if (url) checkFile(url).then(href => {
+    if (!href) { soon.textContent = 'Sắp có'; return; }
+    const a = el('a', '', 'Mở ' + ICON('arrow')); a.href = href; a.target = '_blank'; a.rel = 'noopener';
+    li.replaceChild(a, soon);
+  });
   return li;
 }
 
@@ -1796,19 +1827,6 @@ function buildDetail(s) {
   vids.appendChild(videoTile(V.intro, 'intro'));
   vids.appendChild(videoTile(V.lesson, 'lesson'));
   d.appendChild(vids);
-  if (V.lesson && V.lesson.chapters) {
-    const wrap = el('div');
-    wrap.appendChild(el('h4', 'sub', 'Mốc thời gian trong video bài giảng'));
-    const ul = el('ul', 'chapters');
-    V.lesson.chapters.forEach(([t, name]) => {
-      const li = el('li');
-      if (V.lesson.url) { const a = el('a', 't', t); a.href = ytAt(V.lesson.url, t); a.target = '_blank'; a.rel = 'noopener'; li.appendChild(a); }
-      else li.appendChild(el('span', 't', t));
-      li.appendChild(el('span', '', name));
-      ul.appendChild(li);
-    });
-    wrap.appendChild(ul); d.appendChild(wrap);
-  }
   const cols = el('div', 'cols');
   const left = el('div');
   left.appendChild(el('h4', 'sub', 'Nội dung'));
@@ -1820,6 +1838,7 @@ function buildDetail(s) {
   const ul = el('ul', 'files'); const L = LINKS[s.n] || {};
   ul.appendChild(fileRow('Slide bản sinh viên (có chỗ trống để điền)', L.sv));
   ul.appendChild(fileRow('Phiếu bài tập và đáp số', L.bt));
+  ul.appendChild(fileRow('Bài tập tự luyện thêm (3 mức) và đáp số', L.tl));
   right.appendChild(ul);
   cols.appendChild(left); cols.appendChild(right); d.appendChild(cols);
   return d;
