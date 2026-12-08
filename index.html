@@ -284,7 +284,8 @@ tbody th { font-weight: 700; color: var(--navy-ink); white-space: nowrap; border
 .teach-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 32px; margin-top: 36px; align-items: start; }
 @media (max-width: 860px) { .teach-grid { grid-template-columns: minmax(0, 1fr); } }
 .teacher { display: grid; grid-template-columns: 76px 1fr; gap: 18px; align-items: center; }
-.avatar { width: 76px; height: 76px; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 1.4rem; box-shadow: 0 0 0 4px var(--panel), 0 0 0 6px var(--gold); }
+.avatar { width: 76px; height: 76px; border-radius: 50%; background: #fff; color: var(--navy); display: grid; place-items: center; box-shadow: 0 0 0 4px var(--panel), 0 0 0 6px var(--gold); overflow: hidden; }
+.avatar svg { width: 82%; height: 82%; }
 .teacher-name { font-weight: 700; font-size: 1.3rem; color: var(--navy-ink); }
 .teacher-role { color: var(--muted); font-size: .93rem; }
 .info-row { display: flex; align-items: center; gap: 10px; margin-top: 18px; font-size: .96rem; }
@@ -931,7 +932,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
     <div class="teach-grid">
       <div class="panel">
         <div class="teacher">
-          <div class="avatar" aria-hidden="true">VT</div>
+          <div class="avatar"><svg role="img" aria-label="Logo Mai Hoa Trang"><use href="#logo-mark"/></svg></div>
           <div>
             <p class="teacher-name">Vũ Mai Trang</p>
             <p class="teacher-role">Giảng viên học phần · Trường Đại học Bình Dương</p>
