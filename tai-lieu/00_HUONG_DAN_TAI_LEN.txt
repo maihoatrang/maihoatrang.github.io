@@ -1,0 +1,20 @@
+CÁCH CẬP NHẬT TÀI LIỆU TRÊN TRANG MAI HOA TRANG (Toán cao cấp)
+
+Chỉ cần tải tệp PDF lên đúng thư mục, đúng tên. Trang tự nhận ra:
+- có tệp  -> hiện nút "Mở" (luôn mở bản mới nhất)
+- chưa có -> hiện "Sắp có"
+Không cần sửa index.html.
+
+Thư mục và tên tệp (NN = số buổi 2 chữ số: 01, 02, ..., 12):
+
+  tai-lieu/slide-sv/BuoiNN_SlideSV.pdf
+  tai-lieu/slide-sv/SlideSV_TronBo_12buoi.pdf
+
+  tai-lieu/phieu-bai-tap/PhieuBaiTap_BuoiNN.pdf
+  tai-lieu/phieu-bai-tap/PhieuBaiTap_TronBo_12buoi.pdf
+
+  tai-lieu/tu-luyen/TuLuyen_BuoiNN.pdf
+  tai-lieu/tu-luyen/TuLuyen_TronBo_12buoi.pdf
+
+Sửa một tài liệu: tải bản mới lên, đè lên tệp cũ cùng tên.
+Gỡ một tài liệu: xóa tệp đó trên GitHub, trang sẽ hiện lại "Sắp có".
