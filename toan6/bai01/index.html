@@ -5,159 +5,375 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Toán 6 Bài 1: Tập hợp · Phiếu bài tập và lời giải · Mai Hoa Trang</title>
 <meta name="description" content="Toán 6, Bài 1 Tập hợp (Kết nối tri thức): video bài giảng, phiếu bài tập, lời giải phần Em thử và câu hỏi tự kiểm tra.">
+<link rel="canonical" href="https://maihoatrang.github.io/toan6/bai01/">
+<meta name="theme-color" content="#8fd2fb">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Mai Hoa Trang">
+<meta property="og:title" content="Toán 6 Bài 1: Tập hợp · Video, phiếu bài tập và lời giải">
+<meta property="og:description" content="Video bài giảng, phiếu bài tập có lời giải và câu hỏi tự kiểm tra cho Bài 1 Tập hợp, Toán 6 Kết nối tri thức.">
+<meta property="og:url" content="https://maihoatrang.github.io/toan6/bai01/">
+<meta property="og:image" content="https://i.ytimg.com/vi/c0DKwPxVzTU/maxresdefault.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../../favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#1b2a6b;--blue:#1673f0;--red:#e02d30;--orange:#c85f00;--mint:#00806a;--purple:#6c33e0;--sun:#ffc21a;--ink:#23305e;--muted:#5a668c;color-scheme:light}
+/* Ba kí hiệu ∈ ∉ ℕ lấy từ Noto Sans Math (giấy phép SIL OFL 1.1), nhúng sẵn để máy nào cũng hiện rõ và giống nhau */
+@font-face{font-family:KH;src:url(data:font/woff2;base64,d09GMgABAAAAAANMAA8AAAAABgQAAAL4AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBw8H4IIBmAATBEICoNQgwUBNgIkAxILDgAEIAVIByAbpgRRlA3KawQ/E8zzbsqOYSzSDEVg8XQqEY5H8P1+r3vup8BLgQgcoY5q2QMq1JEdj6oSaWjN3W9+h4k2k0NN0sTbGippShWTDJ9psHjIf/aoiVtq74dpF2WcyfcAfRiH34scSHs+nE9n2UYDG/FAaLpNTDolI8SW2hltJZABkkBBCFRooZWYMGnGAmXy8B8Ak4cYprDWZv3RfTt027xv43YRd6w9sAvYCWyZxecV1Td+GaFf2Z/pyaqJRqQepBq8JG7jEnGGaIIz+IDrSLcLNuDLqkiHSHWlF8SY7g3cJ+agSeoNV7FBNhnVzbb4WKXGZHAp+uxdJqM//0ZhiDKZDmiBMhGnEULYoEIFCOTT4xArkC6kYkynJbHK5Iij2ClebvLs2ZO9aGveLsv3/LeUrG35NwSkJqkGbSQk5NBATqCBvCEoUybRtmG78nbZfyKUtav8J68GgaIyJHkFOSH+UxsUQYYM5/AUkAdJEnJyYiONBmlmtjSGHZ1mhuj6tFp9uh6iowYqosFGSh3RCGq4j8TME0JAj5tvCAweHpA+SCRQERzhCtSjh3jhRSn5D2D6HsL81KIy9FhYzHsqgvk1qUWPGTqWIADZ55XcglyPMm6+flH1Q0FRIqF/lBoQho+ZZt6nVp3KTxtDwuvDwdrT9MPvn/DTjIMf8iOs9uO/DnD0V3dlItG2bF2HIWmuRBixS+cq+iAGflgUp7rFZKwCmECs8zD1mzr07rsM+xLtylbjPVoU9rnqpDdDLt+5bqtvroJd+hurAl5DSpeKNstuXl/1HRX+w2uuVeV4KEG5j58SVGy2VOznff9IcyX0DmbqjKRy+7g94IdhUYgw2vBJ1FtPCUT3tmYCgRxdh449VhXxtSz3Ht7U8xkF724ZTPw9+y27njmhKIHgbzRfg4i/K4zwXJ3OpSVW56C1Sat//ypQLM1y2RMFgSw7SVq9PF8utMD6aUktLcyy2wG7tTHfWrvs18ZMax2wxTwbbXbQDmvtkwP+ZzIGAA==) format("woff2");unicode-range:U+2115,U+2208-2209;size-adjust:115%;font-display:swap}
+:root{--navy:#1b2a6b;--blue:#1673f0;--blue-d:#1068de;--red:#e02d30;--red-d:#d32326;--orange:#c85f00;--orange-d:#b85700;--mint:#00806a;--purple:#6c33e0;--pink:#c2255c;--teal:#0b7285;--sun:#ffc21a;--ink:#23305e;--vien:#6a8fd8;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;font:500 18px/1.65 Nunito,system-ui,sans-serif;color:var(--ink);background:linear-gradient(#8fd2fb,#d9f1ff 420px,#eef8ff 900px)}
-h1,h2,h3,button,.tag{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.2}
-a{color:var(--blue)}
+body{margin:0;font:500 18px/1.65 KH,Nunito,system-ui,sans-serif;color:var(--ink);background:linear-gradient(#8fd2fb,#d9f1ff 420px,#eef8ff 900px)}
+h1,h2,h3,button,.tag,nav.j a,summary{font-family:KH,"Baloo 2",Nunito,sans-serif;line-height:1.2}
+h1,h2,.sub{text-wrap:balance}
+a{color:var(--blue-d)}
+:focus-visible{outline:3px solid var(--navy);outline-offset:2px;box-shadow:0 0 0 6px var(--sun)}
 .wrap{width:min(860px,100% - 32px);margin-inline:auto}
-header{padding:20px 0 26px;text-align:center}
+header{padding:10px 0 26px;text-align:center}
 .back{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:700;font-size:16px}
-.back a{color:var(--navy);text-decoration:none}.back a:hover{text-decoration:underline}
-.tag{display:inline-block;background:var(--blue);color:#fff;font-weight:700;border-radius:14px;padding:6px 18px;margin-top:22px;box-shadow:0 4px 0 #0f50a8}
-h1{font-size:clamp(44px,11vw,84px);font-weight:800;margin:14px 0 6px;color:var(--navy);text-shadow:0 0 0 #fff,3px 3px 0 #fff,-3px 3px 0 #fff,3px -3px 0 #fff,-3px -3px 0 #fff}
+.back a{color:var(--navy);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.back a:hover{text-decoration:underline}
+.tag{display:inline-block;background:var(--blue-d);color:#fff;font-weight:700;border-radius:14px;padding:6px 18px;margin-top:14px;box-shadow:0 4px 0 #0b4aa3}
+h1{font-size:clamp(44px,11vw,84px);font-weight:800;margin:14px 0 6px;color:var(--navy);text-shadow:3px 0 #fff,-3px 0 #fff,0 3px #fff,0 -3px #fff,2px 2px #fff,-2px 2px #fff,2px -2px #fff,-2px -2px #fff}
 .sub{margin:0 auto;max-width:34em;font-weight:700;color:var(--navy)}
 nav.j{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
-nav.j a{background:#fff;color:var(--navy);text-decoration:none;font:700 17px "Baloo 2",sans-serif;padding:9px 18px;border-radius:14px;border:3px solid var(--sun)}
+nav.j a{display:inline-flex;align-items:center;min-height:46px;background:#fff;color:var(--navy);text-decoration:none;font-weight:700;font-size:17px;padding:6px 18px;border-radius:14px;border:3px solid var(--sun)}
 nav.j a:hover{background:#fff3c4}
 .card{background:#fff;border-radius:26px;border:5px solid var(--c,var(--blue));padding:clamp(18px,4vw,34px);margin:0 0 26px}
-h2{font-size:30px;font-weight:800;color:var(--c,var(--blue));margin:0 0 14px}
-h3{font-size:21px;font-weight:700;color:var(--navy);margin:24px 0 6px}
-h3:first-of-type{margin-top:8px}
-.video{aspect-ratio:16/9;width:100%;border:0;border-radius:16px;background:#dff1ff;display:block}
-.cho{aspect-ratio:16/9;border-radius:16px;background:#e6f4ff;display:grid;place-items:center;text-align:center;padding:20px;font:700 22px "Baloo 2",sans-serif;color:var(--navy)}
-.bt+.bt{margin-top:30px}
-ol.y{padding-left:1.3em;margin:0}ol.y li{margin:.35em 0}
-.k{font-weight:800;color:var(--purple)}.t{font-weight:800;color:var(--mint)}.kt{font-weight:800;color:var(--red)}
-.m{white-space:nowrap;font-weight:800;color:var(--navy)}
+h2{font-size:clamp(25px,6.6vw,30px);font-weight:800;color:var(--c,var(--blue));margin:0 0 14px}
+h3{font-size:21px;font-weight:700;color:var(--navy);margin:0 0 6px}
+.card>h3{margin-top:24px}
+.loi{margin:0 0 6px}
+.video{aspect-ratio:16/9;width:100%;border:0;border-radius:16px;overflow:hidden;background:#dff1ff;display:block;position:relative}
+.video img{width:100%;height:100%;display:block;object-fit:cover}
+.video span{position:absolute;inset:0;margin:auto;width:78px;height:78px;border-radius:50%;background:var(--red);border:5px solid #fff;box-shadow:0 5px 0 rgba(27,42,107,.35)}
+.video span::after{content:"";position:absolute;left:54%;top:50%;transform:translate(-50%,-50%);border-style:solid;border-width:15px 0 15px 25px;border-color:transparent transparent transparent #fff}
+.video:hover span{background:#c41f22}
+ol.y{list-style:none;counter-reset:y;padding:0;margin:0}
+ol.y li{counter-increment:y;position:relative;padding-left:2.5em;margin:.7em 0}
+ol.y li::before{content:counter(y);position:absolute;left:0;top:.02em;width:1.75em;height:1.75em;border-radius:50%;background:var(--red-d);color:#fff;font:800 1em/1.75em "Baloo 2",sans-serif;text-align:center}
+.hinh{display:block;width:min(250px,100%);margin:8px 0 0}
+.hinh text{font:800 24px "Baloo 2",Nunito,sans-serif;fill:var(--navy)}
+.them{margin:14px 0 0;padding:12px 16px;border-radius:14px;background:#fff4f4}
+.t{font-weight:800;color:var(--mint)}.kt{font-weight:800;color:var(--red-d)}
+.m{font-weight:800;color:var(--navy);white-space:nowrap}.m.d{white-space:normal}.kn{white-space:nowrap}.ct{display:inline-block;max-width:100%}
 details{margin:10px 0 0;border-radius:14px;background:#f1f7ff;padding:0 16px}
-summary{cursor:pointer;font:700 17px "Baloo 2",sans-serif;color:var(--blue);padding:10px 0}
-details>div{padding:0 0 12px}details p{margin:.3em 0}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:.55em;min-height:46px;font-weight:700;font-size:17px;color:var(--blue-d)}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"";flex:none;border-style:solid;border-width:6px 0 6px 10px;border-color:transparent transparent transparent currentColor;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+details>div{padding:0 0 12px;display:flow-root}details p{margin:.3em 0}
 .hang{display:flex;flex-wrap:wrap;gap:8px 26px;margin:6px 0}
-.o{display:inline-block;width:1.7em;height:1.5em;border:2px solid #9aa9d6;border-radius:7px;vertical-align:middle;margin:0 .25em}
-.q{border-top:2px dashed #d5e3f7;padding:16px 0 12px}.q:first-of-type{border:0;padding-top:4px}
-.q p{margin:0 0 10px;font-weight:700}
-.q .a{display:flex;flex-wrap:wrap;gap:10px}
-button{cursor:pointer;font-weight:700;font-size:17px;border-radius:14px;padding:9px 18px;border:3px solid #c5d8f5;background:#fff;color:var(--navy)}
-button:hover{border-color:var(--blue)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:4px solid var(--sun);outline-offset:2px}
-button.dung{background:#d9f7ee;border-color:var(--mint);color:#005a49}button.sai{background:#ffe3e3;border-color:var(--red);color:#9c1417}
-.gt{margin:10px 0 0!important;font-weight:500!important}
-.in{background:var(--orange);border-color:var(--orange);color:#fff}.in:hover{border-color:var(--navy)}
+.o{display:inline-block;width:1.7em;height:1.5em;border:2px solid #8090ca;border-radius:7px;vertical-align:middle;margin:0 .25em;background:#fff}
+/* Thẻ bài tập và thẻ câu hỏi: mỗi thẻ một màu (--b là màu đậm, --n là màu nền nhạt) */
+.bt,.q{--b:var(--blue-d);--n:#eaf3ff;background:var(--n);border-radius:20px;padding:16px;margin-top:18px}
+.b2{--b:var(--pink);--n:#fff0f5}.b3{--b:var(--purple);--n:#f3eeff}.b4{--b:var(--mint);--n:#e6f7f2}.b5{--b:var(--red-d);--n:#ffefef}.b6{--b:var(--teal);--n:#e6f6f9}.b8{--b:var(--orange-d);--n:#fff3e6}
+.tt{--b:#a65b00;--n:#fff6da;border:3px dashed #e8a100}
+.bt h3{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;color:var(--b);margin:0 0 8px}
+.bt h3 b,.hq b{background:var(--b);color:#fff;font-weight:800;border-radius:999px;padding:3px 14px;white-space:nowrap}
+.bt p{margin:.5em 0}
+.bt details{background:#fff}.bt summary{color:var(--b)}
+/* Chữ bên trái, nhân vật bên phải. Trên điện thoại, chữ chạy vòng quanh nhân vật. */
+.de{display:flex;align-items:center;gap:6px 20px}
+.de>div{flex:1;min-width:0}
+.nv{order:2;flex:none;width:clamp(100px,15vw,128px);height:auto}
+.nv.nho{width:clamp(76px,11vw,96px)}
+/* Chữ bên trái, hình vẽ bên phải. Trên điện thoại, hình nằm giữa hai đoạn chữ. */
+.doi{display:grid;grid-template-columns:minmax(0,1fr) min(var(--w,300px),46%);grid-template-areas:"a h" "b h";column-gap:20px}
+.doi>:first-child{grid-area:a;align-self:end}
+.doi>:last-child{grid-area:b;align-self:start}
+.doi>.hv,.doi>.mh{grid-area:h;align-self:center;margin:0;max-width:none}
+.doi+.doi{margin-top:12px}
+.hv{display:block;width:100%;max-width:var(--mw);height:auto;margin:10px 0 6px;color:var(--b)}
+.hv text{font:800 20px "Baloo 2",Nunito,sans-serif;text-anchor:middle}
+.mau{display:inline-block;background:var(--m);color:#fff;border-radius:8px;padding:0 .42em;line-height:1.45}.mau.s{color:var(--navy)}
+.chu{display:flex;flex-wrap:wrap;gap:4px;margin:12px 0 6px}
+.chu i{display:grid;place-items:center;width:34px;height:40px;border-radius:9px;background:var(--m);color:#fff;font:800 23px "Baloo 2",Nunito,sans-serif}
+.chu i.c{background:none;width:10px}
+.bang{display:inline-block;background:#fff;border:4px solid var(--b);border-radius:12px;padding:3px 14px;margin:2px 2px 6px;font:800 21px KH,"Baloo 2",Nunito,sans-serif;color:var(--navy);white-space:nowrap;box-shadow:0 4px 0 rgba(27,42,107,.14)}
+.bang.dg{border-color:var(--mint)}
+.sau{display:block}
+.the{display:inline-grid;place-items:center;width:44px;height:54px;margin-right:6px;border-radius:10px;border:3px solid var(--b);background:#fff;font:800 28px "Baloo 2",Nunito,sans-serif;color:var(--b);vertical-align:middle}
+.cap{display:flex;flex-wrap:wrap;gap:8px 20px}.cap>span{display:inline-flex;gap:3px}.cap .the{width:36px;height:44px;margin:0;font-size:23px}
+/* Tự kiểm tra */
+.hq{margin:0 0 10px;font-weight:700}
+.hq b{display:inline-block;margin-right:6px;font-family:"Baloo 2",Nunito,sans-serif;line-height:1.35;padding:1px 12px}
+.mh{display:flex;justify-content:center;align-items:flex-end;gap:12px;margin:8px 0 12px}
+.mh img{width:auto;height:clamp(88px,13vw,116px)}
+.mh .hv{margin:0}
+.a{display:grid;gap:10px}
+button{cursor:pointer;font-weight:700;font-size:17px;border-radius:14px;padding:9px 18px;min-height:46px;border:3px solid var(--vien);background:#fff;color:var(--navy)}
+button:active{transform:translateY(1px)}
+.a button{position:relative;display:flex;align-items:center;gap:10px;text-align:left;padding:6px 40px 6px 8px;border-color:var(--b)}
+.a button i{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--b);color:#fff;font-style:normal;font-weight:800}
+.a button:not([aria-disabled]):hover{background:#fffbe6}
+.a button[aria-disabled]{cursor:default;transform:none}
+.a button.dung{background:#d9f7ee;border-color:var(--mint);color:#005a49}.a button.dung i{background:var(--mint)}
+.a button.sai{background:#ffe3e3;border-color:var(--red);color:#9c1417}.a button.sai i{background:var(--red-d)}
+.a button.dung::after,.a button.sai::after{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:1.15em}
+.a button.dung::after{content:"✓"}.a button.sai::after{content:"✗"}
+.gt{display:flex;align-items:center;gap:12px;margin:12px 0 0;padding:10px 14px;background:#fff;border-radius:14px}
+.gt:empty{margin:0;padding:0}
+.gt img{flex:none;width:50px;height:auto}
+.gt .kn{font-weight:800;color:var(--navy)}
+.diem{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:18px 0 0;border-radius:20px}
+.diem.xong{background:#fff6da;padding:14px 16px}
+.diem img{width:104px;height:auto}.diem img[hidden]{display:none}
+.diem>div{flex:1 1 160px}
+#diem{font-weight:800;color:var(--navy);margin:0}
+.sao{display:flex;gap:3px;margin:0 0 4px}.sao:empty{display:none}
+.sao svg{width:30px;height:30px;fill:#fff;stroke:#a89a72;stroke-width:1.6;stroke-linejoin:round}.sao svg.co{fill:var(--sun);stroke:#a65b00}
+.lai{background:var(--mint);border-color:var(--mint);color:#fff}.lai[hidden]{display:none}
+.in{border-color:var(--orange-d);color:var(--orange-d)}.in:hover{background:#fff3e6}
+.hoi{background:#fff;border:2px solid #b9d4f7;border-radius:18px;padding:14px 18px;margin:0 0 26px}
+.hoi h2{font-size:22px;margin:0 0 4px;color:var(--blue-d)}.hoi p{margin:0}
+.in-ra,.ke{display:none}
 footer{text-align:center;padding:6px 0 40px;color:var(--navy)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:520px){
+ .wrap{width:calc(100% - 20px)}
+ .card{border-width:4px;border-radius:22px;padding:16px 14px}
+ details{padding:0 12px}
+ nav.j{gap:8px}nav.j a{font-size:15.5px;padding:6px 12px}
+ .bon{display:grid;grid-template-columns:repeat(2,max-content);gap:8px 14px}
+ .bt,.q{padding:14px 12px}
+ .de{display:flow-root}.de>.nv{float:right;width:84px;margin:0 0 4px 10px}.de>.nv.nho{width:70px}
+ .doi{display:block}.doi>.hv{margin:10px 0 6px;max-width:var(--mw)}.doi>.mh{margin:8px 0 12px}
+ .diem img{width:80px}
+ .chu i{width:28px;height:36px;font-size:20px}.chu{gap:3px}.bang{font-size:19px;padding:3px 10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::before{transition:none}button:active{transform:none}}
+/* Bản in: chỉ in phiếu bài tập, vẫn giữ màu và hình; mỗi bài có dòng kẻ để viết */
 @media print{
- @page{margin:16mm}
+ @page{margin:10mm 14mm}
  body{background:#fff;font-size:12pt}.wrap{width:100%}
- header .back,nav.j,#video,#thu,#tuktra,#hoi,.in,details,footer{display:none}
- .tag{background:none;color:#000;box-shadow:none;margin:0;padding:0}h1{font-size:26pt;margin:0;text-shadow:none}
- .card{border:0;padding:0;margin:0}h2,h3{color:#000}h2{font-size:15pt}h3{font-size:12.5pt;margin-top:12pt}
- .bt::after{content:"";display:block;height:62px;background:repeating-linear-gradient(#fff 0 19px,#aaa 19px 20px);print-color-adjust:exact;-webkit-print-color-adjust:exact}
- .bt{break-inside:avoid}
+ header .back,nav.j,.sub,#video,#nho,#thu,#tuktra,.hoi,.dau,details,footer{display:none}
+ header{display:grid;grid-template-columns:auto 1fr;column-gap:12pt;align-items:center;text-align:left;padding:0 0 2pt}
+ header>*{grid-column:2}
+ .bc{display:block;grid-column:1;grid-row:1/span 3;width:17mm;height:auto}
+ .tag{background:none;color:var(--orange-d);box-shadow:none;margin:0;padding:0;border-radius:0;font-size:12.5pt}
+ .tag::before{content:"Phiếu bài tập · "}
+ h1{font-size:26pt;margin:0;text-shadow:none;line-height:1.1}
+ .hoten{display:flex;align-items:flex-end;gap:6pt;margin:2pt 0 0}.hoten i{flex:1;border-bottom:1px dotted #444;height:1.2em}.hoten i.ngan{flex:0 0 18%}
+ .nguon{display:block;margin:7pt 0 0;font-size:10.5pt;text-align:center}
+ .card{border:0;padding:0;margin:0}
+ .bt,.bt h3 b,.mau,.chu i{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .bt{break-inside:avoid;padding:5pt 10pt 7pt;border-radius:10pt;margin-top:6pt}
+ .bt h3{font-size:12.5pt;margin-bottom:1pt;break-after:avoid}.bt p{margin:2pt 0}
+ .nv{width:19mm}.hv{margin:2pt 0}
+ .sau{display:inline}
+ .bang{font-size:13pt;padding:1pt 8pt;border-width:2.5pt;margin:0 2pt 2pt;box-shadow:none}
+ .the{width:9mm;height:11mm;font-size:17pt}
+ .doi{grid-template-columns:minmax(0,1fr) min(calc(var(--w,300px)*.78),42%)}
+ .hang{gap:4pt 16pt}
+ .o{width:11mm;height:8mm;border:1pt solid #222}
+ .ke{display:block}.ke i{display:block;height:8mm;border-bottom:.6pt solid #555}
 }
 </style>
 </head>
 <body>
 <header class="wrap">
   <div class="back"><a href="../../#toan-pho-thong">← Toán phổ thông</a><a href="../../">Mai Hoa Trang</a></div>
+  <img class="in-ra bc" src="../nv/but-chi.webp" alt="" width="242" height="340">
   <span class="tag">Toán 6 · Chương I · Bài 1</span>
   <h1>Tập hợp</h1>
   <p class="sub">Xem video, làm phiếu bài tập, rồi so với lời giải. Em cứ thử trước khi mở lời giải nhé.</p>
-  <nav class="j" aria-label="Các phần trong trang"><a href="#video">Video</a><a href="#nho">Cần nhớ</a><a href="#thu">Lời giải Em thử</a><a href="#phieu">Phiếu bài tập</a><a href="#tuktra">Tự kiểm tra</a></nav>
+  <p class="in-ra hoten">Họ và tên: <i></i> Lớp: <i class="ngan"></i></p>
+  <nav class="j" aria-label="Các phần trong trang"><a href="#video">Video</a><a href="#nho">Cần nhớ</a><a href="#thu">Em thử</a><a href="#phieu">Phiếu bài tập</a><a href="#tuktra">Tự kiểm tra</a></nav>
 </header>
 <main class="wrap">
 <section class="card" id="video" style="--c:var(--blue)">
   <h2>Video bài giảng</h2>
-  <!--VIDEO--><iframe class="video" src="https://www.youtube-nocookie.com/embed/c0DKwPxVzTU?rel=0" title="Toán 6 Bài 1: Tập hợp" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><!--/VIDEO-->
+  <!--VIDEO--><a class="video" id="vd" href="https://youtu.be/c0DKwPxVzTU" data-id="c0DKwPxVzTU" data-ten="Toán 6 Bài 1: Tập hợp" aria-label="Phát video Toán 6 Bài 1: Tập hợp"><img src="https://i.ytimg.com/vi/c0DKwPxVzTU/maxresdefault.jpg" alt="" width="1280" height="720"><span></span></a><!--/VIDEO-->
 </section>
 
 <section class="card" id="nho" style="--c:var(--red)">
   <h2>Ba điều cần nhớ</h2>
   <ol class="y">
-    <li>Tập hợp gồm những đối tượng <b>nhất định</b>, gọi là <b>phần tử</b>. Viết <span class="m">x <span class="t">∈</span> A</span> nếu x thuộc A, viết <span class="m">y <span class="kt">∉</span> A</span> nếu y không thuộc A.</li>
-    <li><b>Liệt kê:</b> đặt các phần tử trong ngoặc nhọn { }, ngăn cách bằng dấu chấm phẩy. Mỗi phần tử viết một lần, thứ tự tùy ý.</li>
-    <li><b>Nêu dấu hiệu đặc trưng:</b> thường dùng khi tập hợp có nhiều hoặc vô số phần tử. Ví dụ <span class="m">{x ∈ ℕ | x &gt; 5}</span>.</li>
+    <li>Một tập hợp gồm những đối tượng <b>nhất định</b>: ta biết chắc mỗi đối tượng có thuộc tập hợp hay không. Các đối tượng ấy gọi là <b>phần tử</b> của tập hợp. Viết <span class="m">x <span class="t">∈</span> A</span> nếu x thuộc A, viết <span class="m">y <span class="kt">∉</span> A</span> nếu y không thuộc A.
+      <svg class="hinh" viewBox="0 0 250 104" role="img" aria-label="Hình vẽ: x nằm trong vòng kín A, y nằm ngoài vòng kín A"><path d="M26 56C24 24 62 10 104 12s70 16 68 44-34 40-74 38-70-10-72-38Z" fill="#eaf4ff" stroke="#1b2a6b" stroke-width="4"/><text x="8" y="24">A</text><circle cx="88" cy="56" r="7" fill="#00806a"/><text x="102" y="64">x</text><circle cx="208" cy="56" r="7" fill="#d32326"/><text x="222" y="64">y</text></svg></li>
+    <li><b>Liệt kê:</b> viết các phần tử trong ngoặc nhọn <span class="kn">{ }</span>, ngăn cách bằng dấu chấm phẩy. Mỗi phần tử viết một lần, thứ tự tùy ý. Không dùng dấu phẩy, vì <span class="m">{1,5}</span> là tập hợp chỉ có một phần tử: số 1,5.</li>
+    <li><b>Nêu dấu hiệu đặc trưng:</b> chỉ ra tính chất mà mọi phần tử của tập hợp đều có, và chỉ chúng mới có. Ví dụ <span class="m">{x ∈ ℕ | x &gt; 5}</span>; vạch đứng đọc là “sao cho”. Cách này tiện khi tập hợp có nhiều hoặc vô số phần tử.</li>
   </ol>
+  <p class="them"><b>Nhớ thêm:</b> <span class="m">ℕ = {0; 1; 2; 3; …}</span> là tập hợp các số tự nhiên. <span class="m">ℕ* = {1; 2; 3; …}</span> là tập hợp các số tự nhiên khác 0. Tên tập hợp thường viết bằng chữ cái in hoa.</p>
 </section>
 
 <section class="card" id="thu" style="--c:var(--purple)">
-  <h2>Lời giải phần Em thử trong video</h2>
-  <h3>Em thử 1</h3>
-  <p>Tập hợp V gồm các số 2, 4, 6, 8. Điền ∈ hoặc ∉ vào ô trống.</p>
-  <div class="hang"><span class="m">4<span class="o"></span>V</span><span class="m">5<span class="o"></span>V</span><span class="m">0<span class="o"></span>V</span></div>
+  <div class="de"><img class="nv" src="../nv/lan.webp" alt="" width="334" height="340"><div>
+  <h2>Lời giải Em thử</h2>
+  <p class="loi">Đây là hai bài Em thử trong video. Em tự làm trước, rồi mở lời giải để so nhé.</p></div></div>
+
+  <div class="bt b3"><h3><b>Em thử 1</b></h3>
+  <div class="doi" style="--w:340px">
+    <p>Cho <span class="m">V = {2; 4; 6; 8}</span>. Điền ∈ hoặc ∉ vào ô trống.</p>
+    <svg class="hv" viewBox="0 0 350 134" style="--mw:350px" role="img" aria-label="Vòng kín V chứa các số 2, 4, 6, 8. Số 5 và số 0 nằm ngoài vòng."><ellipse cx="150" cy="68" rx="118" ry="58" fill="#fff" stroke="currentColor" stroke-width="4"/><text x="34" y="22" fill="currentColor" style="font-size:24px">V</text><circle cx="78" cy="52" r="20" fill="#1068de"/><text x="78" y="52" dy=".36em" fill="#fff" style="font-size:20px">2</text><circle cx="128" cy="86" r="20" fill="#c2255c"/><text x="128" y="86" dy=".36em" fill="#fff" style="font-size:20px">4</text><circle cx="178" cy="50" r="20" fill="#00806a"/><text x="178" y="50" dy=".36em" fill="#fff" style="font-size:20px">6</text><circle cx="222" cy="84" r="20" fill="#6c33e0"/><text x="222" y="84" dy=".36em" fill="#fff" style="font-size:20px">8</text><circle cx="306" cy="44" r="19" fill="#fff" stroke="#8090ca" stroke-width="3" stroke-dasharray="5 4"/><text x="306" y="44" dy=".36em" fill="#1b2a6b" style="font-size:20px">5</text><circle cx="318" cy="98" r="19" fill="#fff" stroke="#8090ca" stroke-width="3" stroke-dasharray="5 4"/><text x="318" y="98" dy=".36em" fill="#1b2a6b" style="font-size:20px">0</text></svg>
+    <div class="hang"><span class="m">4<span class="o" role="img" aria-label="ô trống"></span>V</span><span class="m">5<span class="o" role="img" aria-label="ô trống"></span>V</span><span class="m">0<span class="o" role="img" aria-label="ô trống"></span>V</span></div>
+  </div>
   <details><summary>Xem lời giải</summary><div>
-    <p><span class="m">4 <span class="t">∈</span> V</span>, vì 4 là một phần tử của V.</p>
-    <p><span class="m">5 <span class="kt">∉</span> V</span> và <span class="m">0 <span class="kt">∉</span> V</span>, vì 5 và 0 không có trong V.</p></div></details>
-  <h3>Em thử 2</h3>
+    <p><span class="m">4 <span class="t">∈</span> V</span>, vì số 4 có trong V.</p>
+    <p><span class="m">5 <span class="kt">∉</span> V</span> và <span class="m">0 <span class="kt">∉</span> V</span>, vì số 5 và số 0 không có trong V.</p></div></details></div>
+
+  <div class="bt b6"><h3><b>Em thử 2</b></h3>
   <p>Viết tập hợp D các số tự nhiên lớn hơn 2 và nhỏ hơn 8 bằng hai cách.</p>
+  <svg class="hv" viewBox="0 0 330 62" style="--mw:420px" role="img" aria-label="Tia số từ 0 đến 10"><path d="M14 22H318" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M310 14l10 8-10 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="14" y="54" fill="#1b2a6b" style="font-size:18px">0</text><path d="M42.6 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="42.6" y="54" fill="#1b2a6b" style="font-size:18px">1</text><path d="M71.2 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="71.2" y="54" fill="#1b2a6b" style="font-size:18px">2</text><path d="M99.8 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="99.8" y="54" fill="#1b2a6b" style="font-size:18px">3</text><path d="M128.4 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="128.4" y="54" fill="#1b2a6b" style="font-size:18px">4</text><path d="M157 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="157" y="54" fill="#1b2a6b" style="font-size:18px">5</text><path d="M185.6 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="185.6" y="54" fill="#1b2a6b" style="font-size:18px">6</text><path d="M214.2 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="214.2" y="54" fill="#1b2a6b" style="font-size:18px">7</text><path d="M242.8 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="242.8" y="54" fill="#1b2a6b" style="font-size:18px">8</text><path d="M271.4 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="271.4" y="54" fill="#1b2a6b" style="font-size:18px">9</text><path d="M300 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="300" y="54" fill="#1b2a6b" style="font-size:18px">10</text></svg>
   <details><summary>Xem lời giải</summary><div>
     <p>Cách 1, liệt kê: <span class="m">D = {3; 4; 5; 6; 7}</span>.</p>
-    <p>Cách 2, nêu dấu hiệu đặc trưng: <span class="m">D = {x ∈ ℕ | 2 &lt; x &lt; 8}</span>.</p>
-    <p>Số 2 và số 8 không thuộc D, vì đề bài nói “lớn hơn 2” và “nhỏ hơn 8”.</p></div></details>
+    <p>Cách 2, nêu dấu hiệu đặc trưng: <span class="ct"><span class="m">D = {x ∈ ℕ |</span> <span class="kn"><span class="m">2 &lt; x &lt; 8}</span>.</span></span></p>
+    <svg class="hv" viewBox="0 0 330 62" style="--mw:420px" role="img" aria-label="Tia số từ 0 đến 10. Các điểm 3, 4, 5, 6, 7 được tô vàng. Điểm 2 và điểm 8 vẽ vòng rỗng."><path d="M14 22H318" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M310 14l10 8-10 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="14" y="54" fill="#1b2a6b" style="font-size:18px">0</text><path d="M42.6 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="42.6" y="54" fill="#1b2a6b" style="font-size:18px">1</text><path d="M71.2 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="71.2" cy="22" r="8" fill="#fff" stroke="#8090ca" stroke-width="2.5"/><text x="71.2" y="54" fill="#1b2a6b" style="font-size:18px">2</text><path d="M99.8 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="99.8" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="99.8" y="54" fill="#1b2a6b" style="font-size:18px">3</text><path d="M128.4 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="128.4" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="128.4" y="54" fill="#1b2a6b" style="font-size:18px">4</text><path d="M157 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="157" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="157" y="54" fill="#1b2a6b" style="font-size:18px">5</text><path d="M185.6 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="185.6" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="185.6" y="54" fill="#1b2a6b" style="font-size:18px">6</text><path d="M214.2 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="214.2" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="214.2" y="54" fill="#1b2a6b" style="font-size:18px">7</text><path d="M242.8 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="242.8" cy="22" r="8" fill="#fff" stroke="#8090ca" stroke-width="2.5"/><text x="242.8" y="54" fill="#1b2a6b" style="font-size:18px">8</text><path d="M271.4 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="271.4" y="54" fill="#1b2a6b" style="font-size:18px">9</text><path d="M300 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="300" y="54" fill="#1b2a6b" style="font-size:18px">10</text></svg>
+    <p>Số 2 và số 8 không thuộc D, vì đề bài nói “lớn hơn 2” và “nhỏ hơn 8”.</p></div></details></div>
 </section>
 
 <section class="card" id="phieu" style="--c:var(--orange)">
+  <div class="de dau"><img class="nv" src="../nv/but-chi.webp" alt="" width="242" height="340"><div>
   <h2>Phiếu bài tập</h2>
-  <p><button class="in" type="button" onclick="print()">In phiếu bài tập</button></p>
-  <div class="bt"><h3>Bài 1. Thuộc hay không thuộc?</h3>
-  <p>Cho <span class="m">M = {2; 5; 9; 14}</span>. Điền ∈ hoặc ∉ vào ô trống.</p>
-  <div class="hang"><span class="m">5<span class="o"></span>M</span><span class="m">7<span class="o"></span>M</span><span class="m">14<span class="o"></span>M</span><span class="m">0<span class="o"></span>M</span></div>
-  <details><summary>Xem lời giải</summary><div><p><span class="m">5 <span class="t">∈</span> M</span>; <span class="m">7 <span class="kt">∉</span> M</span>; <span class="m">14 <span class="t">∈</span> M</span>; <span class="m">0 <span class="kt">∉</span> M</span>.</p></div></details></div>
+  <p class="loi">Em làm bài vào vở, hoặc in phiếu ra để viết. Làm xong rồi mới mở lời giải nhé. Muốn in, em nên mở trang này trên máy tính.</p>
+  <p class="loi"><button class="in" id="in" type="button">In phiếu bài tập</button></p></div></div>
 
-  <div class="bt"><h3>Bài 2. Mỗi phần tử một lần</h3>
-  <p>Viết tập hợp các chữ cái có trong cụm từ “NHA TRANG”. Tập hợp đó có mấy phần tử?</p>
-  <details><summary>Xem lời giải</summary><div><p><span class="m">{N; H; A; T; R; G}</span>, có 6 phần tử. Chữ N và chữ A xuất hiện hai lần nhưng chỉ viết một lần.</p></div></details></div>
+  <div class="bt"><h3><b>Bài 1</b> Thuộc hay không thuộc?</h3>
+  <div class="doi" style="--w:190px">
+    <p>Gọi C là tập hợp bảy màu của cầu vồng:</p>
+    <svg class="hv" viewBox="0 0 220 108" style="--mw:220px" role="img" aria-label="Cầu vồng bảy màu, từ ngoài vào trong: đỏ, cam, vàng, lục, lam, chàm, tím"><path d="M20 100A90 90 0 0 1 200 100" fill="none" stroke="#d32f2f" stroke-width="9.6"/><path d="M29 100A81 81 0 0 1 191 100" fill="none" stroke="#ffa726" stroke-width="9.6"/><path d="M38 100A72 72 0 0 1 182 100" fill="none" stroke="#ffd54f" stroke-width="9.6"/><path d="M47 100A63 63 0 0 1 173 100" fill="none" stroke="#2e7d32" stroke-width="9.6"/><path d="M56 100A54 54 0 0 1 164 100" fill="none" stroke="#1976d2" stroke-width="9.6"/><path d="M65 100A45 45 0 0 1 155 100" fill="none" stroke="#303f9f" stroke-width="9.6"/><path d="M74 100A36 36 0 0 1 146 100" fill="none" stroke="#7b1fa2" stroke-width="9.6"/><g fill="#fff" stroke="#b9d4f7" stroke-width="2"><ellipse cx="22" cy="96" rx="20" ry="10"/><ellipse cx="14" cy="90" rx="10" ry="8"/><ellipse cx="29" cy="88" rx="11" ry="9"/></g><ellipse cx="22" cy="96" rx="18" ry="8" fill="#fff"/><g fill="#fff" stroke="#b9d4f7" stroke-width="2"><ellipse cx="198" cy="96" rx="20" ry="10"/><ellipse cx="190" cy="90" rx="10" ry="8"/><ellipse cx="205" cy="88" rx="11" ry="9"/></g><ellipse cx="198" cy="96" rx="18" ry="8" fill="#fff"/></svg>
+    <p class="m d">C = {<span class="mau" style="--m:#d32f2f">đỏ</span>; <span class="mau s" style="--m:#ffa726">cam</span>; <span class="mau s" style="--m:#ffd54f">vàng</span>; <span class="mau" style="--m:#2e7d32">lục</span>; <span class="mau" style="--m:#1976d2">lam</span>; <span class="mau" style="--m:#303f9f">chàm</span>; <span class="mau" style="--m:#7b1fa2">tím</span>}.</p>
+  </div>
+  <div class="doi" style="--w:270px">
+    <p>Cho <span class="m">M = {2; 5; 9; 14}</span>.</p>
+    <svg class="hv" viewBox="0 0 290 134" style="--mw:290px" role="img" aria-label="Vòng kín M chứa các số 2, 5, 9, 14"><ellipse cx="142" cy="66" rx="119" ry="59" fill="#fff" stroke="currentColor" stroke-width="4"/><text x="25" y="19" fill="currentColor" style="font-size:24px">M</text><circle cx="70" cy="50" r="20" fill="#1068de"/><text x="70" y="50" dy=".36em" fill="#fff" style="font-size:20px">2</text><circle cx="122" cy="84" r="20" fill="#c2255c"/><text x="122" y="84" dy=".36em" fill="#fff" style="font-size:20px">5</text><circle cx="172" cy="48" r="20" fill="#00806a"/><text x="172" y="48" dy=".36em" fill="#fff" style="font-size:20px">9</text><circle cx="214" cy="84" r="20" fill="#6c33e0"/><text x="214" y="84" dy=".36em" fill="#fff" style="font-size:17px">14</text></svg>
+    <div><p>Điền ∈ hoặc ∉ vào ô trống.</p>
+    <div class="hang bon"><span class="m"><span class="mau" style="--m:#7b1fa2">tím</span><span class="o" role="img" aria-label="ô trống"></span>C</span><span class="m"><span class="mau s" style="--m:#ffa8c5">hồng</span><span class="o" role="img" aria-label="ô trống"></span>C</span><span class="m">14<span class="o" role="img" aria-label="ô trống"></span>M</span><span class="m">4<span class="o" role="img" aria-label="ô trống"></span>M</span></div></div>
+  </div>
+  <details><summary>Xem lời giải</summary><div><p>Ta có: <span class="m">tím <span class="t">∈</span> C</span>; <span class="m">hồng <span class="kt">∉</span> C</span>; <span class="m">14 <span class="t">∈</span> M</span>; <span class="m">4 <span class="kt">∉</span> M</span>.</p><p>Số 14 là một phần tử của M. Còn số 4 chỉ là một chữ số của số 14, không phải là phần tử của M.</p></div></details></div>
 
-  <div class="bt"><h3>Bài 3. Hai cách viết</h3>
-  <p>Viết tập hợp E các số tự nhiên lớn hơn 4 và nhỏ hơn 10 bằng hai cách.</p>
-  <details><summary>Xem lời giải</summary><div><p>Cách 1: <span class="m">E = {5; 6; 7; 8; 9}</span>.</p><p>Cách 2: <span class="m">E = {x ∈ ℕ | 4 &lt; x &lt; 10}</span>.</p></div></details></div>
+  <div class="bt b2" data-dong="2"><h3><b>Bài 2</b> Tập hợp các chữ cái</h3>
+  <div class="de"><img class="nv" src="../nv/ngoi-sao.webp" alt="" width="340" height="297"><div>
+    <p>Viết tập hợp K các chữ cái có trong cụm từ “LONG LANH”. Tập hợp K có mấy phần tử?</p>
+    <div class="chu" aria-hidden="true"><i style="--m:#d32326">L</i><i style="--m:#1068de">O</i><i style="--m:#00806a">N</i><i style="--m:#6c33e0">G</i><i class="c"></i><i style="--m:#d32326">L</i><i style="--m:#b85700">A</i><i style="--m:#00806a">N</i><i style="--m:#0b7285">H</i></div></div></div>
+  <details><summary>Xem lời giải</summary><div>
+    <p><span class="m">K = {L; O; N; G; A; H}</span>, có 6 phần tử.</p>
+    <div class="chu" aria-hidden="true"><i style="--m:#d32326">L</i><i style="--m:#1068de">O</i><i style="--m:#00806a">N</i><i style="--m:#6c33e0">G</i><i style="--m:#b85700">A</i><i style="--m:#0b7285">H</i></div>
+    <p>Trong cụm từ, chữ L và chữ N xuất hiện hai lần. Trong tập hợp, mỗi chữ chỉ viết một lần.</p></div></details></div>
 
-  <div class="bt"><h3>Bài 4. Có số 0 không?</h3>
-  <p>Viết hai tập hợp sau bằng cách liệt kê các phần tử:</p>
-  <div class="hang"><span class="m">a) {x ∈ ℕ | x &lt; 6}</span><span class="m">b) {x ∈ ℕ* | x &lt; 6}</span></div>
-  <details><summary>Xem lời giải</summary><div><p>a) <span class="m">{0; 1; 2; 3; 4; 5}</span></p><p>b) <span class="m">{1; 2; 3; 4; 5}</span></p><p>Tập ℕ có số 0, còn tập ℕ* thì không.</p></div></details></div>
+  <div class="bt b3" data-dong="4"><h3><b>Bài 3</b> Hai cách viết</h3>
+  <div class="de"><img class="nv" src="../nv/lan-viet.webp" alt="" width="310" height="340"><div>
+    <p>a) Viết tập hợp E các số tự nhiên lớn hơn 4 và nhỏ hơn 10 bằng hai cách.</p>
+    <p>b) Viết tập hợp G các số tự nhiên lớn hơn 10 bằng cách nêu dấu hiệu đặc trưng. Vì sao không thể liệt kê hết các phần tử của G?</p>
+    <svg class="hv" viewBox="0 0 330 62" style="--mw:420px" role="img" aria-label="Tia số từ 0 đến 12"><path d="M14 22H318" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M310 14l10 8-10 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="14" y="54" fill="#1b2a6b" style="font-size:17px">0</text><path d="M37.8333 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="37.8333" y="54" fill="#1b2a6b" style="font-size:17px">1</text><path d="M61.6667 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="61.6667" y="54" fill="#1b2a6b" style="font-size:17px">2</text><path d="M85.5 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="85.5" y="54" fill="#1b2a6b" style="font-size:17px">3</text><path d="M109.333 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="109.333" y="54" fill="#1b2a6b" style="font-size:17px">4</text><path d="M133.167 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="133.167" y="54" fill="#1b2a6b" style="font-size:17px">5</text><path d="M157 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="157" y="54" fill="#1b2a6b" style="font-size:17px">6</text><path d="M180.833 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="180.833" y="54" fill="#1b2a6b" style="font-size:17px">7</text><path d="M204.667 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="204.667" y="54" fill="#1b2a6b" style="font-size:17px">8</text><path d="M228.5 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="228.5" y="54" fill="#1b2a6b" style="font-size:17px">9</text><path d="M252.333 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="252.333" y="54" fill="#1b2a6b" style="font-size:17px">10</text><path d="M276.167 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="276.167" y="54" fill="#1b2a6b" style="font-size:17px">11</text><path d="M300 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="300" y="54" fill="#1b2a6b" style="font-size:17px">12</text></svg></div></div>
+  <details><summary>Xem lời giải</summary><div>
+    <p>a) Liệt kê: <span class="m">E = {5; 6; 7; 8; 9}</span>.</p>
+    <p>Nêu dấu hiệu đặc trưng: <span class="ct"><span class="m">E = {x ∈ ℕ |</span> <span class="kn"><span class="m">4 &lt; x &lt; 10}</span>.</span></span></p>
+    <svg class="hv" viewBox="0 0 330 62" style="--mw:420px" role="img" aria-label="Tia số từ 0 đến 12. Các điểm 5, 6, 7, 8, 9 được tô vàng. Điểm 4 và điểm 10 vẽ vòng rỗng."><path d="M14 22H318" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M310 14l10 8-10 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="14" y="54" fill="#1b2a6b" style="font-size:17px">0</text><path d="M37.8333 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="37.8333" y="54" fill="#1b2a6b" style="font-size:17px">1</text><path d="M61.6667 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="61.6667" y="54" fill="#1b2a6b" style="font-size:17px">2</text><path d="M85.5 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="85.5" y="54" fill="#1b2a6b" style="font-size:17px">3</text><path d="M109.333 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="109.333" cy="22" r="8" fill="#fff" stroke="#8090ca" stroke-width="2.5"/><text x="109.333" y="54" fill="#1b2a6b" style="font-size:17px">4</text><path d="M133.167 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="133.167" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="133.167" y="54" fill="#1b2a6b" style="font-size:17px">5</text><path d="M157 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="157" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="157" y="54" fill="#1b2a6b" style="font-size:17px">6</text><path d="M180.833 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="180.833" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="180.833" y="54" fill="#1b2a6b" style="font-size:17px">7</text><path d="M204.667 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="204.667" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="204.667" y="54" fill="#1b2a6b" style="font-size:17px">8</text><path d="M228.5 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="228.5" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="228.5" y="54" fill="#1b2a6b" style="font-size:17px">9</text><path d="M252.333 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="252.333" cy="22" r="8" fill="#fff" stroke="#8090ca" stroke-width="2.5"/><text x="252.333" y="54" fill="#1b2a6b" style="font-size:17px">10</text><path d="M276.167 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="276.167" y="54" fill="#1b2a6b" style="font-size:17px">11</text><path d="M300 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="300" y="54" fill="#1b2a6b" style="font-size:17px">12</text></svg>
+    <p>b) <span class="m">G = {x ∈ ℕ | x &gt; 10}</span>. Không thể liệt kê hết, vì G có vô số phần tử: sau mỗi số luôn còn số lớn hơn.</p>
+    <svg class="hv" viewBox="0 0 356 62" style="--mw:446px" role="img" aria-label="Tia số từ 0 đến 13, còn kéo dài mãi. Các điểm 11, 12, 13 được tô vàng. Điểm 10 vẽ vòng rỗng."><path d="M14 22H344" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M336 14l10 8-10 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="14" y="54" fill="#1b2a6b" style="font-size:17px">0</text><path d="M36.4615 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="36.4615" y="54" fill="#1b2a6b" style="font-size:17px">1</text><path d="M58.9231 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="58.9231" y="54" fill="#1b2a6b" style="font-size:17px">2</text><path d="M81.3846 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="81.3846" y="54" fill="#1b2a6b" style="font-size:17px">3</text><path d="M103.846 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="103.846" y="54" fill="#1b2a6b" style="font-size:17px">4</text><path d="M126.308 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="126.308" y="54" fill="#1b2a6b" style="font-size:17px">5</text><path d="M148.769 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="148.769" y="54" fill="#1b2a6b" style="font-size:17px">6</text><path d="M171.231 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="171.231" y="54" fill="#1b2a6b" style="font-size:17px">7</text><path d="M193.692 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="193.692" y="54" fill="#1b2a6b" style="font-size:17px">8</text><path d="M216.154 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="216.154" y="54" fill="#1b2a6b" style="font-size:17px">9</text><path d="M238.615 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="238.615" cy="22" r="8" fill="#fff" stroke="#8090ca" stroke-width="2.5"/><text x="238.615" y="54" fill="#1b2a6b" style="font-size:17px">10</text><path d="M261.077 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="261.077" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="261.077" y="54" fill="#1b2a6b" style="font-size:17px">11</text><path d="M283.538 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="283.538" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="283.538" y="54" fill="#1b2a6b" style="font-size:17px">12</text><path d="M306 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="306" cy="22" r="8" fill="#ffc21a" stroke="#a65b00" stroke-width="2.5"/><text x="306" y="54" fill="#1b2a6b" style="font-size:17px">13</text><text x="338" y="54" fill="#1b2a6b" style="font-size:17px">…</text></svg></div></details></div>
 
-  <div class="bt"><h3>Bài 5. Tìm dấu hiệu đặc trưng</h3>
-  <p>Cho <span class="m">P = {0; 2; 4; 6; 8}</span>. Viết tập hợp P bằng cách nêu dấu hiệu đặc trưng.</p>
-  <details><summary>Xem lời giải</summary><div><p><span class="m">P = {x ∈ ℕ | x là số chẵn, x &lt; 10}</span>.</p><p>Em có thể viết cách khác, miễn là chỉ đúng năm số trên. Ví dụ: x là số tự nhiên chẵn có một chữ số.</p></div></details></div>
+  <div class="bt b4" data-dong="2"><h3><b>Bài 4</b> Liệt kê các phần tử</h3>
+  <div class="de"><img class="nv" src="../nv/so-1.webp" alt="" width="330" height="340"><div>
+    <p>Viết hai tập hợp sau bằng cách liệt kê các phần tử:</p>
+    <div class="hang"><span class="m">a) {x ∈ ℕ | x &lt; 6}</span><span class="m">b) {x ∈ ℕ* | x &lt; 6}</span></div></div></div>
+  <details><summary>Xem lời giải</summary><div class="de"><img class="nv nho" src="../nv/so-0-hoi.webp" alt="" width="265" height="340" loading="lazy"><div>
+    <p>a) <span class="m">{0; 1; 2; 3; 4; 5}</span></p>
+    <p>b) <span class="m">{1; 2; 3; 4; 5}</span></p>
+    <p>Tập ℕ có số 0, còn tập ℕ* thì không.</p></div></div></details></div>
 
-  <div class="bt"><h3>Bài 6. Bạn Minh sai ở đâu?</h3>
-  <p>Đề bài: viết tập hợp Q các chữ số của số 4 464. Minh viết: <span class="m">Q = (4, 4, 6, 4)</span>. Em tìm các lỗi và sửa lại cho đúng.</p>
-  <details><summary>Xem lời giải</summary><div><p>Minh có ba lỗi: dùng ngoặc tròn thay vì ngoặc nhọn; ngăn cách bằng dấu phẩy thay vì dấu chấm phẩy; viết chữ số 4 nhiều lần.</p><p>Sửa lại: <span class="m">Q = {4; 6}</span>.</p></div></details></div>
+  <div class="bt b5" data-dong="5"><h3><b>Bài 5</b> Bạn Minh sai ở đâu?</h3>
+  <div class="de"><img class="nv" src="../nv/minh-ngo.webp" alt="Bạn Minh gãi đầu, chưa biết mình sai ở đâu" width="313" height="340"><div>
+    <p>Đề bài: viết tập hợp Q các chữ số của số 4&nbsp;464.</p>
+    <p>a) Minh viết: <span class="bang">Q = (4, 4, 6, 4)</span> <span class="sau">Em tìm các lỗi và sửa lại cho đúng.</span></p>
+    <p>b) Minh viết tiếp: <span class="bang">Q ∈ 6</span> <span class="sau">Em sửa lại giúp bạn.</span></p></div></div>
+  <details><summary>Xem lời giải</summary><div class="de"><img class="nv nho" src="../nv/minh-khen.webp" alt="" width="266" height="340" loading="lazy"><div>
+    <p>a) Minh có ba lỗi: dùng ngoặc tròn thay vì ngoặc nhọn; ngăn cách bằng dấu phẩy thay vì dấu chấm phẩy; viết chữ số 4 tới ba lần.</p>
+    <p>Sửa lại: <span class="bang dg">Q = {4; 6}</span> <span class="sau">Viết <span class="m">Q = {6; 4}</span> cũng đúng.</span></p>
+    <p>b) Minh viết ngược. Phần tử đứng trước, tập hợp đứng sau: <span class="bang dg">6 <span class="t">∈</span> Q</span></p></div></div></details></div>
 
-  <div class="bt"><h3>Bài 7. Thử thách</h3>
-  <p>Gọi T là tập hợp các số tự nhiên có hai chữ số mà tổng hai chữ số bằng 4. Hãy liệt kê các phần tử của T.</p>
-  <details><summary>Gợi ý</summary><div><p>Chữ số hàng chục khác 0. Em thử lần lượt chữ số hàng chục là 1, 2, 3, 4.</p></div></details>
-  <details><summary>Xem lời giải</summary><div><p><span class="m">T = {13; 22; 31; 40}</span>. Số 04 không tính, vì đó là số 4, chỉ có một chữ số.</p></div></details></div>
+  <div class="bt b6" data-dong="2"><h3><b>Bài 6</b> Tìm dấu hiệu đặc trưng</h3>
+  <div class="de"><img class="nv" src="../nv/lan-nghi.webp" alt="" width="292" height="340"><div class="doi" style="--w:270px">
+    <p>Cho <span class="m">P = {0; 2; 4; 6; 8}</span>. Viết tập hợp P bằng cách nêu dấu hiệu đặc trưng.</p>
+    <svg class="hv" viewBox="0 0 310 134" style="--mw:310px" role="img" aria-label="Vòng kín P chứa các số 0, 2, 4, 6, 8"><ellipse cx="154" cy="66" rx="133" ry="57" fill="#fff" stroke="currentColor" stroke-width="4"/><text x="23" y="21" fill="currentColor" style="font-size:24px">P</text><circle cx="66" cy="80" r="20" fill="#1068de"/><text x="66" y="80" dy=".36em" fill="#fff" style="font-size:20px">0</text><circle cx="110" cy="48" r="20" fill="#c2255c"/><text x="110" y="48" dy=".36em" fill="#fff" style="font-size:20px">2</text><circle cx="154" cy="84" r="20" fill="#00806a"/><text x="154" y="84" dy=".36em" fill="#fff" style="font-size:20px">4</text><circle cx="198" cy="48" r="20" fill="#6c33e0"/><text x="198" y="48" dy=".36em" fill="#fff" style="font-size:20px">6</text><circle cx="242" cy="80" r="20" fill="#b85700"/><text x="242" y="80" dy=".36em" fill="#fff" style="font-size:20px">8</text></svg></div></div>
+  <details><summary>Xem lời giải</summary><div><p><span class="ct"><span class="m">P = {x ∈ ℕ |</span> <span class="m">x là số chẵn và</span> <span class="kn"><span class="m">x &lt; 10}</span>.</span></span></p><p>Số 0 chia hết cho 2, nên 0 cũng là số chẵn.</p><p>Em có thể viết cách khác, miễn là chỉ đúng năm số trên. Ví dụ: <span class="ct"><span class="m">P = {x ∈ ℕ |</span> <span class="m">x là số chẵn</span> <span class="kn"><span class="m">có một chữ số}</span>.</span></span></p></div></details></div>
+
+  <div class="bt tt" data-dong="4"><h3><b>Bài 7</b> Thử thách</h3>
+  <div class="de"><img class="nv" src="../nv/bong-den.webp" alt="" width="250" height="340"><div>
+    <p>Gọi T là tập hợp các số tự nhiên có hai chữ số mà tổng hai chữ số bằng 4. Hãy liệt kê các phần tử của T.</p>
+    <p aria-hidden="true"><span class="the">?</span><span class="the">?</span> <span class="m">? + ? = 4</span></p></div></div>
+  <details><summary>Gợi ý</summary><div><p>Chữ số hàng chục không thể là 0. Em thử lần lượt từng chữ số hàng chục, bắt đầu từ 1.</p></div></details>
+  <details><summary>Xem lời giải</summary><div>
+    <p>Chữ số hàng chục chỉ có thể là 1, 2, 3 hoặc 4. Khi đó chữ số hàng đơn vị lần lượt là 3, 2, 1 và 0.</p>
+    <p class="cap" aria-hidden="true"><span><span class="the">1</span><span class="the">3</span></span><span><span class="the">2</span><span class="the">2</span></span><span><span class="the">3</span><span class="the">1</span></span><span><span class="the">4</span><span class="the">0</span></span></p>
+    <p>Vậy <span class="m">T = {13; 22; 31; 40}</span>.</p>
+    <p>Số 22 vẫn được tính, vì đề bài không đòi hai chữ số khác nhau. Số 04 không tính, vì đó là số 4, chỉ có một chữ số.</p></div></details></div>
+  <p class="in-ra nguon">Video bài giảng và lời giải: maihoatrang.github.io/toan6/bai01/</p>
 </section>
 
 <section class="card" id="tuktra" style="--c:var(--mint)">
+  <div class="de"><img class="nv" src="../nv/minh-vui.webp" alt="" width="275" height="340" loading="lazy"><div>
   <h2>Tự kiểm tra</h2>
+  <p class="loi">Mỗi câu em chọn một lần. Chọn xong, em đọc lời giải thích nhé.</p></div></div>
+  <noscript><p>Em cần bật JavaScript để làm phần tự kiểm tra nhé.</p></noscript>
   <div id="cau"></div>
-  <p id="diem" role="status" style="font-weight:800;color:var(--mint)"></p>
+  <div class="diem" id="kq"><img id="mung" alt="" width="340" height="314" hidden><div><p class="sao" id="sao" aria-hidden="true"></p><p id="diem" role="status"></p></div><button class="lai" id="lai" type="button" hidden>Làm lại</button></div>
+  <!-- Hình minh họa của từng câu hỏi (câu 1 đến câu 6) -->
+  <template id="mh0"><div class="mh"><img src="../nv/ban-nghi.webp" alt="" width="252" height="340" loading="lazy"></div></template>
+  <template id="mh1"><div class="mh"><svg class="hv" viewBox="0 0 226 124" style="--mw:226px" role="img" aria-label="Vòng kín chứa hai số 1 và 5"><ellipse cx="113" cy="62" rx="81" ry="46" fill="#fff" stroke="currentColor" stroke-width="4"/><circle cx="76" cy="54" r="20" fill="#1068de"/><text x="76" y="54" dy=".36em" fill="#fff" style="font-size:20px">1</text><circle cx="150" cy="70" r="20" fill="#c2255c"/><text x="150" y="70" dy=".36em" fill="#fff" style="font-size:20px">5</text></svg></div></template>
+  <template id="mh2"><div class="mh"><svg class="hv" viewBox="0 0 242 124" style="--mw:242px" role="img" aria-label="Vòng kín chứa ba số 3, 7, 9"><ellipse cx="121" cy="62" rx="95" ry="54" fill="#fff" stroke="currentColor" stroke-width="4"/><circle cx="70" cy="74" r="20" fill="#1068de"/><text x="70" y="74" dy=".36em" fill="#fff" style="font-size:20px">7</text><circle cx="122" cy="46" r="20" fill="#c2255c"/><text x="122" y="46" dy=".36em" fill="#fff" style="font-size:20px">3</text><circle cx="172" cy="78" r="20" fill="#00806a"/><text x="172" y="78" dy=".36em" fill="#fff" style="font-size:20px">9</text></svg></div></template>
+  <template id="mh3"><div class="mh"><svg class="hv" viewBox="0 0 250 134" style="--mw:250px" role="img" aria-label="Vòng kín H chứa ba số 3, 5, 8"><ellipse cx="124" cy="69" rx="96" ry="53" fill="#fff" stroke="currentColor" stroke-width="4"/><text x="30" y="28" fill="currentColor" style="font-size:24px">H</text><circle cx="72" cy="56" r="20" fill="#1068de"/><text x="72" y="56" dy=".36em" fill="#fff" style="font-size:20px">3</text><circle cx="124" cy="84" r="20" fill="#c2255c"/><text x="124" y="84" dy=".36em" fill="#fff" style="font-size:20px">8</text><circle cx="176" cy="54" r="20" fill="#00806a"/><text x="176" y="54" dy=".36em" fill="#fff" style="font-size:20px">5</text></svg></div></template>
+  <template id="mh4"><div class="mh"><svg class="hv" viewBox="0 0 240 62" style="--mw:330px" role="img" aria-label="Tia số từ 0 đến 5"><path d="M14 22H228" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M220 14l10 8-10 8" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="14" y="54" fill="#1b2a6b" style="font-size:18px">0</text><path d="M53.2 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="53.2" y="54" fill="#1b2a6b" style="font-size:18px">1</text><path d="M92.4 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="92.4" y="54" fill="#1b2a6b" style="font-size:18px">2</text><path d="M131.6 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="131.6" y="54" fill="#1b2a6b" style="font-size:18px">3</text><path d="M170.8 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="170.8" y="54" fill="#1b2a6b" style="font-size:18px">4</text><path d="M210 15v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><text x="210" y="54" fill="#1b2a6b" style="font-size:18px">5</text></svg></div></template>
+  <template id="mh5"><div class="mh"><img src="../nv/so-0.webp" alt="" width="340" height="304" loading="lazy"><img src="../nv/so-1.webp" alt="" width="330" height="340" loading="lazy"></div></template>
 </section>
 
-<section class="card" id="hoi" style="--c:var(--blue)">
+<section class="hoi">
   <h2>Em còn thắc mắc?</h2>
-  <p>Em nhờ bố mẹ <a href="mailto:vmtrang@bdu.edu.vn?subject=%5BTo%C3%A1n%206%5D%20C%C3%A2u%20h%E1%BB%8Fi%20B%C3%A0i%201%20T%E1%BA%ADp%20h%E1%BB%A3p">gửi câu hỏi cho tôi</a> nhé. Bài sau: Cách ghi số tự nhiên.</p>
+  <p>Em nhờ bố mẹ gửi câu hỏi cho tôi qua thư điện tử <a href="mailto:vmtrang@bdu.edu.vn?subject=%5BTo%C3%A1n%206%5D%20C%C3%A2u%20h%E1%BB%8Fi%20B%C3%A0i%201%20T%E1%BA%ADp%20h%E1%BB%A3p">vmtrang@bdu.edu.vn</a> nhé. Bài sau: Cách ghi số tự nhiên.</p>
 </section>
 </main>
 <footer class="wrap">TS. Vũ Mai Trang · <a href="../../">Mai Hoa Trang</a></footer>
 <script>
+/* Video: chỉ nạp trình phát YouTube khi em bấm, để trang mở nhanh */
+const vd=document.getElementById("vd");
+vd.onclick=e=>{e.preventDefault();const f=document.createElement("iframe");f.className="video";f.title=vd.dataset.ten;f.allow="autoplay; encrypted-media; picture-in-picture";f.referrerPolicy="strict-origin-when-cross-origin";f.allowFullscreen=true;f.src="https://www.youtube-nocookie.com/embed/"+vd.dataset.id+"?rel=0&autoplay=1";vd.replaceWith(f);f.focus()};
+document.getElementById("in").onclick=()=>print();
+/* Dòng kẻ để viết, chỉ hiện khi in phiếu */
+document.querySelectorAll(".bt[data-dong]").forEach(b=>{const k=document.createElement("div");k.className="ke";k.setAttribute("aria-hidden","true");k.innerHTML="<i></i>".repeat(+b.dataset.dong);b.append(k)});
+/* Mỗi câu: [câu hỏi, các lựa chọn, lời giải thích]. Lựa chọn đứng đầu là đáp án đúng; mỗi lần làm, các lựa chọn được xáo lại. Phần đặt giữa hai dấu ` là kí hiệu toán, không bị ngắt dòng. */
 const Q=[
- ["Nhóm nào sau đây là một tập hợp?",["Các bạn cao trong lớp em","Các ngày trong một tuần","Những bài hát hay"],1,"Các ngày trong tuần là những đối tượng nhất định. “Cao” hay “hay” thì mỗi người nghĩ một khác."],
- ["Tập hợp {1,5} có mấy phần tử?",["1 phần tử","2 phần tử"],0,"Dấu phẩy ở đây là dấu của số thập phân: tập hợp chỉ có một phần tử là số 1,5. Muốn viết hai số 1 và 5 thì viết {1; 5}."],
- ["Tập hợp nào bằng {3; 7; 9}?",["{3; 7}","{9; 3; 7}","{3; 7; 8}"],1,"Thứ tự các phần tử là tùy ý, nên {9; 3; 7} chính là tập hợp đã cho."],
- ["Cách viết nào đúng, với H = {3; 5; 8}?",["H ∈ 5","5 ∈ H","5 ∉ H"],1,"Phần tử đứng trước, tập hợp đứng sau: 5 thuộc H."],
- ["Tập hợp {x ∈ ℕ | x < 3} là tập hợp nào?",["{0; 1; 2}","{1; 2}","{0; 1; 2; 3}"],0,"Số 0 là số tự nhiên và nhỏ hơn 3. Số 3 không nhỏ hơn 3."]
+ ["Nhóm nào sau đây là một tập hợp?",["Các ngày trong tuần","Các bạn cao trong lớp em","Những bài hát hay"],"Ngày nào cũng xác định rõ là có trong tuần hay không. Còn “cao” hay “hay” thì mỗi người nghĩ một khác, nên ta không biết chắc bạn nào, bài nào thuộc nhóm."],
+ ["Muốn viết tập hợp gồm hai số 1 và 5, cách viết nào đúng?",["`{1; 5}`","`{1,5}`","`(1; 5)`"],"Các phần tử đặt trong ngoặc nhọn và ngăn cách bằng dấu chấm phẩy. Còn `{1,5}` là tập hợp chỉ có một phần tử: số 1,5."],
+ ["Tập hợp `{3; 7; 9}` còn có thể viết thế nào?",["`{9; 3; 7}`","`{3; 7; 9; 3}`","`{3; 7}`"],"Thứ tự các phần tử là tùy ý, nên `{9; 3; 7}` vẫn là tập hợp ấy. Cách viết `{3; 7; 9; 3}` lặp số 3 hai lần, còn `{3; 7}` thiếu số 9."],
+ ["Cho `H = {3; 5; 8}`. Cách viết nào đúng?",["`5 ∈ H`","`H ∈ 5`","`5 ∉ H`"],"Số 5 có trong H, nên 5 thuộc H. Khi viết, phần tử đứng trước, tập hợp đứng sau: `5 ∈ H`, không viết `H ∈ 5`."],
+ ["Tập hợp `{x ∈ ℕ | x < 3}` là tập hợp nào?",["`{0; 1; 2}`","`{1; 2}`","`{0; 1; 2; 3}`","`{1; 2; 3}`"],"Số 0 là số tự nhiên và nhỏ hơn 3, nên phải có số 0. Số 3 không nhỏ hơn 3, nên không có số 3."],
+ ["Số nào thuộc ℕ nhưng không thuộc ℕ*?",["Số 0","Số 1","Không có số nào"],"ℕ* là tập hợp các số tự nhiên khác 0. Vậy chỉ có số 0 thuộc ℕ mà không thuộc ℕ*."]
 ];
-let lam=0,dung=0;const hop=document.getElementById("cau");
-Q.forEach(([h,a,d,g],i)=>{const q=document.createElement("div");q.className="q";const p=document.createElement("p");p.textContent=`Câu ${i+1}. ${h}`;q.append(p);const r=document.createElement("div");r.className="a";q.append(r);let xong=false;
- a.forEach((t,k)=>{const b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=()=>{if(xong)return;xong=true;lam++;b.className=k===d?"dung":"sai";r.children[d].className="dung";if(k===d)dung++;const e=document.createElement("p");e.className="gt";e.textContent=(k===d?"Đúng rồi! ":"Chưa đúng. ")+g;q.append(e);if(lam===Q.length)document.getElementById("diem").textContent=`Em trả lời đúng ${dung}/${Q.length} câu.`};r.append(b)});hop.append(q)});
+const hop=document.getElementById("cau"),kq=document.getElementById("kq"),diem=document.getElementById("diem"),sao=document.getElementById("sao"),lai=document.getElementById("lai"),mung=document.getElementById("mung");
+const chu=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/`([^`]+)`/g,'<span class="kn">$1</span>');
+const xao=a=>{a=a.map((t,k)=>[t,k]);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const MAU=["","b2","b3","b6","b8","b4"],SAO='<svg viewBox="0 0 24 24"><path d="M12 2.2l3 6.2 6.8.9-5 4.7 1.3 6.8-6.1-3.3-6.1 3.3 1.3-6.8-5-4.7 6.8-.9z"/></svg>';
+function ve(){
+ let lam=0,dung=0;hop.textContent="";diem.textContent="";sao.textContent="";lai.hidden=true;mung.hidden=true;kq.classList.remove("xong");
+ Q.forEach(([h,a,g],i)=>{
+  const q=document.createElement("div");q.className="q "+MAU[i%6];
+  q.innerHTML=`<div class="doi" style="--w:250px"><p class="hq" id="c${i}"><b>Câu ${i+1}</b> ${chu(h)}</p><div class="a" role="group" aria-labelledby="c${i}"></div></div><p class="gt" role="status"></p>`;
+  const r=q.querySelector(".a"),e=q.lastChild,mh=document.getElementById("mh"+i);let xong=false;
+  if(mh)r.before(mh.content.cloneNode(true));
+  xao(a).forEach(([t,k],j)=>{
+   const b=document.createElement("button");b.type="button";b.innerHTML=`<i>${"ABCD"[j]}</i><span>${chu(t)}</span>`;
+   b.dataset.t="ABCD"[j]+". "+b.lastChild.textContent;b.setAttribute("aria-label",b.dataset.t);
+   b.onclick=()=>{
+    if(xong)return;xong=true;
+    [...r.children].forEach(x=>x.setAttribute("aria-disabled","true"));
+    const d=r.querySelector("[data-d]");d.classList.add("dung");d.setAttribute("aria-label",d.dataset.t+" (đáp án đúng)");
+    if(k===0)dung++;else{b.classList.add("sai");b.setAttribute("aria-label",b.dataset.t+" (em chọn, chưa đúng)")}
+    e.innerHTML=(k===0?'<img src="../nv/ngoi-sao.webp" alt="" width="340" height="297"><span><b class="t">Đúng rồi!</b> ':'<img src="../nv/bong-den.webp" alt="" width="250" height="340"><span><b class="kt">Chưa đúng.</b> ')+chu(g)+"</span>";
+    if(++lam===Q.length){
+     diem.textContent=`Em trả lời đúng ${dung}/${Q.length} câu. `+(dung===Q.length?"Giỏi lắm!":"Em đọc lại lời giải thích ở những câu chưa đúng, rồi thử lần nữa nhé.");
+     sao.innerHTML=SAO.repeat(Q.length);[...sao.children].forEach((s,n)=>s.classList.toggle("co",n<dung));
+     mung.src="../nv/"+(dung===Q.length?"lan-vui":"minh-khen")+".webp";mung.hidden=false;lai.hidden=false;kq.classList.add("xong");
+    }
+   };
+   if(k===0)b.dataset.d=1;
+   r.append(b);
+  });
+  hop.append(q);
+ });
+}
+lai.onclick=()=>{ve();document.getElementById("tuktra").scrollIntoView();hop.querySelector("button").focus({preventScroll:true})};
+ve();
 </script>
 </body>
 </html>
