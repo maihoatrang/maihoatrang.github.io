@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Toán 6 Bài 1: Tập hợp · Phiếu bài tập và lời giải · Mai Hoa Trang</title>
-<meta name="description" content="Toán 6, Bài 1 Tập hợp (Kết nối tri thức): video bài giảng, phiếu bài tập, lời giải phần Em thử và câu hỏi tự kiểm tra.">
+<meta name="description" content="Toán 6, Bài 1 Tập hợp (Kết nối tri thức): video bài giảng, phiếu bài tập, bài tập nâng cao, lời giải phần Em thử và câu hỏi tự kiểm tra.">
 <link rel="canonical" href="https://maihoatrang.github.io/toan6/bai01/">
 <meta name="theme-color" content="#8fd2fb">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="vi_VN">
 <meta property="og:site_name" content="Mai Hoa Trang">
 <meta property="og:title" content="Toán 6 Bài 1: Tập hợp · Video, phiếu bài tập và lời giải">
-<meta property="og:description" content="Video bài giảng, phiếu bài tập có lời giải và câu hỏi tự kiểm tra cho Bài 1 Tập hợp, Toán 6 Kết nối tri thức.">
+<meta property="og:description" content="Video bài giảng, phiếu bài tập và bài tập nâng cao có lời giải, câu hỏi tự kiểm tra cho Bài 1 Tập hợp, Toán 6 Kết nối tri thức.">
 <meta property="og:url" content="https://maihoatrang.github.io/toan6/bai01/">
 <meta property="og:image" content="https://i.ytimg.com/vi/c0DKwPxVzTU/maxresdefault.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -128,6 +128,8 @@ button:active{transform:translateY(1px)}
 .in{border-color:var(--orange-d);color:var(--orange-d)}.in:hover{background:#fff3e6}
 .hoi{background:#fff;border:2px solid #b9d4f7;border-radius:18px;padding:14px 18px;margin:0 0 26px}
 .hoi h2{font-size:22px;margin:0 0 4px;color:var(--blue-d)}.hoi p{margin:0}
+.sk{color:#a65b00;letter-spacing:1px;font-size:.95em;white-space:nowrap}
+.haih{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:4px 14px;align-items:center}
 .in-ra,.ke{display:none}
 footer{text-align:center;padding:6px 0 40px;color:var(--navy)}
 @media(max-width:520px){
@@ -147,12 +149,14 @@ footer{text-align:center;padding:6px 0 40px;color:var(--navy)}
 @media print{
  @page{margin:10mm 14mm}
  body{background:#fff;font-size:12pt}.wrap{width:100%}
- header .back,nav.j,.sub,#video,#nho,#thu,#tuktra,.hoi,.dau,details,footer{display:none}
+ header .back,nav.j,.sub,#video,#nho,#thu,#tuktra,#nangcao,.hoi,.dau,details,footer{display:none}
  header{display:grid;grid-template-columns:auto 1fr;column-gap:12pt;align-items:center;text-align:left;padding:0 0 2pt}
  header>*{grid-column:2}
  .bc{display:block;grid-column:1;grid-row:1/span 3;width:17mm;height:auto}
  .tag{background:none;color:var(--orange-d);box-shadow:none;margin:0;padding:0;border-radius:0;font-size:12.5pt}
- .tag::before{content:"Phiếu bài tập · "}
+ .tag::before{content:"Phiếu bài tập · "}.innc .tag::before{content:"Phiếu nâng cao · "}
+ .haih .hv{max-width:58mm}.innc .cap .the{width:9mm;height:9mm;font-size:16pt}
+ .innc #phieu{display:none}.innc #nangcao{display:block}
  h1{font-size:26pt;margin:0;text-shadow:none;line-height:1.1}
  .hoten{display:flex;align-items:flex-end;gap:6pt;margin:2pt 0 0}.hoten i{flex:1;border-bottom:1px dotted #444;height:1.2em}.hoten i.ngan{flex:0 0 18%}
  .nguon{display:block;margin:7pt 0 0;font-size:10.5pt;text-align:center}
@@ -179,7 +183,7 @@ footer{text-align:center;padding:6px 0 40px;color:var(--navy)}
   <h1>Tập hợp</h1>
   <p class="sub">Xem video, làm phiếu bài tập, rồi so với lời giải. Em cứ thử trước khi mở lời giải nhé.</p>
   <p class="in-ra hoten">Họ và tên: <i></i> Lớp: <i class="ngan"></i></p>
-  <nav class="j" aria-label="Các phần trong trang"><a href="#video">Video</a><a href="#nho">Cần nhớ</a><a href="#thu">Em thử</a><a href="#phieu">Phiếu bài tập</a><a href="#tuktra">Tự kiểm tra</a></nav>
+  <nav class="j" aria-label="Các phần trong trang"><a href="#video">Video</a><a href="#nho">Cần nhớ</a><a href="#thu">Em thử</a><a href="#phieu">Phiếu bài tập</a><a href="#nangcao">Nâng cao</a><a href="#tuktra">Tự kiểm tra</a></nav>
 </header>
 <main class="wrap">
 <section class="card" id="video" style="--c:var(--blue)">
@@ -302,6 +306,98 @@ footer{text-align:center;padding:6px 0 40px;color:var(--navy)}
   <p class="in-ra nguon">Video bài giảng và lời giải: maihoatrang.github.io/toan6/bai01/</p>
 </section>
 
+<section class="card" id="nangcao" style="--c:var(--pink)">
+  <div class="de dau"><img class="nv" src="../nv/lan-vui.webp" alt="" width="340" height="314" loading="lazy"><div>
+  <h2>Bài tập nâng cao</h2>
+  <p class="loi">Phần này dành cho em đã làm xong phiếu bài tập và muốn thử sức thêm. Càng nhiều sao thì càng khó. Bí quá, em mở gợi ý trước, đừng vội mở lời giải nhé.</p>
+  <p class="loi"><button class="in" id="innc" type="button">In phiếu nâng cao</button></p></div></div>
+
+  <div class="bt b6" data-dong="4"><h3><b>Nâng cao 1</b> Đếm mà không cần liệt kê <span class="sk" role="img" aria-label="Độ khó 1 trên 3">★☆☆</span></h3>
+  <div class="de"><img class="nv" src="../nv/so-1.webp" alt="" width="330" height="340" loading="lazy"><div>
+    <p>Gọi A là tập hợp các số tự nhiên lớn hơn 20 và nhỏ hơn 75. Gọi B là tập hợp các số chẵn lớn hơn 20 và nhỏ hơn 75.</p>
+    <p>a) Tập hợp A có bao nhiêu phần tử?</p>
+    <p>b) Tập hợp B có bao nhiêu phần tử?</p>
+</div></div>
+  <details><summary>Gợi ý</summary><div><p>Số nhỏ nhất và số lớn nhất của mỗi tập hợp là số nào? Đáp số câu a không phải là <span class="kn">75 − 20</span> đâu nhé.</p></div></details>
+  <details><summary>Xem lời giải</summary><div>
+    <p>a) <span class="m">A = {21; 22; 23; …; 74}</span>. Từ 1 đến 74 có 74 số. Bỏ đi 20 số, từ 1 đến 20, còn lại <span class="m">74 − 20 = 54</span> số. Vậy A có 54 phần tử.</p>
+    <p>b) <span class="m">B = {22; 24; 26; …; 74}</span>. Từ 2 đến 74 có <span class="m">74 : 2 = 37</span> số chẵn. Bỏ đi các số chẵn từ 2 đến 20, tức là <span class="m">20 : 2 = 10</span> số. Vậy B có <span class="m">37 − 10 = 27</span> phần tử.</p>
+    <p>Nếu lấy 75 − 20 = 55 thì thừa một số, vì cả 20 và 75 đều không thuộc A.</p></div></details></div>
+
+  <div class="bt b3" data-dong="5"><h3><b>Nâng cao 2</b> Tìm quy luật <span class="sk" role="img" aria-label="Độ khó 2 trên 3">★★☆</span></h3>
+  <div class="de"><img class="nv" src="../nv/lan-nghi.webp" alt="" width="292" height="340" loading="lazy"><div>
+    <p>Viết mỗi tập hợp sau bằng cách nêu dấu hiệu đặc trưng:</p>
+    <p>a) <span class="m">{3; 6; 9; 12; 15}</span></p>
+    <p>b) <span class="m">{1; 4; 7; 10; 13; 16}</span></p>
+    <p>c) <span class="m">{1; 4; 9; 16; 25}</span></p>
+</div></div>
+  <details><summary>Gợi ý</summary><div><p>Câu b: lấy mỗi số chia cho 3 rồi xem số dư. Câu c: 4 = 2 · 2, còn 9 = 3 · 3.</p></div></details>
+  <details><summary>Xem lời giải</summary><div>
+    <p>a) <span class="ct"><span class="m">{x ∈ ℕ* |</span> <span class="m">x chia hết cho 3</span> <span class="kn"><span class="m">và x &lt; 16}</span>.</span></span> Phải dùng ℕ*, vì 0 cũng chia hết cho 3 mà không thuộc tập hợp này.</p>
+    <p>b) <span class="ct"><span class="m">{x ∈ ℕ |</span> <span class="m">x chia cho 3 dư 1</span> <span class="kn"><span class="m">và x &lt; 17}</span>.</span></span></p>
+    <p>c) Mỗi số là tích của một số với chính nó: 1 · 1, 2 · 2, 3 · 3, 4 · 4, 5 · 5.</p>
+    <p><span class="ct"><span class="m">{x ∈ ℕ* |</span> <span class="m">x là tích của một</span> <span class="m">số tự nhiên</span> <span class="kn"><span class="m">với chính nó và x &lt; 26}</span>.</span></span></p>
+    <p>Em có thể viết cách khác, miễn là chỉ đúng các số đã cho.</p></div></details></div>
+
+  <div class="bt b2" data-dong="3"><h3><b>Nâng cao 3</b> Từ tập hợp tìm ngược lại số <span class="sk" role="img" aria-label="Độ khó 2 trên 3">★★☆</span></h3>
+  <div class="de"><img class="nv" src="../nv/ngoi-sao.webp" alt="" width="340" height="297" loading="lazy"><div>
+    <p>Số tự nhiên n có tập hợp các chữ số là <span class="m">{0; 3; 7}</span>. Nghĩa là n có đủ cả ba chữ số ấy và không có chữ số nào khác. Tìm n trong mỗi trường hợp:</p>
+    <p class="cap" aria-hidden="true"><span><span class="the">0</span><span class="the">3</span><span class="the">7</span></span></p>
+    <p>a) n là số nhỏ nhất.</p>
+    <p>b) n là số lớn nhất có ba chữ số.</p>
+    <p>c) n là số nhỏ nhất có năm chữ số.</p>
+</div></div>
+  <details><summary>Gợi ý</summary><div><p>Mỗi chữ số 0, 3, 7 phải có mặt ít nhất một lần, nhưng được phép lặp lại. Số có nhiều chữ số không được bắt đầu bằng chữ số 0.</p></div></details>
+  <details><summary>Xem lời giải</summary><div>
+    <p>a) Cần đủ ba chữ số khác nhau, nên n có ít nhất ba chữ số. Chữ số hàng trăm nhỏ nhất có thể là 3, sau đó đến 0 rồi 7. Vậy <span class="m">n = 307</span>.</p>
+    <p>b) Xếp các chữ số từ lớn đến nhỏ: <span class="m">n = 730</span>.</p>
+    <p>c) Chữ số đầu tiên là 3. Các chữ số sau càng nhỏ càng tốt, nên ta lặp lại chữ số 0, và để chữ số 7 ở cuối cùng: <span class="m">n = 30&nbsp;007</span>.</p></div></details></div>
+
+  <div class="bt b4" data-dong="2"><h3><b>Nâng cao 4</b> Thuộc tập này, không thuộc tập kia <span class="sk" role="img" aria-label="Độ khó 2 trên 3">★★☆</span></h3>
+  <div class="de"><img class="nv" src="../nv/ban-nghi.webp" alt="" width="252" height="340" loading="lazy"><div>
+    <p>Cho <span class="m">A = {2; 4; 6; 8; 10; 12}</span> và <span class="m">B = {3; 6; 9; 12}</span>.</p>
+    <div class="haih"><svg class="hv" viewBox="0 0 284 140" style="--mw:284px" role="img" aria-label="Vòng kín A chứa các số 2, 4, 6, 8, 10, 12"><ellipse cx="139" cy="68" rx="121" ry="62" fill="#fff" stroke="currentColor" stroke-width="4"/><text x="20" y="18" fill="currentColor" style="font-size:24px">A</text><circle cx="62" cy="78" r="20" fill="#1068de"/><text x="62" y="78" dy=".36em" fill="#fff" style="font-size:20px">2</text><circle cx="104" cy="44" r="20" fill="#c2255c"/><text x="104" y="44" dy=".36em" fill="#fff" style="font-size:20px">4</text><circle cx="118" cy="92" r="20" fill="#00806a"/><text x="118" y="92" dy=".36em" fill="#fff" style="font-size:20px">6</text><circle cx="160" cy="44" r="20" fill="#6c33e0"/><text x="160" y="44" dy=".36em" fill="#fff" style="font-size:20px">8</text><circle cx="174" cy="92" r="20" fill="#b85700"/><text x="174" y="92" dy=".36em" fill="#fff" style="font-size:17px">10</text><circle cx="216" cy="58" r="20" fill="#0b7285"/><text x="216" y="58" dy=".36em" fill="#fff" style="font-size:17px">12</text></svg><svg class="hv" viewBox="0 0 284 140" style="--mw:284px" role="img" aria-label="Vòng kín B chứa các số 3, 6, 9, 12"><ellipse cx="140" cy="68" rx="110" ry="60" fill="#fff" stroke="currentColor" stroke-width="4"/><text x="32" y="20" fill="currentColor" style="font-size:24px">B</text><circle cx="74" cy="52" r="20" fill="#1068de"/><text x="74" y="52" dy=".36em" fill="#fff" style="font-size:20px">3</text><circle cx="122" cy="90" r="20" fill="#c2255c"/><text x="122" y="90" dy=".36em" fill="#fff" style="font-size:20px">6</text><circle cx="160" cy="46" r="20" fill="#00806a"/><text x="160" y="46" dy=".36em" fill="#fff" style="font-size:20px">9</text><circle cx="206" cy="86" r="20" fill="#6c33e0"/><text x="206" y="86" dy=".36em" fill="#fff" style="font-size:17px">12</text></svg></div>
+    <p>Viết các tập hợp sau bằng cách liệt kê các phần tử:</p>
+    <p>a) C gồm các số x mà <span class="m">x ∈ A</span> và <span class="m">x ∈ B</span>.</p>
+    <p>b) D gồm các số x mà <span class="m">x ∈ A</span> và <span class="m">x ∉ B</span>.</p>
+    <p>c) E gồm các số thuộc ít nhất một trong hai tập hợp A, B. Tập hợp E có mấy phần tử?</p>
+</div></div>
+  <details><summary>Xem lời giải</summary><div>
+    <p>a) Số 6 và số 12 có mặt ở cả hai vòng: <span class="m">C = {6; 12}</span>.</p>
+    <p>b) Lấy các phần tử của A, bỏ đi 6 và 12: <span class="m">D = {2; 4; 8; 10}</span>.</p>
+    <p>c) <span class="m">E = {2; 3; 4; 6;</span> <span class="m">8; 9; 10; 12}</span>, có 8 phần tử.</p>
+    <p>A có 6 phần tử, B có 4 phần tử, nhưng E không có 10 phần tử. Số 6 và số 12 có trong cả hai tập hợp, mà trong E mỗi số chỉ viết một lần.</p></div></details></div>
+
+  <div class="bt b8" data-dong="2"><h3><b>Nâng cao 5</b> Chữ số bị che <span class="sk" role="img" aria-label="Độ khó 2 trên 3">★★☆</span></h3>
+  <div class="de"><img class="nv" src="../nv/minh-ngo.webp" alt="" width="313" height="340" loading="lazy"><div>
+    <p>Một số có bốn chữ số bị che mất một chữ số:</p>
+    <p class="cap" aria-hidden="true"><span><span class="the">5</span><span class="the">?</span><span class="the">8</span><span class="the">5</span></span></p>
+    <p>Gọi S là tập hợp các chữ số của số ấy.</p>
+    <p>a) Nếu S có đúng 2 phần tử thì chữ số bị che có thể là chữ số nào?</p>
+    <p>b) Nếu S có đúng 3 phần tử thì chữ số bị che có thể là những chữ số nào? Có mấy trường hợp?</p>
+    <p>c) S có thể có 4 phần tử không? Vì sao?</p>
+</div></div>
+  <details><summary>Xem lời giải</summary><div>
+    <p>Ta đã thấy hai chữ số khác nhau là 5 và 8.</p>
+    <p>a) S chỉ có 5 và 8, nên chữ số bị che phải là 5 hoặc 8.</p>
+    <p>b) Chữ số bị che phải khác 5 và khác 8. Có 10 chữ số, bỏ đi 2, còn <span class="m">10 − 2 = 8</span> trường hợp: 0, 1, 2, 3, 4, 6, 7, 9.</p>
+    <p>c) Không. Số ấy có bốn chữ số, nhưng chữ số 5 đã xuất hiện hai lần, nên S có nhiều nhất 3 phần tử.</p></div></details></div>
+
+  <div class="bt tt" data-dong="3"><h3><b>Nâng cao 6</b> Thử thách cuối cùng <span class="sk" role="img" aria-label="Độ khó 3 trên 3">★★★</span></h3>
+  <div class="de"><img class="nv" src="../nv/bong-den.webp" alt="" width="250" height="340" loading="lazy"><div>
+    <p>a) Có bao nhiêu số có hai chữ số mà tập hợp các chữ số của nó chỉ có một phần tử?</p>
+    <p>b) Viết tập hợp R các số có ba chữ số mà tập hợp các chữ số của mỗi số đều là <span class="m">{1; 2}</span>. Tập hợp R có mấy phần tử?</p>
+</div></div>
+  <details><summary>Gợi ý</summary><div><p>Câu b: trong ba chữ số, có một chữ số xuất hiện hai lần. Em xét lần lượt: chữ số 1 lặp lại, rồi chữ số 2 lặp lại.</p></div></details>
+  <details><summary>Xem lời giải</summary><div>
+    <p>a) Hai chữ số phải giống nhau: 11, 22, 33, 44, 55, 66, 77, 88, 99. Có 9 số.</p>
+    <p>b) Có hai chữ số 1 và một chữ số 2: 112, 121, 211. Có một chữ số 1 và hai chữ số 2: 122, 212, 221.</p>
+    <p>Vậy <span class="m">R = {112; 121; 122;</span> <span class="m">211; 212; 221}</span>, có 6 phần tử.</p>
+    <p>Số 111 và số 222 không được tính, vì tập hợp các chữ số của chúng chỉ có một phần tử.</p></div></details></div>
+
+  <p class="in-ra nguon">Gợi ý và lời giải: maihoatrang.github.io/toan6/bai01/</p>
+</section>
+
 <section class="card" id="tuktra" style="--c:var(--mint)">
   <div class="de"><img class="nv" src="../nv/minh-vui.webp" alt="" width="275" height="340" loading="lazy"><div>
   <h2>Tự kiểm tra</h2>
@@ -329,6 +425,8 @@ footer{text-align:center;padding:6px 0 40px;color:var(--navy)}
 const vd=document.getElementById("vd");
 vd.onclick=e=>{e.preventDefault();const f=document.createElement("iframe");f.className="video";f.title=vd.dataset.ten;f.allow="autoplay; encrypted-media; picture-in-picture";f.referrerPolicy="strict-origin-when-cross-origin";f.allowFullscreen=true;f.src="https://www.youtube-nocookie.com/embed/"+vd.dataset.id+"?rel=0&autoplay=1";vd.replaceWith(f);f.focus()};
 document.getElementById("in").onclick=()=>print();
+document.getElementById("innc").onclick=()=>{document.body.classList.add("innc");print()};
+addEventListener("afterprint",()=>document.body.classList.remove("innc"));
 /* Dòng kẻ để viết, chỉ hiện khi in phiếu */
 document.querySelectorAll(".bt[data-dong]").forEach(b=>{const k=document.createElement("div");k.className="ke";k.setAttribute("aria-hidden","true");k.innerHTML="<i></i>".repeat(+b.dataset.dong);b.append(k)});
 /* Mỗi câu: [câu hỏi, các lựa chọn, lời giải thích]. Lựa chọn đứng đầu là đáp án đúng; mỗi lần làm, các lựa chọn được xáo lại. Phần đặt giữa hai dấu ` là kí hiệu toán, không bị ngắt dòng. */
