@@ -18,3 +18,13 @@ Thư mục và tên tệp (NN = số buổi 2 chữ số: 01, 02, ..., 12):
 
 Sửa một tài liệu: tải bản mới lên, đè lên tệp cũ cùng tên.
 Gỡ một tài liệu: xóa tệp đó trên GitHub, trang sẽ hiện lại "Sắp có".
+
+----------------------------------------------------------------
+KINH TẾ LƯỢNG (trang #kinh-te-luong)
+
+  tai-lieu/kinh-te-luong/BaiX.Y_GiaoTrinh.pdf     (ví dụ Bai1.2_GiaoTrinh.pdf)
+  tai-lieu/kinh-te-luong/BaiX.Y_Notebook.ipynb
+
+Có tệp -> nút "Mở"; chưa có -> "Sắp có".
+Thêm video: trong index.html tìm KTL_VIDEOS, điền mã YouTube, ví dụ '1.1': 'abcDEF12345'.
+Mở một bài mới: trong CHANGS, thêm ready: true cùng hook, goals, items cho bài đó.
