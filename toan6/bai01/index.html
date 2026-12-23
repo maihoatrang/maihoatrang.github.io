@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toán 6 Bài 1: Tập hợp · Phiếu bài tập và lời giải · Mai Hoa Trang</title>
+<meta name="description" content="Toán 6, Bài 1 Tập hợp (Kết nối tri thức): video bài giảng, phiếu bài tập, lời giải phần Em thử và câu hỏi tự kiểm tra.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1b2a6b;--blue:#1673f0;--red:#e02d30;--orange:#c85f00;--mint:#00806a;--purple:#6c33e0;--sun:#ffc21a;--ink:#23305e;--muted:#5a668c;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;font:500 18px/1.65 Nunito,system-ui,sans-serif;color:var(--ink);background:linear-gradient(#8fd2fb,#d9f1ff 420px,#eef8ff 900px)}
+h1,h2,h3,button,.tag{font-family:"Baloo 2",Nunito,sans-serif;line-height:1.2}
+a{color:var(--blue)}
+.wrap{width:min(860px,100% - 32px);margin-inline:auto}
+header{padding:20px 0 26px;text-align:center}
+.back{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:700;font-size:16px}
+.back a{color:var(--navy);text-decoration:none}.back a:hover{text-decoration:underline}
+.tag{display:inline-block;background:var(--blue);color:#fff;font-weight:700;border-radius:14px;padding:6px 18px;margin-top:22px;box-shadow:0 4px 0 #0f50a8}
+h1{font-size:clamp(44px,11vw,84px);font-weight:800;margin:14px 0 6px;color:var(--navy);text-shadow:0 0 0 #fff,3px 3px 0 #fff,-3px 3px 0 #fff,3px -3px 0 #fff,-3px -3px 0 #fff}
+.sub{margin:0 auto;max-width:34em;font-weight:700;color:var(--navy)}
+nav.j{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px}
+nav.j a{background:#fff;color:var(--navy);text-decoration:none;font:700 17px "Baloo 2",sans-serif;padding:9px 18px;border-radius:14px;border:3px solid var(--sun)}
+nav.j a:hover{background:#fff3c4}
+.card{background:#fff;border-radius:26px;border:5px solid var(--c,var(--blue));padding:clamp(18px,4vw,34px);margin:0 0 26px}
+h2{font-size:30px;font-weight:800;color:var(--c,var(--blue));margin:0 0 14px}
+h3{font-size:21px;font-weight:700;color:var(--navy);margin:24px 0 6px}
+h3:first-of-type{margin-top:8px}
+.video{aspect-ratio:16/9;width:100%;border:0;border-radius:16px;background:#dff1ff;display:block}
+.cho{aspect-ratio:16/9;border-radius:16px;background:#e6f4ff;display:grid;place-items:center;text-align:center;padding:20px;font:700 22px "Baloo 2",sans-serif;color:var(--navy)}
+.bt+.bt{margin-top:30px}
+ol.y{padding-left:1.3em;margin:0}ol.y li{margin:.35em 0}
+.k{font-weight:800;color:var(--purple)}.t{font-weight:800;color:var(--mint)}.kt{font-weight:800;color:var(--red)}
+.m{white-space:nowrap;font-weight:800;color:var(--navy)}
+details{margin:10px 0 0;border-radius:14px;background:#f1f7ff;padding:0 16px}
+summary{cursor:pointer;font:700 17px "Baloo 2",sans-serif;color:var(--blue);padding:10px 0}
+details>div{padding:0 0 12px}details p{margin:.3em 0}
+.hang{display:flex;flex-wrap:wrap;gap:8px 26px;margin:6px 0}
+.o{display:inline-block;width:1.7em;height:1.5em;border:2px solid #9aa9d6;border-radius:7px;vertical-align:middle;margin:0 .25em}
+.q{border-top:2px dashed #d5e3f7;padding:16px 0 12px}.q:first-of-type{border:0;padding-top:4px}
+.q p{margin:0 0 10px;font-weight:700}
+.q .a{display:flex;flex-wrap:wrap;gap:10px}
+button{cursor:pointer;font-weight:700;font-size:17px;border-radius:14px;padding:9px 18px;border:3px solid #c5d8f5;background:#fff;color:var(--navy)}
+button:hover{border-color:var(--blue)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:4px solid var(--sun);outline-offset:2px}
+button.dung{background:#d9f7ee;border-color:var(--mint);color:#005a49}button.sai{background:#ffe3e3;border-color:var(--red);color:#9c1417}
+.gt{margin:10px 0 0!important;font-weight:500!important}
+.in{background:var(--orange);border-color:var(--orange);color:#fff}.in:hover{border-color:var(--navy)}
+footer{text-align:center;padding:6px 0 40px;color:var(--navy)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+ @page{margin:16mm}
+ body{background:#fff;font-size:12pt}.wrap{width:100%}
+ header .back,nav.j,#video,#thu,#tuktra,#hoi,.in,details,footer{display:none}
+ .tag{background:none;color:#000;box-shadow:none;margin:0;padding:0}h1{font-size:26pt;margin:0;text-shadow:none}
+ .card{border:0;padding:0;margin:0}h2,h3{color:#000}h2{font-size:15pt}h3{font-size:12.5pt;margin-top:12pt}
+ .bt::after{content:"";display:block;height:62px;background:repeating-linear-gradient(#fff 0 19px,#aaa 19px 20px);print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .bt{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="back"><a href="../../#toan-pho-thong">← Toán phổ thông</a><a href="../../">Mai Hoa Trang</a></div>
+  <span class="tag">Toán 6 · Chương I · Bài 1</span>
+  <h1>Tập hợp</h1>
+  <p class="sub">Xem video, làm phiếu bài tập, rồi so với lời giải. Em cứ thử trước khi mở lời giải nhé.</p>
+  <nav class="j" aria-label="Các phần trong trang"><a href="#video">Video</a><a href="#nho">Cần nhớ</a><a href="#thu">Lời giải Em thử</a><a href="#phieu">Phiếu bài tập</a><a href="#tuktra">Tự kiểm tra</a></nav>
+</header>
+<main class="wrap">
+<section class="card" id="video" style="--c:var(--blue)">
+  <h2>Video bài giảng</h2>
+  <!--VIDEO--><div class="cho">Video sẽ sớm có ở đây.</div><!--/VIDEO-->
+</section>
+
+<section class="card" id="nho" style="--c:var(--red)">
+  <h2>Ba điều cần nhớ</h2>
+  <ol class="y">
+    <li>Tập hợp gồm những đối tượng <b>nhất định</b>, gọi là <b>phần tử</b>. Viết <span class="m">x <span class="t">∈</span> A</span> nếu x thuộc A, viết <span class="m">y <span class="kt">∉</span> A</span> nếu y không thuộc A.</li>
+    <li><b>Liệt kê:</b> đặt các phần tử trong ngoặc nhọn { }, ngăn cách bằng dấu chấm phẩy. Mỗi phần tử viết một lần, thứ tự tùy ý.</li>
+    <li><b>Nêu dấu hiệu đặc trưng:</b> thường dùng khi tập hợp có nhiều hoặc vô số phần tử. Ví dụ <span class="m">{x ∈ ℕ | x &gt; 5}</span>.</li>
+  </ol>
+</section>
+
+<section class="card" id="thu" style="--c:var(--purple)">
+  <h2>Lời giải phần Em thử trong video</h2>
+  <h3>Em thử 1</h3>
+  <p>Tập hợp V gồm các số 2, 4, 6, 8. Điền ∈ hoặc ∉ vào ô trống.</p>
+  <div class="hang"><span class="m">4<span class="o"></span>V</span><span class="m">5<span class="o"></span>V</span><span class="m">0<span class="o"></span>V</span></div>
+  <details><summary>Xem lời giải</summary><div>
+    <p><span class="m">4 <span class="t">∈</span> V</span>, vì 4 là một phần tử của V.</p>
+    <p><span class="m">5 <span class="kt">∉</span> V</span> và <span class="m">0 <span class="kt">∉</span> V</span>, vì 5 và 0 không có trong V.</p></div></details>
+  <h3>Em thử 2</h3>
+  <p>Viết tập hợp D các số tự nhiên lớn hơn 2 và nhỏ hơn 8 bằng hai cách.</p>
+  <details><summary>Xem lời giải</summary><div>
+    <p>Cách 1, liệt kê: <span class="m">D = {3; 4; 5; 6; 7}</span>.</p>
+    <p>Cách 2, nêu dấu hiệu đặc trưng: <span class="m">D = {x ∈ ℕ | 2 &lt; x &lt; 8}</span>.</p>
+    <p>Số 2 và số 8 không thuộc D, vì đề bài nói “lớn hơn 2” và “nhỏ hơn 8”.</p></div></details>
+</section>
+
+<section class="card" id="phieu" style="--c:var(--orange)">
+  <h2>Phiếu bài tập</h2>
+  <p><button class="in" type="button" onclick="print()">In phiếu bài tập</button></p>
+  <div class="bt"><h3>Bài 1. Thuộc hay không thuộc?</h3>
+  <p>Cho <span class="m">M = {2; 5; 9; 14}</span>. Điền ∈ hoặc ∉ vào ô trống.</p>
+  <div class="hang"><span class="m">5<span class="o"></span>M</span><span class="m">7<span class="o"></span>M</span><span class="m">14<span class="o"></span>M</span><span class="m">0<span class="o"></span>M</span></div>
+  <details><summary>Xem lời giải</summary><div><p><span class="m">5 <span class="t">∈</span> M</span>; <span class="m">7 <span class="kt">∉</span> M</span>; <span class="m">14 <span class="t">∈</span> M</span>; <span class="m">0 <span class="kt">∉</span> M</span>.</p></div></details></div>
+
+  <div class="bt"><h3>Bài 2. Mỗi phần tử một lần</h3>
+  <p>Viết tập hợp các chữ cái có trong cụm từ “NHA TRANG”. Tập hợp đó có mấy phần tử?</p>
+  <details><summary>Xem lời giải</summary><div><p><span class="m">{N; H; A; T; R; G}</span>, có 6 phần tử. Chữ N và chữ A xuất hiện hai lần nhưng chỉ viết một lần.</p></div></details></div>
+
+  <div class="bt"><h3>Bài 3. Hai cách viết</h3>
+  <p>Viết tập hợp E các số tự nhiên lớn hơn 4 và nhỏ hơn 10 bằng hai cách.</p>
+  <details><summary>Xem lời giải</summary><div><p>Cách 1: <span class="m">E = {5; 6; 7; 8; 9}</span>.</p><p>Cách 2: <span class="m">E = {x ∈ ℕ | 4 &lt; x &lt; 10}</span>.</p></div></details></div>
+
+  <div class="bt"><h3>Bài 4. Có số 0 không?</h3>
+  <p>Viết hai tập hợp sau bằng cách liệt kê các phần tử:</p>
+  <div class="hang"><span class="m">a) {x ∈ ℕ | x &lt; 6}</span><span class="m">b) {x ∈ ℕ* | x &lt; 6}</span></div>
+  <details><summary>Xem lời giải</summary><div><p>a) <span class="m">{0; 1; 2; 3; 4; 5}</span></p><p>b) <span class="m">{1; 2; 3; 4; 5}</span></p><p>Tập ℕ có số 0, còn tập ℕ* thì không.</p></div></details></div>
+
+  <div class="bt"><h3>Bài 5. Tìm dấu hiệu đặc trưng</h3>
+  <p>Cho <span class="m">P = {0; 2; 4; 6; 8}</span>. Viết tập hợp P bằng cách nêu dấu hiệu đặc trưng.</p>
+  <details><summary>Xem lời giải</summary><div><p><span class="m">P = {x ∈ ℕ | x là số chẵn, x &lt; 10}</span>.</p><p>Em có thể viết cách khác, miễn là chỉ đúng năm số trên. Ví dụ: x là số tự nhiên chẵn có một chữ số.</p></div></details></div>
+
+  <div class="bt"><h3>Bài 6. Bạn Minh sai ở đâu?</h3>
+  <p>Đề bài: viết tập hợp Q các chữ số của số 4 464. Minh viết: <span class="m">Q = (4, 4, 6, 4)</span>. Em tìm các lỗi và sửa lại cho đúng.</p>
+  <details><summary>Xem lời giải</summary><div><p>Minh có ba lỗi: dùng ngoặc tròn thay vì ngoặc nhọn; ngăn cách bằng dấu phẩy thay vì dấu chấm phẩy; viết chữ số 4 nhiều lần.</p><p>Sửa lại: <span class="m">Q = {4; 6}</span>.</p></div></details></div>
+
+  <div class="bt"><h3>Bài 7. Thử thách</h3>
+  <p>Gọi T là tập hợp các số tự nhiên có hai chữ số mà tổng hai chữ số bằng 4. Hãy liệt kê các phần tử của T.</p>
+  <details><summary>Gợi ý</summary><div><p>Chữ số hàng chục khác 0. Em thử lần lượt chữ số hàng chục là 1, 2, 3, 4.</p></div></details>
+  <details><summary>Xem lời giải</summary><div><p><span class="m">T = {13; 22; 31; 40}</span>. Số 04 không tính, vì đó là số 4, chỉ có một chữ số.</p></div></details></div>
+</section>
+
+<section class="card" id="tuktra" style="--c:var(--mint)">
+  <h2>Tự kiểm tra</h2>
+  <div id="cau"></div>
+  <p id="diem" role="status" style="font-weight:800;color:var(--mint)"></p>
+</section>
+
+<section class="card" id="hoi" style="--c:var(--blue)">
+  <h2>Em còn thắc mắc?</h2>
+  <p>Em nhờ bố mẹ <a href="mailto:vmtrang@bdu.edu.vn?subject=%5BTo%C3%A1n%206%5D%20C%C3%A2u%20h%E1%BB%8Fi%20B%C3%A0i%201%20T%E1%BA%ADp%20h%E1%BB%A3p">gửi câu hỏi cho tôi</a> nhé. Bài sau: Cách ghi số tự nhiên.</p>
+</section>
+</main>
+<footer class="wrap">TS. Vũ Mai Trang · <a href="../../">Mai Hoa Trang</a></footer>
+<script>
+const Q=[
+ ["Nhóm nào sau đây là một tập hợp?",["Các bạn cao trong lớp em","Các ngày trong một tuần","Những bài hát hay"],1,"Các ngày trong tuần là những đối tượng nhất định. “Cao” hay “hay” thì mỗi người nghĩ một khác."],
+ ["Tập hợp {1,5} có mấy phần tử?",["1 phần tử","2 phần tử"],0,"Dấu phẩy ở đây là dấu của số thập phân: tập hợp chỉ có một phần tử là số 1,5. Muốn viết hai số 1 và 5 thì viết {1; 5}."],
+ ["Tập hợp nào bằng {3; 7; 9}?",["{3; 7}","{9; 3; 7}","{3; 7; 8}"],1,"Thứ tự các phần tử là tùy ý, nên {9; 3; 7} chính là tập hợp đã cho."],
+ ["Cách viết nào đúng, với H = {3; 5; 8}?",["H ∈ 5","5 ∈ H","5 ∉ H"],1,"Phần tử đứng trước, tập hợp đứng sau: 5 thuộc H."],
+ ["Tập hợp {x ∈ ℕ | x < 3} là tập hợp nào?",["{0; 1; 2}","{1; 2}","{0; 1; 2; 3}"],0,"Số 0 là số tự nhiên và nhỏ hơn 3. Số 3 không nhỏ hơn 3."]
+];
+let lam=0,dung=0;const hop=document.getElementById("cau");
+Q.forEach(([h,a,d,g],i)=>{const q=document.createElement("div");q.className="q";const p=document.createElement("p");p.textContent=`Câu ${i+1}. ${h}`;q.append(p);const r=document.createElement("div");r.className="a";q.append(r);let xong=false;
+ a.forEach((t,k)=>{const b=document.createElement("button");b.type="button";b.textContent=t;b.onclick=()=>{if(xong)return;xong=true;lam++;b.className=k===d?"dung":"sai";r.children[d].className="dung";if(k===d)dung++;const e=document.createElement("p");e.className="gt";e.textContent=(k===d?"Đúng rồi! ":"Chưa đúng. ")+g;q.append(e);if(lam===Q.length)document.getElementById("diem").textContent=`Em trả lời đúng ${dung}/${Q.length} câu.`};r.append(b)});hop.append(q)});
+</script>
+</body>
+</html>
