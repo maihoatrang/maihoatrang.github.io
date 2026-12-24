@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maihoatrang.github.io/sitemap.xml
