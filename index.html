@@ -979,7 +979,7 @@ footer { background: var(--warm); margin-top: 0; padding: 40px 0 48px; }
       </div>
       <ul class="facts">
         <li><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg><span><b>12</b> buổi, <b>4</b> chương</span></li>
-        <li><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span>Video giới thiệu và bài giảng mỗi buổi</span></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span>Video giới thiệu và bài giảng, đăng dần theo buổi</span></li>
         <li><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><span><b>2,5 giờ</b> lý thuyết + <b>2,5 giờ</b> thực hành</span></li>
         <li><svg class="ic" aria-hidden="true"><use href="#i-monitor"/></svg><span>Thực hành với <b>Maple</b></span></li>
       </ul>
@@ -2190,12 +2190,20 @@ const Q = {
   c3b: { q: R`\(\displaystyle\int_{0}^{1}\frac{dx}{\sqrt{x}}\) bằng`, o: [R`\(\dfrac12\)`, R`\(2\)`, R`\(1\)`, R`phân kỳ`], a: 1, e: R`Tích phân suy rộng loại 2 với \(\alpha=\frac12<1\) nên hội tụ: \(\left[2\sqrt{x}\right]_{0}^{1}=2\).` },
   c4a: { q: R`Nghiệm của \(y'=2xy\), \(y(0)=1\) là`, o: [R`\(e^{2x}\)`, R`\(1+x^{2}\)`, R`\(e^{x^{2}}\)`, R`\(e^{-x^{2}}\)`], a: 2, e: R`Phương trình phân ly: \(\frac{dy}{y}=2x\,dx\Rightarrow\ln|y|=x^{2}+C\). Với \(y(0)=1\) được \(y=e^{x^{2}}\).` },
   c4b: { q: R`Nghiệm tổng quát của \(y''+2y'+5y=0\) là`, o: [R`\(e^{x}(C_1\cos2x+C_2\sin2x)\)`, R`\(e^{-x}(C_1\cos x+C_2\sin x)\)`, R`\(C_1e^{-x}+C_2e^{-5x}\)`, R`\(e^{-x}(C_1\cos2x+C_2\sin2x)\)`], a: 3, e: R`Phương trình đặc trưng \(\lambda^{2}+2\lambda+5=0\) có \(\Delta=-16<0\), \(\lambda=-1\pm2i\), tức \(\alpha=-1\), \(\beta=2\).` },
+  c2c: { q: R`\(\displaystyle\lim_{x\to0}\frac{\sin 3x}{x}\) bằng`, o: [R`\(3\)`, R`\(1\)`, R`\(\dfrac13\)`, R`\(0\)`], a: 0, e: R`Khi \(x\to0\) thì \(\sin3x\sim3x\), nên giới hạn bằng \(3\).` },
+  c2d: { q: R`Đạo hàm của \(y=x^{3}-3x\) bằng \(0\) tại`, o: [R`\(x=0\)`, R`\(x=\pm3\)`, R`\(x=\pm1\)`, R`không điểm nào`], a: 2, e: R`\(y'=3x^{2}-3=0\iff x=\pm1\).` },
+  c2e: { q: R`Cho \(f=x^{2}y+y^{3}\). Đạo hàm riêng \(f'_y\) bằng`, o: [R`\(2xy\)`, R`\(x^{2}+3y^{2}\)`, R`\(2x+3y^{2}\)`, R`\(x^{2}+y^{2}\)`], a: 1, e: R`Coi \(x\) là hằng số rồi đạo hàm theo \(y\): \(f'_y=x^{2}+3y^{2}\).` },
+  c3c: { q: R`\(\displaystyle\int\frac{2x}{x^{2}+1}\,dx\) bằng`, o: [R`\(\arctan x+C\)`, R`\(2\arctan x+C\)`, R`\(\dfrac{1}{x^{2}+1}+C\)`, R`\(\ln(x^{2}+1)+C\)`], a: 3, e: R`Tử số là đạo hàm của mẫu. Đặt \(u=x^{2}+1\) được \(\int\frac{du}{u}=\ln u+C\).` },
+  c3d: { q: R`\(\displaystyle\int_{0}^{3}x^{2}\,dx\) bằng`, o: [R`\(3\)`, R`\(9\)`, R`\(6\)`, R`\(27\)`], a: 1, e: R`\(\left[\dfrac{x^{3}}{3}\right]_{0}^{3}=9\).` },
+  c3e: { q: R`\(\displaystyle\iint_D xy\,dx\,dy\) với \(D=[0;1]\times[0;2]\) bằng`, o: [R`\(1\)`, R`\(\dfrac12\)`, R`\(2\)`, R`\(4\)`], a: 0, e: R`Tách được thành \(\int_0^1x\,dx\cdot\int_0^2y\,dy=\dfrac12\cdot2=1\).` },
   c4c: { q: R`Nghiệm tổng quát của \(y''-6y'+9y=0\) là`, o: [R`\((C_1+C_2x)e^{3x}\)`, R`\(C_1e^{3x}+C_2e^{-3x}\)`, R`\((C_1+C_2x)e^{-3x}\)`, R`\(C_1e^{3x}+C_2e^{3x}\)`], a: 0, e: R`\(\lambda=3\) là nghiệm kép nên phải thêm thừa số \(x\): \(y=(C_1+C_2x)e^{3x}\). Đáp án D chỉ có một hằng số thật sự.` },
   c4d: { q: R`Dạng nghiệm riêng của \(y''+4y=\sin2x\) là`, o: [R`\(A\sin2x\)`, R`\(A\cos2x+B\sin2x\)`, R`\(x(A\cos2x+B\sin2x)\)`, R`\(x^{2}(A\cos2x+B\sin2x)\)`], a: 2, e: R`\(\pm2i\) là nghiệm của phương trình đặc trưng (cộng hưởng) nên \(k=1\): nhân thêm \(x\).` },
   c4e: { q: R`Với \(y''+y=f(x)\), \(y_1=\cos x\), \(y_2=\sin x\), phương pháp Lagrange cho \(C_1'\) bằng`, o: [R`\(-f\sin x\)`, R`\(f\sin x\)`, R`\(f\cos x\)`, R`\(-f\cos x\)`], a: 0, e: R`\(C_1'=-\dfrac{y_2\,f}{W}\) với \(W=\cos^{2}x+\sin^{2}x=1\), nên \(C_1'=-f\sin x\).` }
 };
 const QUIZ_SETS = [
   { id: 'ch1', label: 'Chương 1 · 5 câu', list: ['c1a', 'c1b', 'c1c', 'c1d', 'c1e'] },
+  { id: 'ch2', label: 'Chương 2 · 5 câu', list: ['c2a', 'c2b', 'c2c', 'c2d', 'c2e'] },
+  { id: 'ch3', label: 'Chương 3 · 5 câu', list: ['c3a', 'c3b', 'c3c', 'c3d', 'c3e'] },
   { id: 'ch4', label: 'Chương 4 · 5 câu', list: ['c4a', 'c4b', 'c4c', 'c4d', 'c4e'] },
   { id: 'all', label: 'Đề ôn mẫu 4 chương · 8 câu', list: ['c1d', 'c1e', 'c2a', 'c2b', 'c3a', 'c3b', 'c4a', 'c4b'] }
 ];
@@ -2324,6 +2332,21 @@ function videoTile(v, kind) {
   return box;
 }
 
+function chapterList(v) {
+  if (!v || !v.url || !v.chapters || !v.chapters.length) return null;
+  const box = el('div'); box.style.marginBottom = '20px';
+  box.appendChild(el('h4', 'sub', 'Trong video bài giảng'));
+  const ul = el('ul', 'chapters');
+  v.chapters.forEach(([time, title]) => {
+    const sec = time.split(':').reduce((a, x) => a * 60 + Number(x), 0);
+    const li = el('li'); const a = el('a', 't', time);
+    a.href = v.url + (v.url.includes('?') ? '&' : '?') + 't=' + sec; a.target = '_blank'; a.rel = 'noopener';
+    li.appendChild(a); li.appendChild(el('span', '', title.replace('a_ij', 'aᵢⱼ'))); ul.appendChild(li);
+  });
+  box.appendChild(ul);
+  return box;
+}
+
 function buildDetail(s) {
   const d = el('div', 'detail');
   const V = VIDEOS[s.n] || {};
@@ -2331,6 +2354,7 @@ function buildDetail(s) {
   vids.appendChild(videoTile(V.intro, 'intro'));
   vids.appendChild(videoTile(V.lesson, 'lesson'));
   d.appendChild(vids);
+  const ch = chapterList(V.lesson); if (ch) d.appendChild(ch);
   const cols = el('div', 'cols');
   const left = el('div');
   left.appendChild(el('h4', 'sub', 'Nội dung'));
@@ -2724,7 +2748,7 @@ fromHash();
   function fileRow(label, url) {
     const li = mk('li'); li.appendChild(mk('span', '', ic('file') + ' ' + label));
     const st = mk('span', 'soon', 'Đang kiểm tra…'); li.appendChild(st);
-    const ok = () => { const a = mk('a', '', 'Mở ' + ic('arrow')); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('download', ''); st.replaceWith(a); };
+    const ok = () => { const a = mk('a', '', 'Mở ' + ic('arrow')); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('download', url.endsWith('Bai1.1_Notebook.ipynb') ? 'Bai 1.1 - Kinh te luong la gi.ipynb' : ''); st.replaceWith(a); };
     if (location.protocol === 'file:') ok();
     else fetch(url, { method: 'HEAD', cache: 'no-cache' }).then(r => r.ok ? ok() : (st.textContent = 'Sắp có')).catch(() => { st.textContent = 'Sắp có'; });
     return li;
