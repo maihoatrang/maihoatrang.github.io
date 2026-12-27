@@ -38,12 +38,16 @@ button{cursor:pointer;font:700 16px/1.4 KH,"Be Vietnam Pro",sans-serif;border-ra
 @media(max-width:520px){.bt,.q{padding:16px 14px}th,td{padding-inline:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::before{transition:none}}
 @media print{@page{margin:12mm 15mm}body{background:#fff;font-size:11.5pt}.wrap{width:100%}header{background:none;border:0;padding:0;margin:0 0 6pt}header .back,nav.j,.sub,#nho,#thu,#tuktra,#nangcao,.hoi,.dau,details,footer{display:none}h1{color:#000;font-size:24pt;margin:0}.tag{margin:0;color:#000}.tag::before{content:"Phiếu bài tập · "}.innc .tag::before{content:"Phiếu nâng cao · "}.innc #phieu{display:none}.innc #nangcao{display:block}.in-ra{display:block}.hoten{display:flex;gap:6pt}.hoten i{flex:1;border-bottom:1px dotted #444}.hoten i.ngan{flex:0 0 18%}.bt{break-inside:avoid;box-shadow:none;border:0;border-top:1px solid #999;border-radius:0;padding:6pt 0}.ke{display:block}.ke i{display:block;height:8mm;border-bottom:.6pt solid #888}.card{margin:0}}
+.video{aspect-ratio:16/9;width:100%;border:0;border-radius:14px;overflow:hidden;background:#12305e;display:block;position:relative}.video img{width:100%;height:100%;display:block;object-fit:cover}.video span{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;background:var(--navy);border:4px solid #fff}.video span::after{content:"";position:absolute;left:54%;top:50%;transform:translate(-50%,-50%);border-style:solid;border-width:14px 0 14px 23px;border-color:transparent transparent transparent #fff}.video:hover span{background:var(--gd)}@media print{#video{display:none}}
 </style></head><body>
 <header><div class="wrap"><div class="back"><a href="../../#toan-pho-thong">← Toán phổ thông</a><a href="../../">Mai Hoa Trang</a></div>
 <span class="tag">Toán 10 · Chương I · Bài 1</span><h1>Mệnh đề</h1><p class="sub">Làm phiếu bài tập, mở gợi ý khi cần, rồi so với lời giải. Cuối trang có sáu câu tự kiểm tra.</p>
 <p class="in-ra hoten">Họ và tên: <i></i> Lớp: <i class="ngan"></i></p>
-<nav class="j" aria-label="Các phần trong trang"><a href="#nho">Cần nhớ</a><a href="#thu">Em thử</a><a href="#phieu">Phiếu bài tập</a><a href="#nangcao">Nâng cao</a><a href="#tuktra">Tự kiểm tra</a></nav></div></header>
-<main class="wrap"><!--VIDEO: thêm khối video khi có mã YouTube--><!--/VIDEO-->
+<nav class="j" aria-label="Các phần trong trang"><a href="#video">Video</a><a href="#nho">Cần nhớ</a><a href="#thu">Em thử</a><a href="#phieu">Phiếu bài tập</a><a href="#nangcao">Nâng cao</a><a href="#tuktra">Tự kiểm tra</a></nav></div></header>
+<main class="wrap"><!--VIDEO-->
+<section class="card" id="video"><h2>Video bài giảng</h2><a class="video" id="vd" href="https://youtu.be/MLAZ_HXUfAY" data-id="MLAZ_HXUfAY" data-ten="Toán 10 Bài 1: Mệnh đề" aria-label="Phát video Toán 10 Bài 1: Mệnh đề"><img src="https://i.ytimg.com/vi/MLAZ_HXUfAY/maxresdefault.jpg" alt="" width="1280" height="720"><span></span></a>
+<p>Thử thêm câu đố 52 giây: <a href="https://youtube.com/shorts/uda3gYJk6L0" target="_blank" rel="noopener">bốn tấm thẻ, lật thẻ nào?</a></p></section>
+<!--/VIDEO-->
 <section class="card" id="nho"><h2>Ba điều cần nhớ</h2><ol class="y">
 <li><b>Mệnh đề</b> là khẳng định hoặc đúng, hoặc sai, không thể vừa đúng vừa sai. Câu còn chứa biến như “n chia hết cho 2” là <b>mệnh đề chứa biến</b>, chưa phải là mệnh đề.</li>
 <li><span class="m"><span class="p">P</span> ⇒ <span class="qq">Q</span></span> chỉ sai khi <span class="p">P</span> đúng và <span class="qq">Q</span> sai. Khi <span class="m">P ⇒ Q</span> đúng, P là điều kiện <b>đủ</b> để có Q, Q là điều kiện <b>cần</b> để có P. Mệnh đề đảo <span class="m">Q ⇒ P</span> chưa chắc đúng.
@@ -96,4 +100,7 @@ function ve(){
 }
 lai.onclick=()=>{ve();document.getElementById("tuktra").scrollIntoView();hop.querySelector("button").focus({preventScroll:true})};
 ve();
-</script></body></html>
+</script><script>
+(function(){var v=document.getElementById("vd");if(!v)return;v.addEventListener("click",function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();var f=document.createElement("iframe");f.className="video";f.src="https://www.youtube-nocookie.com/embed/"+v.dataset.id+"?autoplay=1&rel=0";f.referrerPolicy="strict-origin-when-cross-origin";f.title=v.dataset.ten;f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;v.replaceWith(f);f.focus()})})();
+</script>
+</body></html>
