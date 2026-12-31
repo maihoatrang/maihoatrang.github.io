@@ -997,6 +997,7 @@ a:hover > .pic img { transform: scale(1.03); }
   <div class="wrap">
     <h2 class="h-sec">Mới cập nhật</h2>
     <div class="news">
+      <a class="news-item" href="#buoi-3"><span class="pic"><img src="anh/video-GOu-xvPd2Ek.jpg" alt="" loading="lazy"></span><span class="news-meta"><span class="news-tag">Toán cao cấp</span><time datetime="2026-12-30">30.12.2026</time></span><b>Buổi 3 và Buổi 4 · Nghịch đảo, hạng, hệ phương trình · Video làm mới</b><span>Bốn con số giấu từ gì? Cấm một con đường, xe còn chạy được không? Hai video bài giảng 21 và 17 phút, giảng từ đầu cho người mới học.</span></a>
       <a class="news-item" href="#buoi-1"><span class="pic"><img src="anh/video-zPzoSjPYENA.jpg" alt="" loading="lazy"></span><span class="news-meta"><span class="news-tag">Toán cao cấp</span><time datetime="2026-12-30">30.12.2026</time></span><b>Buổi 1 và Buổi 2 · Ma trận, Định thức · Video làm mới</b><span>Giảm giá trước hay cộng phí trước? Không đo cạnh, tính diện tích khu đất thế nào? Hai video bài giảng, mỗi video 25 phút, giảng từ đầu cho người mới học.</span></a>
       <a class="news-item" href="#buoi-6"><span class="pic"><img src="anh/video-ltCrlzNTJuY.jpg" alt="" loading="lazy"></span><span class="news-meta"><span class="news-tag">Toán cao cấp</span><time datetime="2026-12-30">30.12.2026</time></span><b>Buổi 6 · Taylor, L’Hospital, vẽ đồ thị · Video làm mới</b><span>Lon nước nào tốn ít nhôm nhất? Video bài giảng 48 phút giảng từ đầu cho người mới học: khai triển Taylor, quy tắc L’Hospital, cực trị và tối ưu, khảo sát và vẽ đồ thị.</span></a>
       <a class="news-item" href="#toan-cao-cap"><span class="pic"><img src="anh/slide-sv-moi.jpg" alt="" loading="lazy"></span><span class="news-meta"><span class="news-tag">Toán cao cấp</span><time datetime="2026-12-29">29.12.2026</time></span><b>Slide sinh viên 12 buổi · Bản mới</b><span>Ví dụ và bài tập để trống lời giải, có thêm trang “Chỗ làm bài” để em tự làm trước rồi mới đối chiếu với bài giảng.</span></a>
@@ -2243,41 +2244,66 @@ const VIDEOS = {
   },
   3: {
     intro: { url: 'https://youtu.be/a9wrjxkTmbo', dur: '1:32', poster: 'anh/video-a9wrjxkTmbo.jpg' },
-    lesson: { url: 'https://youtu.be/9Pl3O5-D2VM', dur: '20:21', poster: 'anh/video-9Pl3O5-D2VM.jpg', chapters: [
-      ['0:00', 'Câu đố 44 15 100 36'],
-      ['0:18', 'Ba câu hỏi: biết kết quả, có tìm lại được điều ban đầu không?'],
-      ['0:38', 'Có phép chia cho ma trận không?'],
-      ['1:40', '1. Ma trận khả nghịch'],
-      ['3:07', '2. Điều kiện khả nghịch: định thức'],
-      ['4:56', '3. Tính chất của ma trận nghịch đảo'],
-      ['6:13', '4. Tìm nghịch đảo bằng ma trận phụ hợp'],
-      ['9:04', '5. Phương pháp Gauss–Jordan'],
-      ['11:23', '6. Phương trình ma trận, mật mã Hill'],
-      ['13:45', '7. Ma trận bậc thang và hạng'],
-      ['15:46', '8. Hạng và định thức con; ví dụ phân bón'],
-      ['17:44', 'Câu đố bốn ô và máy chụp CT'],
-      ['18:29', '9. Định lý tổng hợp, trả lời ba câu hỏi, tóm tắt']
+    lesson: { url: 'https://youtu.be/GOu-xvPd2Ek', dur: '20:35', poster: 'anh/video-GOu-xvPd2Ek.jpg', chapters: [
+      ['0:00', 'Bốn con số giấu một từ'],
+      ['0:42', '"Phép chia" cho ma trận'],
+      ['1:12', 'Ví dụ và định nghĩa'],
+      ['2:22', 'Phép hoàn tác'],
+      ['2:34', 'Ma trận không hoàn tác được'],
+      ['3:15', 'Điều kiện: định thức khác 0'],
+      ['3:39', 'Em thử: ma trận nào khả nghịch?'],
+      ['4:23', 'Tính chất, hai lỗi hay gặp'],
+      ['5:14', 'Cấp hai: đổi chỗ, đổi dấu, chia'],
+      ['5:48', 'Em thử'],
+      ['6:29', 'Ma trận phụ hợp'],
+      ['6:56', 'Ví dụ cấp ba'],
+      ['8:28', 'Ý tưởng Gauss–Jordan'],
+      ['9:08', 'Ví dụ Gauss–Jordan'],
+      ['10:38', 'Khi không có nghịch đảo'],
+      ['11:05', 'Em thử: bài có tham số'],
+      ['11:38', 'AX = B và XA = B'],
+      ['12:13', 'Ví dụ: nhân đúng phía'],
+      ['13:08', 'Mã hóa chữ TOAN'],
+      ['14:06', 'Giải mã 44 15 100 36'],
+      ['15:01', 'Bao nhiêu dòng thật sự mới?'],
+      ['15:27', 'Ma trận bậc thang và hạng'],
+      ['16:19', 'Ví dụ tính hạng'],
+      ['17:11', 'Hạng qua định thức con'],
+      ['17:42', 'Hạng theo tham số m'],
+      ['18:30', 'Pha trộn phân bón'],
+      ['18:57', 'Bốn ô giấu bốn số'],
+      ['19:43', 'Bốn câu tương đương, nhìn lại cả bài']
     ] }
   },
   4: {
     intro: { url: 'https://youtu.be/SAkVkIWqUWY', dur: '1:04', poster: 'anh/video-SAkVkIWqUWY.jpg' },
-    lesson: { url: 'https://youtu.be/oANgH6Mzt2w', dur: '12:14', poster: 'anh/video-oANgH6Mzt2w.jpg', chapters: [
-      ['0:00', 'Câu đố: có cấm được đoạn đường này không?'],
-      ['0:41', '1. Hệ phương trình tuyến tính, ma trận mở rộng'],
-      ['2:06', 'Vì sao chỉ có ba khả năng về số nghiệm'],
-      ['2:25', '2. Phương pháp Gauss và Gauss–Jordan'],
-      ['3:27', 'Ví dụ: nghiệm duy nhất'],
-      ['4:04', '3. Vô số nghiệm và vô nghiệm'],
-      ['4:49', 'Ẩn tự do nghĩa là gì?'],
-      ['5:31', 'Em thử: tìm lỗi sai'],
-      ['6:04', '4. Hạng và định lý Kronecker–Capelli'],
-      ['7:23', 'Trả lời câu hỏi: đổi một con số, ba trạm thẳng hàng'],
-      ['8:04', '5. Hệ Cramer'],
-      ['9:11', 'Giải và biện luận theo tham số m'],
-      ['9:45', '6. Hệ thuần nhất'],
-      ['10:14', 'Cân bằng phản ứng cháy của khí gas'],
-      ['10:38', '7. Dòng xe: lời giải câu đố'],
-      ['11:25', 'Chọn phương pháp nào? Ba điều cần nhớ']
+    lesson: { url: 'https://youtu.be/iEZQPZd3TwI', dur: '16:38', poster: 'anh/video-iEZQPZd3TwI.jpg', chapters: [
+      ['0:00', 'Cấm một con đường được không?'],
+      ['0:43', 'Hai ẩn: hai đường thẳng'],
+      ['1:05', 'Chỉ có ba khả năng'],
+      ['1:26', 'Từ hệ sang ma trận mở rộng'],
+      ['2:15', 'Ba phép biến đổi dòng'],
+      ['2:36', 'Ý tưởng khử dần từng ẩn'],
+      ['2:48', 'Ví dụ Gauss từng bước'],
+      ['4:06', 'Gauss–Jordan: rút gọn tiếp'],
+      ['4:29', 'Hệ có vô số nghiệm'],
+      ['5:44', 'Đổi một con số: hệ vô nghiệm'],
+      ['6:06', 'Em thử: bạn An sai ở đâu?'],
+      ['6:35', 'Ẩn cơ sở và ẩn tự do'],
+      ['7:22', 'Hạng cho biết số nghiệm'],
+      ['7:57', 'Em thử: ba hệ a, b, c'],
+      ['8:45', 'Ba trạm phát sóng thẳng hàng'],
+      ['9:26', 'Hệ Cramer và quy tắc Cramer'],
+      ['10:01', 'Ví dụ Cramer ba ẩn'],
+      ['10:48', 'Em thử'],
+      ['11:20', 'Khi nào dùng Cramer?'],
+      ['11:32', 'Giải và biện luận theo m'],
+      ['12:38', 'Lỗi hay gặp'],
+      ['12:50', 'Hệ thuần nhất'],
+      ['13:33', 'Cân bằng phản ứng đốt propan'],
+      ['14:25', 'Cấm đoạn D → A được không?'],
+      ['15:38', 'Chọn cách giải nào?'],
+      ['15:54', 'Nhìn lại cả bài và cả Chương 1']
     ] }
   },
   5: {
