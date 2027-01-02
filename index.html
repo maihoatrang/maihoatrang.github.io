@@ -1391,7 +1391,7 @@ a:hover > .pic img { transform: scale(1.03); }
           <li><span class="file-name"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg><span><b>pandas, statsmodels, linearmodels, matplotlib</b>: các thư viện dùng trong học phần</span></span></li>
           <li><span class="file-name"><svg class="ic" aria-hidden="true"><use href="#i-file"/></svg><span><b>wooldridge</b>: gói Python chứa các bộ dữ liệu của giáo trình, gồm wage1</span></span></li>
         </ul>
-        <p class="note"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span>Mở notebook trên Colab: vào colab.research.google.com, chọn <b>Tải lên</b> và chọn tệp .ipynb đã tải về.</span></p>
+        <p class="note"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span>Mở notebook: trong từng bài, bấm <b>Mở trong Colab</b> ở dòng Notebook Python, ngay dưới video. Notebook mở ngay trên trình duyệt; bạn đăng nhập tài khoản Google rồi chạy từng ô từ trên xuống.</span></p>
       </div>
     </div>
   </div>
@@ -3024,7 +3024,8 @@ fromHash();
   function fileRow(label, url) {
     const li = mk('li'); li.appendChild(mk('span', '', ic('file') + ' ' + label));
     const st = mk('span', 'soon', 'Đang kiểm tra…'); li.appendChild(st);
-    const ok = () => { const a = mk('a', '', 'Mở ' + ic('arrow')); a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.setAttribute('download', url.endsWith('Bai1.1_Notebook.ipynb') ? 'Bai 1.1 - Kinh te luong la gi.ipynb' : ''); st.replaceWith(a); };
+    const nb = url.endsWith('.ipynb');   /* notebook: mở thẳng trong Google Colab, không cần tải về */
+    const ok = () => { const a = mk('a', '', (nb ? 'Mở trong Colab ' : 'Mở ') + ic('arrow')); a.href = nb ? 'https://colab.research.google.com/github/maihoatrang/maihoatrang.github.io/blob/main/' + url : url; a.target = '_blank'; a.rel = 'noopener'; if (!nb) a.setAttribute('download', ''); st.replaceWith(a); };
     if (location.protocol === 'file:') ok();
     else fetch(url, { method: 'HEAD', cache: 'no-cache' }).then(r => r.ok ? ok() : (st.textContent = 'Sắp có')).catch(() => { st.textContent = 'Sắp có'; });
     return li;
@@ -3041,7 +3042,7 @@ fromHash();
     else right.appendChild(mk('div', 'ktl-video', '<div>' + ic('play') + '<br>Video đang được hoàn thiện<br>và sẽ sớm có mặt ở đây.</div>'));
     const fl = mk('ul', 'ktl-files');
     fl.appendChild(fileRow('Giáo trình bài ' + ls.id + ' (PDF, có bài tập và lời giải)', KTL_DIR + 'Bai' + ls.id + '_GiaoTrinh.pdf'));
-    fl.appendChild(fileRow('Notebook Python (.ipynb, mở bằng Colab)', KTL_DIR + 'Bai' + ls.id + '_Notebook.ipynb'));
+    fl.appendChild(fileRow('Notebook Python (mở ngay trong Google Colab)', KTL_DIR + 'Bai' + ls.id + '_Notebook.ipynb'));
     right.appendChild(fl);
     if (ls.id === '1.1') { const q = mk('p', 'ktl-hook', '<a href="#ktl-tu-kiem-tra">' + ic('check') + ' Làm 5 câu tự kiểm tra của bài</a>'); q.style.marginTop = '14px'; right.appendChild(q); }
     d.appendChild(left); d.appendChild(right); return d;
